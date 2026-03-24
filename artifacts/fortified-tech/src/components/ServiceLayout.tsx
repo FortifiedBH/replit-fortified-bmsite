@@ -5,7 +5,7 @@ import { FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { Link } from "react-router-dom";
-import { CheckCircle2, ShieldCheck, Zap, Activity } from "lucide-react";
+import { CheckCircle2, ShieldCheck, Zap, Activity, ChevronRight } from "lucide-react";
 
 export interface ServiceLayoutProps {
   title: string;
@@ -125,6 +125,3 @@ export function ServiceLayout({ title, heading, tagline, introHeading, introText
     </Layout>
   );
 }
-
-// Icon helper for the solutions loop
-import { ChevronRight } from "lucide-react";
