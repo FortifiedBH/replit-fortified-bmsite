@@ -1,19 +1,40 @@
 import { Router, type IRouter } from "express";
 import { SubmitContactFormBody } from "@workspace/api-zod";
+import { db, contactsTable } from "@workspace/db";
 
 const router: IRouter = Router();
 
 router.post("/contact", async (req, res) => {
   const parsed = SubmitContactFormBody.safeParse(req.body);
   if (!parsed.success) {
-    return res.status(400).json({ success: false, error: "Validation failed: " + parsed.error.issues.map(i => i.message).join(", ") });
+    return res.status(400).json({
+      success: false,
+      error: "Validation failed: " + parsed.error.issues.map(i => i.message).join(", "),
+    });
   }
 
-  const { firstName, lastName, email } = parsed.data;
+  try {
+    await db.insert(contactsTable).values({
+      firstName: parsed.data.firstName,
+      lastName: parsed.data.lastName,
+      email: parsed.data.email,
+      phone: parsed.data.phone ?? null,
+      interest: parsed.data.interest ?? null,
+      role: parsed.data.role ?? null,
+      message: parsed.data.message ?? null,
+    });
 
-  console.log(`Contact form submission from ${firstName} ${lastName} (${email})`);
-
-  return res.json({ success: true, message: "Thank you for your inquiry. We will be in touch shortly." });
+    return res.json({
+      success: true,
+      message: "Thank you for your inquiry. We will be in touch shortly.",
+    });
+  } catch (err) {
+    console.error("Failed to insert contact submission:", err);
+    return res.status(500).json({
+      success: false,
+      error: "An internal error occurred. Please try again later.",
+    });
+  }
 });
 
 export default router;
