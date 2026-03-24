@@ -12,7 +12,7 @@ export function CategoryLayout({ activeCategory }: { activeCategory: string }) {
     { title: "Smart technology solutions for modern businesses", cat: "Security", date: "Nov 25, 2025", excerpt: "Innovative approaches to technology integration across multiple industries", slug: "/smart-technology-solutions-for-modern-businesses" },
   ];
 
-  const categories = ["All", "Security", "Connectivity", "Infrastructure", "Trends", "Case Studies", "News"];
+  const categories = ["All", "Security", "Connectivity", "Infrastructure"];
   const filtered = activeCategory === "All" ? allPosts : allPosts.filter(p => p.cat === activeCategory);
 
   return (
