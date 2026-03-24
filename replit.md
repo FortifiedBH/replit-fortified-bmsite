@@ -91,6 +91,18 @@ Generated Zod schemas from the OpenAPI spec (e.g. `HealthCheckResponse`). Used b
 
 Generated React Query hooks and fetch client from the OpenAPI spec (e.g. `useHealthCheck`, `healthCheck`).
 
+### `artifacts/fortified-tech` (`@workspace/fortified-tech`)
+
+React + Vite corporate marketing website for Fortified Technologies. Dark navy (#0a1628) + lime green (#c8e635) branding with Outfit (body) and Bakbak One (headings) fonts.
+
+- **27 pages**: Home, Contact, Thank You, Customers, Blog, Gallery, FAQ & Glossary, About Us, Our Partners, Use Cases, Industries, Resources, 9 service pages, 3 blog posts, 3 category archives
+- **Routing**: wouter with `import.meta.env.BASE_URL` as base path
+- **Key routes**: `/`, `/contact-us`, `/thank-you`, `/blog`, `/services/*`, `/resources/*`, `/category/*`
+- **Blog post routes**: `/the-future-of-cloud-based-security-systems`, `/network-integration-strategies-for-distributed-organizations`, `/smart-technology-solutions-for-modern-businesses`
+- **Shared components**: Layout (sticky header with mega-menu + footer), NewsletterBar, Breadcrumbs, AnimatedSection
+- **Forms**: Contact form POSTs to `/api/contact`, Newsletter subscribes to `/api/newsletter`
+- **Dependencies**: @tanstack/react-query, wouter, framer-motion, react-hook-form, @hookform/resolvers, tailwind-merge, clsx, lucide-react, @radix-ui/* components
+
 ### `scripts` (`@workspace/scripts`)
 
 Utility scripts package. Each script is a `.ts` file in `src/` with a corresponding npm script in `package.json`. Run scripts via `pnpm --filter @workspace/scripts run <script>`. Scripts can import any workspace package (e.g., `@workspace/db`) by adding it as a dependency in `scripts/package.json`.

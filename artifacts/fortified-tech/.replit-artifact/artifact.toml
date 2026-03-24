@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Fortified Technologies"
+version = "1.0.0"
+id = "artifacts/fortified-tech"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25290
+
+[services.development]
+run = "pnpm --filter @workspace/fortified-tech run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/fortified-tech", "run", "build" ]
+publicDir = "artifacts/fortified-tech/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25290"
+BASE_PATH = "/"

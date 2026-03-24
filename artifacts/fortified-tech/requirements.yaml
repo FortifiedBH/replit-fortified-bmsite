@@ -1,0 +1,25 @@
+packages:
+  "framer-motion": "For page transitions, section fade-ins, and interactive hover states"
+  "react-hook-form": "For robust contact and newsletter form state management"
+  "@hookform/resolvers": "To integrate Zod validation with react-hook-form"
+  "clsx": "For conditional tailwind class joining"
+  "tailwind-merge": "For merging tailwind classes without conflicts"
+
+images:
+  - path: "artifacts/fortified-tech/public/images/hero-home.png"
+    description: "Abstract digital network connections in dark navy blue with glowing lime green data nodes, professional corporate security and technology aesthetic"
+    aspect_ratio: "16:9"
+  - path: "artifacts/fortified-tech/public/images/logo-mark.png"
+    description: "Minimal modern tech logo mark combining a security shield and connectivity dots in bright lime green on a transparent background"
+    aspect_ratio: "1:1"
+  - path: "artifacts/fortified-tech/public/images/pattern-bg.png"
+    description: "Subtle dark navy geometric tech pattern background, sophisticated and clean"
+    aspect_ratio: "16:9"
+  - path: "artifacts/fortified-tech/public/images/hero-services.png"
+    description: "Modern server room rack with glowing lime green lights, high-tech corporate infrastructure vibe in dark navy tones"
+    aspect_ratio: "16:9"
+
+notes:
+  - Uses @workspace/api-client-react for generated API hooks
+  - Contact form redirects to /thank-you on success
+  - All content follows the Markdown source, using placeholder images for specifics

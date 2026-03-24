@@ -8,3 +8,60 @@
 export interface HealthStatus {
   status: string;
 }
+
+export type ContactFormRequestInterest =
+  (typeof ContactFormRequestInterest)[keyof typeof ContactFormRequestInterest];
+
+export const ContactFormRequestInterest = {
+  Security_as_a_Platform: "Security as a Platform",
+  Access_Control: "Access Control",
+  Intercom_Systems: "Intercom Systems",
+  Live_Video_Alarm: "Live Video Alarm",
+  Air_Quality_Monitoring: "Air Quality Monitoring",
+  "Guest_Management_&_Workplace_Solutions":
+    "Guest Management & Workplace Solutions",
+  Connectivity_Solutions: "Connectivity Solutions",
+  Cabling_Services: "Cabling Services",
+  Security_Assessment: "Security Assessment",
+} as const;
+
+export type ContactFormRequestRole =
+  (typeof ContactFormRequestRole)[keyof typeof ContactFormRequestRole];
+
+export const ContactFormRequestRole = {
+  Business_Owner: "Business Owner",
+  Security_Director: "Security Director",
+  Consultant: "Consultant",
+  IT_Manager: "IT Manager",
+  Facility_Manager: "Facility Manager",
+  Other: "Other",
+} as const;
+
+export interface ContactFormRequest {
+  firstName: string;
+  lastName: string;
+  email: string;
+  phone?: string;
+  interest?: ContactFormRequestInterest;
+  role?: ContactFormRequestRole;
+  message?: string;
+}
+
+export interface ContactFormResponse {
+  success: boolean;
+  message: string;
+}
+
+export interface NewsletterRequest {
+  email: string;
+}
+
+export interface NewsletterResponse {
+  success: boolean;
+  message: string;
+}
+
+export interface ErrorResponse {
+  success: boolean;
+  error: string;
+}

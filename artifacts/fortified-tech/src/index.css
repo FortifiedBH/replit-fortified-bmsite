@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Bakbak+One&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: 'Outfit', sans-serif;
+  --font-display: 'Bakbak One', sans-serif;
+
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  
+  --color-border: hsl(var(--border));
+  --color-ring: hsl(var(--ring));
+}
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 216 60% 10%; /* Navy #0a1628 */
+  
+  --primary: 216 60% 10%; /* Navy */
+  --primary-foreground: 0 0% 100%;
+  
+  --accent: 70 78% 55%; /* Lime/Volt #c8e635 */
+  --accent-foreground: 216 60% 10%;
+  
+  --muted: 210 20% 96%; /* Light grey #f3f4f6 */
+  --muted-foreground: 220 9% 46%; /* Steel Grey #6b7280 */
+  
+  --card: 0 0% 100%;
+  --card-foreground: 216 60% 10%;
+  
+  --border: 210 20% 90%;
+  --ring: 70 78% 55%;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased font-sans selection:bg-accent selection:text-accent-foreground;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply uppercase tracking-wide;
+  }
+}
+
+.clip-path-slant {
+  clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-accent to-white;
+}

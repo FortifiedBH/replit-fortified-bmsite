@@ -6,4 +6,11 @@
  * OpenAPI spec version: 0.1.0
  */
 
+export * from "./contactFormRequest";
+export * from "./contactFormRequestInterest";
+export * from "./contactFormRequestRole";
+export * from "./contactFormResponse";
+export * from "./errorResponse";
 export * from "./healthStatus";
+export * from "./newsletterRequest";
+export * from "./newsletterResponse";

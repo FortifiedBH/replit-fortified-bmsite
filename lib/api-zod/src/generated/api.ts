@@ -14,3 +14,56 @@ import * as zod from "zod";
 export const HealthCheckResponse = zod.object({
   status: zod.string(),
 });
+
+/**
+ * Submit a contact/quote request form
+ * @summary Submit contact form
+ */
+export const SubmitContactFormBody = zod.object({
+  firstName: zod.string(),
+  lastName: zod.string(),
+  email: zod.string().email(),
+  phone: zod.string().optional(),
+  interest: zod
+    .enum([
+      "Security as a Platform",
+      "Access Control",
+      "Intercom Systems",
+      "Live Video Alarm",
+      "Air Quality Monitoring",
+      "Guest Management & Workplace Solutions",
+      "Connectivity Solutions",
+      "Cabling Services",
+      "Security Assessment",
+    ])
+    .optional(),
+  role: zod
+    .enum([
+      "Business Owner",
+      "Security Director",
+      "Consultant",
+      "IT Manager",
+      "Facility Manager",
+      "Other",
+    ])
+    .optional(),
+  message: zod.string().optional(),
+});
+
+export const SubmitContactFormResponse = zod.object({
+  success: zod.boolean(),
+  message: zod.string(),
+});
+
+/**
+ * Subscribe an email address to the newsletter
+ * @summary Subscribe to newsletter
+ */
+export const SubscribeNewsletterBody = zod.object({
+  email: zod.string().email(),
+});
+
+export const SubscribeNewsletterResponse = zod.object({
+  success: zod.boolean(),
+  message: zod.string(),
+});
