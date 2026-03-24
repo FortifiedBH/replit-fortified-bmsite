@@ -8,19 +8,42 @@ import { Label } from "@/components/ui/label";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
+import { useState } from "react";
 import { useContact } from "@/hooks/use-contact";
 import { useNavigate } from "react-router-dom";
-import { MapPin, Phone, Mail, Loader2 } from "lucide-react";
+import { MapPin, Phone, Mail, Loader2, AlertCircle } from "lucide-react";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
+import type { ContactFormRequest } from "@workspace/api-client-react";
+
+const interestOptions = [
+  "Security as a Platform",
+  "Access Control",
+  "Intercom Systems",
+  "Live Video Alarm",
+  "Air Quality Monitoring",
+  "Guest Management & Workplace Solutions",
+  "Connectivity Solutions",
+  "Cabling Services",
+  "Security Assessment",
+] as const;
+
+const roleOptions = [
+  "Business Owner",
+  "Security Director",
+  "Consultant",
+  "IT Manager",
+  "Facility Manager",
+  "Other",
+] as const;
 
 const schema = z.object({
   firstName: z.string().min(1, "First name is required"),
   lastName: z.string().min(1, "Last name is required"),
   email: z.string().email("Invalid email address"),
   phone: z.string().optional(),
-  interest: z.string().optional(),
-  role: z.string().optional(),
+  interest: z.enum(interestOptions).optional(),
+  role: z.enum(roleOptions).optional(),
   message: z.string().optional()
 });
 
@@ -29,14 +52,28 @@ type FormValues = z.infer<typeof schema>;
 export default function Contact() {
   const navigate = useNavigate();
   const { mutate, isPending } = useContact();
+  const [submitError, setSubmitError] = useState<string | null>(null);
 
   const { register, handleSubmit, formState: { errors }, setValue, watch } = useForm<FormValues>({
     resolver: zodResolver(schema)
   });
 
   const onSubmit = (data: FormValues) => {
-    mutate({ data: data as any }, {
-      onSuccess: () => navigate("/thank-you")
+    setSubmitError(null);
+    const payload: ContactFormRequest = {
+      firstName: data.firstName,
+      lastName: data.lastName,
+      email: data.email,
+      phone: data.phone,
+      interest: data.interest,
+      role: data.role,
+      message: data.message,
+    };
+    mutate({ data: payload }, {
+      onSuccess: () => navigate("/thank-you"),
+      onError: (error) => {
+        setSubmitError(error?.message || "Something went wrong. Please try again.");
+      }
     });
   };
 
@@ -130,12 +167,12 @@ export default function Contact() {
 
                   <div className="space-y-2">
                     <Label>Select Your Interest</Label>
-                    <Select onValueChange={v => setValue("interest", v)}>
+                    <Select onValueChange={v => setValue("interest", v as FormValues["interest"])}>
                       <SelectTrigger className="bg-white h-12">
                         <SelectValue placeholder="What are you looking for?" />
                       </SelectTrigger>
                       <SelectContent>
-                        {["Security as a Platform", "Access Control", "Intercom Systems", "Live Video Alarm", "Air Quality Monitoring", "Guest Management & Workplace Solutions", "Connectivity Solutions", "Cabling Services", "Security Assessment"].map(opt => (
+                        {interestOptions.map(opt => (
                           <SelectItem key={opt} value={opt}>{opt}</SelectItem>
                         ))}
                       </SelectContent>
@@ -144,8 +181,8 @@ export default function Contact() {
 
                   <div className="space-y-4 pt-4">
                     <Label>Who Are you?</Label>
-                    <RadioGroup onValueChange={v => setValue("role", v)} className="grid grid-cols-2 md:grid-cols-3 gap-4">
-                      {["Business Owner", "Security Director", "Consultant", "IT Manager", "Facility Manager", "Other"].map(role => (
+                    <RadioGroup onValueChange={v => setValue("role", v as FormValues["role"])} className="grid grid-cols-2 md:grid-cols-3 gap-4">
+                      {roleOptions.map(role => (
                         <div key={role} className="flex items-center space-x-2">
                           <RadioGroupItem value={role} id={role} />
                           <Label htmlFor={role} className="font-normal cursor-pointer">{role}</Label>
@@ -162,6 +199,13 @@ export default function Contact() {
                   <p className="text-xs text-muted-foreground">
                     By submitting this form you agree to our Privacy Policy. Optimum may contact you via email or phone for scheduling or marketing purposes.
                   </p>
+
+                  {submitError && (
+                    <div className="flex items-center gap-2 p-4 bg-red-50 border border-red-200 text-red-700 rounded-lg">
+                      <AlertCircle className="w-5 h-5 shrink-0" />
+                      <p className="text-sm">{submitError}</p>
+                    </div>
+                  )}
 
                   <Button type="submit" size="lg" className="w-full h-14" disabled={isPending}>
                     {isPending ? <Loader2 className="w-6 h-6 animate-spin" /> : "Submit Request"}

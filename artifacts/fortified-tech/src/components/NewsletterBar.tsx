@@ -4,7 +4,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { Button } from "./ui/button";
 import { useNewsletter } from "@/hooks/use-newsletter";
-import { Mail, CheckCircle, Loader2 } from "lucide-react";
+import { Mail, CheckCircle, Loader2, AlertCircle } from "lucide-react";
 import { FadeIn } from "./AnimatedSection";
 
 const schema = z.object({
@@ -13,6 +13,7 @@ const schema = z.object({
 
 export function NewsletterBar() {
   const [success, setSuccess] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const { mutate, isPending } = useNewsletter();
   
   const { register, handleSubmit, formState: { errors }, reset } = useForm({
@@ -20,11 +21,15 @@ export function NewsletterBar() {
   });
 
   const onSubmit = (data: { email: string }) => {
+    setSubmitError(null);
     mutate({ data }, {
       onSuccess: () => {
         setSuccess(true);
         reset();
         setTimeout(() => setSuccess(false), 5000);
+      },
+      onError: (error) => {
+        setSubmitError(error?.message || "Subscription failed. Please try again.");
       }
     });
   };
@@ -55,6 +60,12 @@ export function NewsletterBar() {
               {isPending ? <Loader2 className="w-5 h-5 animate-spin" /> : success ? <CheckCircle className="w-5 h-5" /> : "Subscribe"}
             </Button>
           </form>
+          {submitError && (
+            <div className="flex items-center justify-center gap-2 mt-4 text-red-300">
+              <AlertCircle className="w-4 h-4" />
+              <p className="text-sm">{submitError}</p>
+            </div>
+          )}
           <p className="text-sm text-primary-foreground/50 mt-6 font-sans">
             By subscribing, you agree to our privacy policy
           </p>
