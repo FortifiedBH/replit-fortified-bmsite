@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
-import { useForm } from "react-hook-form";
+import { useForm, Controller } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { useState } from "react";
@@ -54,7 +54,7 @@ export default function Contact() {
   const { mutate, isPending } = useContact();
   const [submitError, setSubmitError] = useState<string | null>(null);
 
-  const { register, handleSubmit, formState: { errors }, setValue, watch } = useForm<FormValues>({
+  const { register, handleSubmit, formState: { errors }, control } = useForm<FormValues>({
     resolver: zodResolver(schema)
   });
 
@@ -82,7 +82,7 @@ export default function Contact() {
       <Breadcrumbs items={[{ label: "Contact Us" }]} />
       
       <section className="bg-primary py-24 relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=1920&q=80')] opacity-10 bg-cover mix-blend-overlay"></div>
+        <div className="absolute inset-0 bg-primary/20"></div>
         <div className="max-w-7xl mx-auto px-4 relative z-10 text-center">
           <FadeIn>
             <h1 className="text-5xl md:text-6xl font-display text-white mb-6">Contact Us</h1>
@@ -167,28 +167,40 @@ export default function Contact() {
 
                   <div className="space-y-2">
                     <Label>Select Your Interest</Label>
-                    <Select onValueChange={v => setValue("interest", v as FormValues["interest"])}>
-                      <SelectTrigger className="bg-white h-12">
-                        <SelectValue placeholder="What are you looking for?" />
-                      </SelectTrigger>
-                      <SelectContent>
-                        {interestOptions.map(opt => (
-                          <SelectItem key={opt} value={opt}>{opt}</SelectItem>
-                        ))}
-                      </SelectContent>
-                    </Select>
+                    <Controller
+                      name="interest"
+                      control={control}
+                      render={({ field }) => (
+                        <Select value={field.value} onValueChange={field.onChange}>
+                          <SelectTrigger className="bg-white h-12">
+                            <SelectValue placeholder="What are you looking for?" />
+                          </SelectTrigger>
+                          <SelectContent>
+                            {interestOptions.map(opt => (
+                              <SelectItem key={opt} value={opt}>{opt}</SelectItem>
+                            ))}
+                          </SelectContent>
+                        </Select>
+                      )}
+                    />
                   </div>
 
                   <div className="space-y-4 pt-4">
                     <Label>Who Are you?</Label>
-                    <RadioGroup onValueChange={v => setValue("role", v as FormValues["role"])} className="grid grid-cols-2 md:grid-cols-3 gap-4">
-                      {roleOptions.map(role => (
-                        <div key={role} className="flex items-center space-x-2">
-                          <RadioGroupItem value={role} id={role} />
-                          <Label htmlFor={role} className="font-normal cursor-pointer">{role}</Label>
-                        </div>
-                      ))}
-                    </RadioGroup>
+                    <Controller
+                      name="role"
+                      control={control}
+                      render={({ field }) => (
+                        <RadioGroup value={field.value} onValueChange={field.onChange} className="grid grid-cols-2 md:grid-cols-3 gap-4">
+                          {roleOptions.map(role => (
+                            <div key={role} className="flex items-center space-x-2">
+                              <RadioGroupItem value={role} id={role} />
+                              <Label htmlFor={role} className="font-normal cursor-pointer">{role}</Label>
+                            </div>
+                          ))}
+                        </RadioGroup>
+                      )}
+                    />
                   </div>
 
                   <div className="space-y-2 pt-4">
