@@ -3,7 +3,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PlaceholderImage } from "@/components/PlaceholderImage";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
-import { Link } from "wouter";
+import { Link } from "react-router-dom";
 import { Calendar, User, Tag } from "lucide-react";
 
 interface BlogPostLayoutProps {
@@ -66,7 +66,7 @@ export function BlogPostLayout({ title, category, date, author, imageText }: Blo
         <div className="max-w-3xl mx-auto px-4 text-center">
           <FadeIn>
             <h2 className="text-3xl font-display text-primary mb-6">Elevate Security. Simplify Management. Start Today.</h2>
-            <Button variant="primary" size="lg" asChild><Link href="/contact-us">Get In Touch</Link></Button>
+            <Button variant="primary" size="lg" asChild><Link to="/contact-us">Get In Touch</Link></Button>
           </FadeIn>
         </div>
       </section>

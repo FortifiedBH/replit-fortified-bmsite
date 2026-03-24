@@ -96,12 +96,12 @@ Generated React Query hooks and fetch client from the OpenAPI spec (e.g. `useHea
 React + Vite corporate marketing website for Fortified Technologies. Dark navy (#0a1628) + lime green (#c8e635) branding with Outfit (body) and Bakbak One (headings) fonts.
 
 - **27 pages**: Home, Contact, Thank You, Customers, Blog, Gallery, FAQ & Glossary, About Us, Our Partners, Use Cases, Industries, Resources, 9 service pages, 3 blog posts, 3 category archives
-- **Routing**: wouter with `import.meta.env.BASE_URL` as base path
+- **Routing**: react-router-dom with `import.meta.env.BASE_URL` as basename
 - **Key routes**: `/`, `/contact-us`, `/thank-you`, `/blog`, `/services/*`, `/resources/*`, `/category/*`
 - **Blog post routes**: `/the-future-of-cloud-based-security-systems`, `/network-integration-strategies-for-distributed-organizations`, `/smart-technology-solutions-for-modern-businesses`
 - **Shared components**: Layout (sticky header with mega-menu + footer), NewsletterBar, Breadcrumbs, AnimatedSection
 - **Forms**: Contact form POSTs to `/api/contact`, Newsletter subscribes to `/api/newsletter`
-- **Dependencies**: @tanstack/react-query, wouter, framer-motion, react-hook-form, @hookform/resolvers, tailwind-merge, clsx, lucide-react, @radix-ui/* components
+- **Dependencies**: @tanstack/react-query, react-router-dom, framer-motion, react-hook-form, @hookform/resolvers, tailwind-merge, clsx, lucide-react, @radix-ui/* components
 
 ### `scripts` (`@workspace/scripts`)
 

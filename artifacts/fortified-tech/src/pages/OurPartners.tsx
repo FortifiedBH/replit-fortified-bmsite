@@ -2,7 +2,7 @@ import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
-import { Link } from "wouter";
+import { Link } from "react-router-dom";
 
 export default function OurPartners() {
   const techPartners = ["Schneider Electric", "Eaton", "APC", "Jabra GN", "Yealink", "Microsoft Teams", "Zoom", "Fluke", "Leviton", "Panduit", "Avaya", "Verkada", "Grandstream", "Ubiquiti"];
@@ -18,7 +18,7 @@ export default function OurPartners() {
             <p className="text-xl text-white/80 font-sans max-w-3xl mx-auto mb-10">
               Navigating security and connectivity technology can be complex. That's why we don't expect you to do it alone.
             </p>
-            <Button variant="accent" size="lg" asChild><Link href="#tech-partners">Discover Now</Link></Button>
+            <Button variant="accent" size="lg" asChild><Link to="#tech-partners">Discover Now</Link></Button>
           </FadeIn>
         </div>
       </section>
@@ -56,7 +56,7 @@ export default function OurPartners() {
                   <div className="flex-1">
                     <h3 className="text-3xl font-display text-primary mb-6">{p.name}</h3>
                     <p className="text-lg text-muted-foreground font-sans mb-8 leading-relaxed">{p.desc}</p>
-                    <Button variant="outline" asChild><Link href="/contact-us">Contact Us</Link></Button>
+                    <Button variant="outline" asChild><Link to="/contact-us">Contact Us</Link></Button>
                   </div>
                 </div>
               </FadeIn>

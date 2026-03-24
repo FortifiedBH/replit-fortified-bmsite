@@ -3,7 +3,7 @@ import { FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { PlaceholderImage } from "@/components/PlaceholderImage";
-import { Link } from "wouter";
+import { Link } from "react-router-dom";
 import { Shield, Server, Activity, Users, ChevronRight, Star } from "lucide-react";
 
 export default function Home() {
@@ -40,8 +40,8 @@ export default function Home() {
               Deliver confidence, security, and reliability where it matters most for you. We don't invent the platforms, we make them work for you.
             </p>
             <div className="flex flex-wrap gap-4">
-              <Button variant="accent" size="lg" asChild><Link href="/services/proactive-security">Explore Our Services</Link></Button>
-              <Button variant="outline" size="lg" className="border-white text-white hover:bg-white hover:text-primary" asChild><Link href="/contact-us">Request A Quote</Link></Button>
+              <Button variant="accent" size="lg" asChild><Link to="/services/proactive-security">Explore Our Services</Link></Button>
+              <Button variant="outline" size="lg" className="border-white text-white hover:bg-white hover:text-primary" asChild><Link to="/contact-us">Request A Quote</Link></Button>
             </div>
           </FadeIn>
         </div>
@@ -68,7 +68,7 @@ export default function Home() {
                     </div>
                     <h4 className="font-display text-xl text-primary mb-3">{prop.title}</h4>
                     <p className="text-muted-foreground font-sans mb-6">{prop.desc}</p>
-                    <Link href="/resources/about-us" className="text-primary font-display text-sm tracking-wider uppercase flex items-center hover:text-accent transition-colors">
+                    <Link to="/resources/about-us" className="text-primary font-display text-sm tracking-wider uppercase flex items-center hover:text-accent transition-colors">
                       Learn More <ChevronRight className="w-4 h-4 ml-1" />
                     </Link>
                   </CardContent>
@@ -98,14 +98,14 @@ export default function Home() {
               <p className="text-lg text-muted-foreground font-sans">Our value is in bridging the gap between powerful technologies and real-world application. Discover comprehensive integration.</p>
             </FadeIn>
             <FadeIn delay={0.2}>
-              <Button asChild><Link href="/contact-us">Request Quote</Link></Button>
+              <Button asChild><Link to="/contact-us">Request Quote</Link></Button>
             </FadeIn>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {services.map((srv, i) => (
               <FadeIn key={i} delay={i * 0.05}>
-                <Link href={srv.link}>
+                <Link to={srv.link}>
                   <Card className="group cursor-pointer hover:border-accent transition-colors h-full bg-muted/30">
                     <CardContent className="p-8">
                       <Activity className="w-8 h-8 text-primary/40 group-hover:text-accent transition-colors mb-6" />
@@ -149,7 +149,7 @@ export default function Home() {
             ))}
           </div>
           <div className="text-center mt-12">
-            <Button variant="outline" className="border-white text-white hover:bg-white hover:text-primary" asChild><Link href="/customers">Read All Testimonials</Link></Button>
+            <Button variant="outline" className="border-white text-white hover:bg-white hover:text-primary" asChild><Link to="/customers">Read All Testimonials</Link></Button>
           </div>
         </div>
       </section>

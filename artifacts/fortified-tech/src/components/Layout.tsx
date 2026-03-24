@@ -1,5 +1,5 @@
 import { ReactNode } from "react";
-import { Link, useLocation } from "wouter";
+import { Link, useLocation } from "react-router-dom";
 import { Phone, Shield, Menu, X, ChevronDown } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Button } from "./ui/button";
@@ -45,7 +45,7 @@ const NAV_LINKS = [
 function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [location] = useLocation();
+  const location = useLocation();
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 20);
@@ -55,7 +55,7 @@ function Header() {
 
   useEffect(() => {
     setMobileOpen(false);
-  }, [location]);
+  }, [location.pathname]);
 
   return (
     <header className={cn(
@@ -63,7 +63,7 @@ function Header() {
       isScrolled ? "bg-primary/95 backdrop-blur-md border-primary/20 shadow-lg py-2" : "bg-primary border-transparent py-4"
     )}>
       <div className="max-w-7xl mx-auto px-4 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-3 group">
+        <Link to="/" className="flex items-center gap-3 group">
           <div className="bg-accent p-2 rounded-lg group-hover:scale-105 transition-transform">
             <Shield className="w-6 h-6 text-primary" />
           </div>
@@ -82,14 +82,14 @@ function Header() {
               </button>
               <div className="absolute top-full left-0 w-64 bg-white shadow-xl opacity-0 translate-y-4 invisible group-hover:opacity-100 group-hover:translate-y-0 group-hover:visible transition-all duration-200 border-t-4 border-accent">
                 {nav.items.map(item => (
-                  <Link key={item.name} href={item.href} className="block px-6 py-3 text-sm font-sans text-primary hover:bg-muted hover:text-accent transition-colors border-b border-border/50 last:border-0">
+                  <Link key={item.name} to={item.href} className="block px-6 py-3 text-sm font-sans text-primary hover:bg-muted hover:text-accent transition-colors border-b border-border/50 last:border-0">
                     {item.name}
                   </Link>
                 ))}
               </div>
             </div>
           ))}
-          <Link href="/contact-us" className="font-display text-sm tracking-wider text-white/90 uppercase hover:text-accent transition-colors">
+          <Link to="/contact-us" className="font-display text-sm tracking-wider text-white/90 uppercase hover:text-accent transition-colors">
             Contact
           </Link>
         </nav>
@@ -132,14 +132,14 @@ function Header() {
                   <div className="font-display text-accent mb-2 uppercase tracking-widest text-sm">{nav.name}</div>
                   <div className="flex flex-col gap-3 pl-4 border-l border-white/10">
                     {nav.items.map(item => (
-                      <Link key={item.name} href={item.href} className="text-white/80 hover:text-white font-sans text-sm">
+                      <Link key={item.name} to={item.href} className="text-white/80 hover:text-white font-sans text-sm">
                         {item.name}
                       </Link>
                     ))}
                   </div>
                 </div>
               ))}
-              <Link href="/contact-us" className="font-display text-white text-lg uppercase tracking-wider mt-4">Contact Us</Link>
+              <Link to="/contact-us" className="font-display text-white text-lg uppercase tracking-wider mt-4">Contact Us</Link>
               <div className="mt-8 pt-8 border-t border-white/10 flex flex-col gap-4">
                 <a href="tel:18448524299" className="flex items-center gap-2 text-white font-display text-lg">
                   <Phone className="w-5 h-5 text-accent" /> +1 (844) 852-4299
@@ -164,7 +164,7 @@ function Footer() {
       <div className="max-w-7xl mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
           <div className="lg:col-span-2">
-            <Link href="/" className="flex items-center gap-3 mb-6">
+            <Link to="/" className="flex items-center gap-3 mb-6">
               <Shield className="w-8 h-8 text-accent" />
               <div className="flex flex-col">
                 <span className="font-display text-2xl text-white tracking-widest leading-none">FORTIFIED</span>
@@ -183,33 +183,33 @@ function Footer() {
           <div>
             <h4 className="font-display text-lg mb-6 uppercase tracking-wider">Services</h4>
             <ul className="flex flex-col gap-3 font-sans text-white/60">
-              <li><Link href="/services/proactive-security" className="hover:text-accent transition-colors">Video Security</Link></li>
-              <li><Link href="/services/access-control" className="hover:text-accent transition-colors">Access Control</Link></li>
-              <li><Link href="/services/intercom-systems" className="hover:text-accent transition-colors">Intercom Systems</Link></li>
-              <li><Link href="/services/live-video-alarm" className="hover:text-accent transition-colors">Live Video Alarm</Link></li>
-              <li><Link href="/services/air-quality-monitoring" className="hover:text-accent transition-colors">Air Quality</Link></li>
+              <li><Link to="/services/proactive-security" className="hover:text-accent transition-colors">Video Security</Link></li>
+              <li><Link to="/services/access-control" className="hover:text-accent transition-colors">Access Control</Link></li>
+              <li><Link to="/services/intercom-systems" className="hover:text-accent transition-colors">Intercom Systems</Link></li>
+              <li><Link to="/services/live-video-alarm" className="hover:text-accent transition-colors">Live Video Alarm</Link></li>
+              <li><Link to="/services/air-quality-monitoring" className="hover:text-accent transition-colors">Air Quality</Link></li>
             </ul>
           </div>
 
           <div>
             <h4 className="font-display text-lg mb-6 uppercase tracking-wider">Company</h4>
             <ul className="flex flex-col gap-3 font-sans text-white/60">
-              <li><Link href="/resources/about-us" className="hover:text-accent transition-colors">About Us</Link></li>
-              <li><Link href="/our-partners" className="hover:text-accent transition-colors">Our Partners</Link></li>
-              <li><Link href="/gallery" className="hover:text-accent transition-colors">Gallery</Link></li>
-              <li><Link href="/contact-us" className="hover:text-accent transition-colors">Contact</Link></li>
+              <li><Link to="/resources/about-us" className="hover:text-accent transition-colors">About Us</Link></li>
+              <li><Link to="/our-partners" className="hover:text-accent transition-colors">Our Partners</Link></li>
+              <li><Link to="/gallery" className="hover:text-accent transition-colors">Gallery</Link></li>
+              <li><Link to="/contact-us" className="hover:text-accent transition-colors">Contact</Link></li>
             </ul>
           </div>
 
           <div>
             <h4 className="font-display text-lg mb-6 uppercase tracking-wider">Resources</h4>
             <ul className="flex flex-col gap-3 font-sans text-white/60 mb-8">
-              <li><Link href="/industries" className="hover:text-accent transition-colors">Industries</Link></li>
-              <li><Link href="/use-cases" className="hover:text-accent transition-colors">Use Cases</Link></li>
+              <li><Link to="/industries" className="hover:text-accent transition-colors">Industries</Link></li>
+              <li><Link to="/use-cases" className="hover:text-accent transition-colors">Use Cases</Link></li>
             </ul>
             <h4 className="font-display text-lg mb-4 uppercase tracking-wider">Consultation</h4>
             <ul className="flex flex-col gap-3 font-sans text-white/60">
-              <li><Link href="/contact-us" className="text-accent hover:text-white transition-colors">Request Quote</Link></li>
+              <li><Link to="/contact-us" className="text-accent hover:text-white transition-colors">Request Quote</Link></li>
               <li><a href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/" target="_blank" rel="noreferrer" className="text-accent hover:text-white transition-colors">Book a Call</a></li>
             </ul>
           </div>
@@ -220,11 +220,11 @@ function Footer() {
             2026 © Fortified Technologies. All rights reserved.
           </p>
           <div className="flex items-center gap-6 text-sm font-sans text-white/60">
-            <Link href="#" className="hover:text-white transition-colors">Terms & Conditions</Link>
-            <Link href="#" className="hover:text-white transition-colors">Privacy Policy</Link>
+            <Link to="/terms" className="hover:text-white transition-colors">Terms & Conditions</Link>
+            <Link to="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
             <span className="w-px h-4 bg-white/20"></span>
-            <a href="#" className="hover:text-accent transition-colors uppercase tracking-wider font-display">YouTube</a>
-            <a href="#" className="hover:text-accent transition-colors uppercase tracking-wider font-display">LinkedIn</a>
+            <a href="https://www.youtube.com/@fortifiedtechnologies" target="_blank" rel="noreferrer" className="hover:text-accent transition-colors uppercase tracking-wider font-display">YouTube</a>
+            <a href="https://www.linkedin.com/company/fortified-technologies/" target="_blank" rel="noreferrer" className="hover:text-accent transition-colors uppercase tracking-wider font-display">LinkedIn</a>
           </div>
         </div>
       </div>
@@ -233,11 +233,11 @@ function Footer() {
 }
 
 export function Layout({ children }: { children: ReactNode }) {
-  const [location] = useLocation();
+  const location = useLocation();
   
   useEffect(() => {
     window.scrollTo(0, 0);
-  }, [location]);
+  }, [location.pathname]);
 
   return (
     <div className="flex flex-col min-h-screen bg-background">

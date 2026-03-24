@@ -1,7 +1,7 @@
 import { Layout } from "@/components/Layout";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
-import { Link } from "wouter";
+import { Link } from "react-router-dom";
 import { CheckCircle2 } from "lucide-react";
 
 export default function ThankYou() {
@@ -18,7 +18,7 @@ export default function ThankYou() {
             <p className="text-xl text-muted-foreground font-sans mb-10">
               We've received your request. Secure your future with expert technology solutions tailored to your unique business needs. Our team will be in touch shortly.
             </p>
-            <Button size="lg" asChild><Link href="/">Return Home</Link></Button>
+            <Button size="lg" asChild><Link to="/">Return Home</Link></Button>
           </FadeIn>
         </div>
       </section>

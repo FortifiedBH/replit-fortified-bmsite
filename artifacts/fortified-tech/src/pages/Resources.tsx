@@ -2,7 +2,7 @@ import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Card, CardContent } from "@/components/ui/card";
-import { Link } from "wouter";
+import { Link } from "react-router-dom";
 import { BookOpen, HelpCircle, Users, ArrowRight } from "lucide-react";
 
 export default function Resources() {
@@ -25,7 +25,7 @@ export default function Resources() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid md:grid-cols-3 gap-8">
             <FadeIn delay={0.1}>
-              <Link href="/resources/about-us">
+              <Link to="/resources/about-us">
                 <Card className="h-full hover:border-accent group bg-muted cursor-pointer transition-colors">
                   <CardContent className="p-8 text-center">
                     <Users className="w-12 h-12 text-primary mx-auto mb-6 group-hover:text-accent transition-colors" />
@@ -38,7 +38,7 @@ export default function Resources() {
             </FadeIn>
             
             <FadeIn delay={0.2}>
-              <Link href="/blog">
+              <Link to="/blog">
                 <Card className="h-full hover:border-accent group bg-muted cursor-pointer transition-colors">
                   <CardContent className="p-8 text-center">
                     <BookOpen className="w-12 h-12 text-primary mx-auto mb-6 group-hover:text-accent transition-colors" />
@@ -51,7 +51,7 @@ export default function Resources() {
             </FadeIn>
 
             <FadeIn delay={0.3}>
-              <Link href="/resources/faq-glossary">
+              <Link to="/resources/faq-glossary">
                 <Card className="h-full hover:border-accent group bg-muted cursor-pointer transition-colors">
                   <CardContent className="p-8 text-center">
                     <HelpCircle className="w-12 h-12 text-primary mx-auto mb-6 group-hover:text-accent transition-colors" />

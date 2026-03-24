@@ -2,7 +2,7 @@ import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
-import { Link } from "wouter";
+import { Link } from "react-router-dom";
 
 export default function Industries() {
   const industries = [
@@ -39,7 +39,7 @@ export default function Industries() {
                     <p className="text-muted-foreground font-sans text-lg">{ind.desc}</p>
                   </div>
                   <Button variant="outline" className="group-hover:bg-primary group-hover:text-white shrink-0" asChild>
-                    <Link href="/contact-us">Learn More</Link>
+                    <Link to="/contact-us">Learn More</Link>
                   </Button>
                 </div>
               </FadeIn>

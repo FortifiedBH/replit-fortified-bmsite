@@ -3,7 +3,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 import { PlaceholderImage } from "@/components/PlaceholderImage";
-import { Link } from "wouter";
+import { Link } from "react-router-dom";
 
 export default function Gallery() {
   return (
@@ -17,7 +17,7 @@ export default function Gallery() {
             <p className="text-xl text-white/80 font-sans max-w-3xl mx-auto mb-10">
               Find out how Fortified Technologies can raise your business' security and connectivity.
             </p>
-            <Button variant="accent" size="lg" asChild><Link href="/contact-us">Get In Touch</Link></Button>
+            <Button variant="accent" size="lg" asChild><Link to="/contact-us">Get In Touch</Link></Button>
           </FadeIn>
         </div>
       </section>

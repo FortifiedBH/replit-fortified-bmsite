@@ -2,7 +2,7 @@ import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Card, CardContent } from "@/components/ui/card";
-import { Link } from "wouter";
+import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 
 export function CategoryLayout({ activeCategory }: { activeCategory: string }) {
@@ -32,7 +32,7 @@ export function CategoryLayout({ activeCategory }: { activeCategory: string }) {
 
           <div className="flex flex-wrap justify-center gap-3 mb-16">
             {categories.map(cat => (
-              <Link key={cat} href={cat === "All" ? "/blog" : `/category/${cat.toLowerCase()}`} className={`px-6 py-2 font-display text-sm uppercase tracking-wider rounded-full transition-all ${activeCategory === cat ? 'bg-primary text-white shadow-md' : 'bg-muted text-muted-foreground hover:bg-border'}`}>
+              <Link key={cat} to={cat === "All" ? "/blog" : `/category/${cat.toLowerCase()}`} className={`px-6 py-2 font-display text-sm uppercase tracking-wider rounded-full transition-all ${activeCategory === cat ? 'bg-primary text-white shadow-md' : 'bg-muted text-muted-foreground hover:bg-border'}`}>
                 {cat}
               </Link>
             ))}
@@ -53,7 +53,7 @@ export function CategoryLayout({ activeCategory }: { activeCategory: string }) {
                       </div>
                       <h3 className="text-xl font-display text-primary mb-3 group-hover:text-accent transition-colors">{post.title}</h3>
                       <p className="text-muted-foreground font-sans text-sm mb-6 flex-grow">{post.excerpt}</p>
-                      <Link href={post.slug} className="inline-flex items-center text-primary font-display uppercase tracking-wider text-sm group-hover:text-accent transition-colors">
+                      <Link to={post.slug} className="inline-flex items-center text-primary font-display uppercase tracking-wider text-sm group-hover:text-accent transition-colors">
                         Read Article <ArrowRight className="w-4 h-4 ml-2" />
                       </Link>
                     </CardContent>

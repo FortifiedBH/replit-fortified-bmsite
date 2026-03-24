@@ -3,7 +3,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Link } from "wouter";
+import { Link } from "react-router-dom";
 import { Target, Flag, ShieldCheck, Zap, HeartHandshake, CheckCircle } from "lucide-react";
 
 export default function AboutUs() {
@@ -33,8 +33,8 @@ export default function AboutUs() {
                 <p>We offer cutting-edge technology paired with world-class service. Every project is delivered to the highest installation standards and backed by responsive, human support because our success is built on decades of earned trust.</p>
               </div>
               <div className="flex gap-4 mt-8">
-                <Button asChild><Link href="/services/proactive-security">Products & Services</Link></Button>
-                <Button variant="outline" asChild><Link href="/contact-us">Connect With Us</Link></Button>
+                <Button asChild><Link to="/services/proactive-security">Products & Services</Link></Button>
+                <Button variant="outline" asChild><Link to="/contact-us">Connect With Us</Link></Button>
               </div>
             </FadeIn>
             <FadeIn delay={0.2}>

@@ -3,7 +3,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Link } from "wouter";
+import { Link } from "react-router-dom";
 import { Star, Quote } from "lucide-react";
 
 export default function Customers() {
@@ -95,7 +95,7 @@ export default function Customers() {
           <FadeIn>
             <h2 className="text-4xl font-display text-white mb-6">Elevate Security. Simplify Management. Start Today.</h2>
             <p className="text-xl text-white/80 font-sans mb-10">Find out how Fortified Technologies can raise your business' security and connectivity.</p>
-            <Button variant="accent" size="lg" asChild><Link href="/contact-us">Get In Touch</Link></Button>
+            <Button variant="accent" size="lg" asChild><Link to="/contact-us">Get In Touch</Link></Button>
           </FadeIn>
         </div>
       </section>

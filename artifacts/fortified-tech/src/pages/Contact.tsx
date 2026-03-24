@@ -9,7 +9,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { useContact } from "@/hooks/use-contact";
-import { useLocation } from "wouter";
+import { useNavigate } from "react-router-dom";
 import { MapPin, Phone, Mail, Loader2 } from "lucide-react";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
@@ -27,7 +27,7 @@ const schema = z.object({
 type FormValues = z.infer<typeof schema>;
 
 export default function Contact() {
-  const [, setLocation] = useLocation();
+  const navigate = useNavigate();
   const { mutate, isPending } = useContact();
 
   const { register, handleSubmit, formState: { errors }, setValue, watch } = useForm<FormValues>({
@@ -36,7 +36,7 @@ export default function Contact() {
 
   const onSubmit = (data: FormValues) => {
     mutate({ data: data as any }, {
-      onSuccess: () => setLocation("/thank-you")
+      onSuccess: () => navigate("/thank-you")
     });
   };
 

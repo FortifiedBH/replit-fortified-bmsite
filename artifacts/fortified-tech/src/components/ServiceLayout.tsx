@@ -4,7 +4,7 @@ import { PlaceholderImage } from "@/components/PlaceholderImage";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
-import { Link } from "wouter";
+import { Link } from "react-router-dom";
 import { CheckCircle2, ShieldCheck, Zap, Activity } from "lucide-react";
 
 export interface ServiceLayoutProps {
@@ -40,7 +40,7 @@ export function ServiceLayout({ title, heading, tagline, introHeading, introText
               {tagline}
             </p>
             <div className="flex flex-wrap gap-4">
-              <Button variant="accent" asChild><Link href="/contact-us">Connect Us Now</Link></Button>
+              <Button variant="accent" asChild><Link to="/contact-us">Connect Us Now</Link></Button>
             </div>
           </FadeIn>
         </div>
@@ -55,7 +55,7 @@ export function ServiceLayout({ title, heading, tagline, introHeading, introText
               <p className="text-lg text-muted-foreground font-sans leading-relaxed mb-8">
                 {introText}
               </p>
-              <Button variant="outline" asChild><Link href="/contact-us">Speak to an Expert</Link></Button>
+              <Button variant="outline" asChild><Link to="/contact-us">Speak to an Expert</Link></Button>
             </FadeIn>
             <FadeIn delay={0.2}>
               <div className="grid sm:grid-cols-2 gap-6">
@@ -95,7 +95,7 @@ export function ServiceLayout({ title, heading, tagline, introHeading, introText
                   </CardHeader>
                   <CardContent className="flex-grow flex flex-col justify-between">
                     <p className="text-muted-foreground font-sans mb-8">{sol.text}</p>
-                    <Link href="/contact-us" className="text-accent hover:text-primary font-display tracking-wider text-sm flex items-center transition-colors uppercase">
+                    <Link to="/contact-us" className="text-accent hover:text-primary font-display tracking-wider text-sm flex items-center transition-colors uppercase">
                       Discover Now <ChevronRight className="w-4 h-4 ml-1" />
                     </Link>
                   </CardContent>
@@ -114,7 +114,7 @@ export function ServiceLayout({ title, heading, tagline, introHeading, introText
             <h2 className="text-4xl font-display text-white mb-6">Elevate Security. Simplify Management. Start Today.</h2>
             <p className="text-xl text-white/80 font-sans mb-10">Find out how Fortified Technologies can raise your business' security and connectivity.</p>
             <div className="flex flex-wrap justify-center gap-4">
-              <Button variant="accent" size="lg" asChild><Link href="/contact-us">Build A Quote</Link></Button>
+              <Button variant="accent" size="lg" asChild><Link to="/contact-us">Build A Quote</Link></Button>
               <Button variant="outline" className="border-white text-white hover:bg-white hover:text-primary" size="lg" asChild>
                 <a href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/" target="_blank" rel="noreferrer">Book Virtual Call</a>
               </Button>
