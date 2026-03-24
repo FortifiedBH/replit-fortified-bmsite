@@ -220,8 +220,8 @@ function Footer() {
             2026 © Fortified Technologies. All rights reserved.
           </p>
           <div className="flex items-center gap-6 text-sm font-sans text-white/60">
-            <Link to="/terms" className="hover:text-white transition-colors">Terms & Conditions</Link>
-            <Link to="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
+            <span className="hover:text-white transition-colors cursor-pointer">Terms & Conditions</span>
+            <span className="hover:text-white transition-colors cursor-pointer">Privacy Policy</span>
             <span className="w-px h-4 bg-white/20"></span>
             <a href="https://www.youtube.com/@fortifiedtechnologies" target="_blank" rel="noreferrer" className="hover:text-accent transition-colors uppercase tracking-wider font-display">YouTube</a>
             <a href="https://www.linkedin.com/company/fortified-technologies/" target="_blank" rel="noreferrer" className="hover:text-accent transition-colors uppercase tracking-wider font-display">LinkedIn</a>

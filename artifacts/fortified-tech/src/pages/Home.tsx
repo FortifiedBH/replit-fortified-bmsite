@@ -1,4 +1,5 @@
 import { Layout } from "@/components/Layout";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -22,6 +23,7 @@ export default function Home() {
 
   return (
     <Layout>
+      <Breadcrumbs items={[{ label: "Home" }]} />
       {/* Hero */}
       <section className="relative min-h-[90vh] flex items-center bg-primary overflow-hidden">
         <div className="absolute inset-0 z-0">
