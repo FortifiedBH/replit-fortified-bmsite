@@ -1,3 +1,4 @@
+import { ReactNode } from "react";
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PlaceholderImage } from "@/components/PlaceholderImage";
@@ -12,9 +13,11 @@ interface BlogPostLayoutProps {
   date: string;
   author: string;
   imageText: string;
+  metaDescription: string;
+  children?: ReactNode;
 }
 
-export function BlogPostLayout({ title, category, date, author, imageText }: BlogPostLayoutProps) {
+export function BlogPostLayout({ title, category, date, author, imageText, metaDescription, children }: BlogPostLayoutProps) {
   return (
     <Layout>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: category, href: `/category/${category.toLowerCase()}` }, { label: title }]} />
@@ -42,21 +45,10 @@ export function BlogPostLayout({ title, category, date, author, imageText }: Blo
             
             <div className="prose prose-lg prose-headings:font-display prose-headings:uppercase prose-headings:tracking-wide prose-a:text-accent hover:prose-a:text-primary max-w-none font-sans text-muted-foreground">
               <blockquote className="border-l-4 border-accent pl-6 italic text-primary font-medium text-xl bg-muted py-4 pr-4 rounded-r-lg">
-                "Exploring how modern organizations are transforming their security infrastructure to meet the demands of tomorrow."
+                "{metaDescription}"
               </blockquote>
               
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-              
-              <h2>The Evolution of Integration</h2>
-              <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-              
-              <ul>
-                <li>Scalable architecture for growing environments</li>
-                <li>Centralized management systems</li>
-                <li>Proactive threat detection algorithms</li>
-              </ul>
-
-              <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+              {children}
             </div>
           </FadeIn>
         </div>
