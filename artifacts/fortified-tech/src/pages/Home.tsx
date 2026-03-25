@@ -140,7 +140,7 @@ export default function Home() {
             >
               <h1
                 className="font-display uppercase leading-tight"
-                style={{ color: "#ffffff", fontSize: "clamp(2rem, 3.5vw, 46px)", marginBottom: "1.25rem" }}
+                style={{ color: "#ffffff", fontSize: "36.64px", marginBottom: "1.25rem" }}
               >
                 Secure Your Business with{" "}
                 <span style={{ color: "#E0F479" }}>Seamless</span>{" "}
