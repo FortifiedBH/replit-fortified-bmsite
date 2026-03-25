@@ -246,10 +246,10 @@ export default function Home() {
               <div className="relative">
                 {/* Main photo */}
                 <Img
-                  src={IMG.officeLifestyle}
+                  src={IMG.liveVideoAlarm}
                   alt="Fortified Technologies team meeting"
                   className="w-full object-cover"
-                  style={{ height: "440px", display: "block" }}
+                  style={{ height: "500px", display: "block" }}
                 />
                 {/* Volt overlay card — anchored bottom-right, overlapping */}
                 <div
@@ -257,9 +257,9 @@ export default function Home() {
                   style={{
                     bottom: "-24px",
                     right: "-24px",
-                    width: "220px",
+                    width: "250px",
                     background: "#E0F479",
-                    padding: "20px",
+                    padding: "24px",
                   }}
                 >
                   {/* Watermark text */}
@@ -314,7 +314,7 @@ export default function Home() {
               >
                 About Us
               </span>
-              <h2 className="font-display uppercase mb-6" style={{ color: "rgb(0,31,62)", fontSize: "46px", lineHeight: 1.1 }}>
+              <h2 className="font-display uppercase mb-6" style={{ color: "rgb(0,31,62)", fontSize: "56px", lineHeight: 1.05 }}>
                 The Fortified Difference
               </h2>
               <p className="font-sans mb-3" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
