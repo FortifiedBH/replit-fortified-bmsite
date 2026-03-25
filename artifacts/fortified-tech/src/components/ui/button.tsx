@@ -5,10 +5,10 @@ import { cn } from "@/lib/utils";
 const variantStyles = {
   primary: "bg-[#C8F8A9] text-[#0F3D3A] hover:bg-[#0F3D3A] hover:text-[#F2F5F1] rounded-[6px]",
   accent:  "bg-[#C8F8A9] text-[#0F3D3A] hover:bg-[#0F3D3A] hover:text-[#F2F5F1] rounded-[6px]",
-  outline: "border-2 border-[#001F3E] text-[#001F3E] hover:bg-[#001F3E] hover:text-white rounded-[6px]",
-  ghost:   "hover:bg-[#F4F5F1] text-[#001F3E] rounded-[6px]",
+  outline: "bg-[#C8F8A9] text-[#0F3D3A] hover:bg-[#0F3D3A] hover:text-[#F2F5F1] rounded-[6px]",
+  ghost:   "bg-[#C8F8A9] text-[#0F3D3A] hover:bg-[#0F3D3A] hover:text-[#F2F5F1] rounded-[6px]",
   default: "bg-[#C8F8A9] text-[#0F3D3A] hover:bg-[#0F3D3A] hover:text-[#F2F5F1] rounded-[6px]",
-  white:   "bg-white text-[#001F3E] hover:bg-[#F4F5F1] rounded-[6px]",
+  white:   "bg-[#C8F8A9] text-[#0F3D3A] hover:bg-[#0F3D3A] hover:text-[#F2F5F1] rounded-[6px]",
 };
 
 const sizeStyles = {

@@ -123,10 +123,10 @@ export default function Home() {
                 <Button size="lg" asChild>
                   <Link to="/services/proactive-security">Explore Our Services</Link>
                 </Button>
-                <Button variant="outline" size="lg" className="border-white text-white hover:bg-white hover:text-[#001F3E]" asChild>
+                <Button variant="outline" size="lg" asChild>
                   <Link to="/contact-us">Request A Quote</Link>
                 </Button>
-                <Button variant="outline" size="lg" className="border-white/50 text-white/80 hover:bg-white hover:text-[#001F3E]" asChild>
+                <Button variant="outline" size="lg" asChild>
                   <a href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/" target="_blank" rel="noreferrer">Book a Virtual Call</a>
                 </Button>
               </div>
@@ -156,10 +156,7 @@ export default function Home() {
                   <CardContent className="p-6">
                     <h4 className="font-display text-lg mb-3 uppercase" style={{ color: "#001F3E" }}>{prop.title}</h4>
                     <p className="font-sans text-sm mb-4" style={{ color: "rgba(0,0,0,0.55)" }}>{prop.desc}</p>
-                    <Link to={prop.link} className="font-display text-sm tracking-wider uppercase flex items-center transition-colors" style={{ color: "#001F3E" }}
-                      onMouseEnter={e => (e.currentTarget as HTMLElement).style.color = "#0F3D3A"}
-                      onMouseLeave={e => (e.currentTarget as HTMLElement).style.color = "#001F3E"}
-                    >
+                    <Link to={prop.link} className="font-display text-sm tracking-wider uppercase flex items-center transition-colors text-[#001F3E] hover:text-[#0F3D3A]">
                       {prop.cta} <ChevronRight className="w-4 h-4 ml-1" />
                     </Link>
                   </CardContent>
@@ -269,10 +266,7 @@ export default function Home() {
             {industries.map((ind, i) => (
               <FadeIn key={i} delay={i * 0.08}>
                 <div
-                  className="p-6 rounded-xl h-full group transition-all"
-                  style={{ backgroundColor: "#F4F5F1", border: "1px solid rgba(0,0,0,0.07)" }}
-                  onMouseEnter={e => (e.currentTarget as HTMLElement).style.borderColor = "rgba(0,31,62,0.25)"}
-                  onMouseLeave={e => (e.currentTarget as HTMLElement).style.borderColor = "rgba(0,0,0,0.07)"}
+                  className="p-6 rounded-xl h-full group transition-all bg-[#F4F5F1] border border-black/10 hover:border-[#001F3E]/25"
                 >
                   <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-4" style={{ backgroundColor: "#001F3E" }}>
                     <ind.icon className="w-6 h-6" style={{ color: "#E0F479" }} />
