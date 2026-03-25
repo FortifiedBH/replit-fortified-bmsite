@@ -153,8 +153,8 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               { title: "Tailored Solutions for Complex Challenges", desc: "Access 7+ integrated systems; from surveillance to air quality, all working together for you.", cta: "Learn More", link: "/resources/about-us",        img: IMG.leadership },
-              { title: "Simplified Management Platforms",          desc: "Manage everything easily; through a single, intuitive platform.",                                    cta: "Explore Now", link: "/services/proactive-security", img: IMG.intercom },
-              { title: "Unmatched Customer Support",               desc: "Receive dedicated support with expert guidance focused on your success.",                             cta: "Contact Us",  link: "/contact-us",              img: IMG.officeLifestyle },
+              { title: "Simplified Management Platforms",          desc: "Manage everything easily; through a single, intuitive platform.",                                    cta: "Explore Now", link: "/services/proactive-security", img: IMG.proactiveSecurity },
+              { title: "Unmatched Customer Support",               desc: "Receive dedicated support with expert guidance focused on your success.",                             cta: "Contact Us",  link: "/contact-us",              img: IMG.retail },
             ].map((prop, i) => (
               <FadeIn key={i} delay={i * 0.1}>
                 <Card className="h-full overflow-hidden group hover:-translate-y-1 transition-transform duration-300" style={{ borderColor: "rgba(0,0,0,0.10)" }}>
