@@ -22,31 +22,49 @@
   
   --color-border: hsl(var(--border));
   --color-ring: hsl(var(--ring));
+
+  /* Brand tokens */
+  --site-max-width: 1300px;
 }
 
 :root {
-  --background: 0 0% 100%;
-  --foreground: 216 60% 10%; /* Navy #0a1628 */
-  
-  --primary: 216 60% 10%; /* Navy */
+  /* #001F3E — true navy from live site */
+  --primary-hex: #001F3E;
+  --primary: 210 100% 12%;
   --primary-foreground: 0 0% 100%;
+
+  /* #E0F479 — volt/lime from live site */
+  --accent-hex: #E0F479;
+  --accent: 72 89% 72%;
+  --accent-foreground: 210 100% 12%;
+
+  /* #F4F5F1 — warm off-white from live site */
+  --background: 0 0% 100%;
+  --muted: 70 11% 96%;
+  --muted-foreground: 215 13% 50%;
   
-  --accent: 70 78% 55%; /* Lime/Volt #c8e635 */
-  --accent-foreground: 216 60% 10%;
-  
-  --muted: 210 20% 96%; /* Light grey #f3f4f6 */
-  --muted-foreground: 220 9% 46%; /* Steel Grey #6b7280 */
-  
+  --foreground: 0 0% 0%;
+
   --card: 0 0% 100%;
-  --card-foreground: 216 60% 10%;
+  --card-foreground: 210 100% 12%;
   
-  --border: 210 20% 90%;
-  --ring: 70 78% 55%;
+  --border: 70 11% 88%;
+  --ring: 72 89% 72%;
+
+  /* Button tokens — live site values */
+  --btn-bg: #C8F8A9;
+  --btn-text: #0F3D3A;
+  --btn-hover-bg: #0F3D3A;
+  --btn-hover-text: #F2F5F1;
+
+  /* Sticky header */
+  --sticky-header-bg: #001F3ECC;
 }
 
 @layer base {
   body {
-    @apply bg-background text-foreground antialiased font-sans selection:bg-accent selection:text-accent-foreground;
+    @apply bg-white text-foreground antialiased font-sans;
+    selection-background-color: var(--accent-hex);
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -55,12 +73,22 @@
   }
 }
 
+/* Site-wide max width utility */
+.site-container {
+  max-width: var(--site-max-width);
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
 .clip-path-slant {
   clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
 }
 
 .text-gradient {
-  @apply bg-clip-text text-transparent bg-gradient-to-r from-accent to-white;
+  background: linear-gradient(to right, #E0F479, #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 @keyframes marquee {

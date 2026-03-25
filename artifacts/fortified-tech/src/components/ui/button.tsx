@@ -3,23 +3,24 @@ import { Slot } from "@radix-ui/react-slot";
 import { cn } from "@/lib/utils";
 
 const variantStyles = {
-  primary: "bg-primary text-primary-foreground hover:bg-primary/90 hover:shadow-lg hover:-translate-y-0.5",
-  accent: "bg-accent text-accent-foreground hover:bg-accent/90 hover:shadow-[0_0_20px_rgba(200,230,53,0.4)] hover:-translate-y-0.5",
-  outline: "border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground",
-  ghost: "hover:bg-muted text-foreground",
-  default: "bg-primary text-primary-foreground hover:bg-primary/90",
+  primary: "bg-[#C8F8A9] text-[#0F3D3A] hover:bg-[#0F3D3A] hover:text-[#F2F5F1] rounded-[6px]",
+  accent:  "bg-[#C8F8A9] text-[#0F3D3A] hover:bg-[#0F3D3A] hover:text-[#F2F5F1] rounded-[6px]",
+  outline: "border-2 border-[#001F3E] text-[#001F3E] hover:bg-[#001F3E] hover:text-white rounded-[6px]",
+  ghost:   "hover:bg-[#F4F5F1] text-[#001F3E] rounded-[6px]",
+  default: "bg-[#C8F8A9] text-[#0F3D3A] hover:bg-[#0F3D3A] hover:text-[#F2F5F1] rounded-[6px]",
+  white:   "bg-white text-[#001F3E] hover:bg-[#F4F5F1] rounded-[6px]",
 };
 
 const sizeStyles = {
-  sm: "h-9 px-4 text-sm",
-  md: "h-12 px-8 text-base",
-  lg: "h-14 px-10 text-lg",
-  default: "h-12 px-8 text-base",
-  icon: "h-9 w-9",
+  sm:      "h-9 px-5 text-sm",
+  md:      "h-11 px-8 text-base",
+  lg:      "h-12 px-10 text-base",
+  default: "h-11 px-8 text-base",
+  icon:    "h-9 w-9",
 };
 
 export function buttonVariants({ variant = "primary", size = "md" }: { variant?: keyof typeof variantStyles; size?: keyof typeof sizeStyles } = {}) {
-  const baseStyles = "inline-flex items-center justify-center font-display uppercase tracking-wider rounded-none transition-all focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none";
+  const baseStyles = "inline-flex items-center justify-center font-display uppercase tracking-wider transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#E0F479] focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none";
   return cn(baseStyles, variantStyles[variant] || variantStyles.primary, sizeStyles[size] || sizeStyles.md);
 }
 
