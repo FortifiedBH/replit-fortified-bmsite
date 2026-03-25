@@ -1,3 +1,4 @@
+import { useSEO } from "@/hooks/useSEO";
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
@@ -50,9 +51,14 @@ const schema = z.object({
 type FormValues = z.infer<typeof schema>;
 
 export default function Contact() {
+  useSEO({
+    title: "Contact Us | Fortified Technologies",
+    description: "Get in touch with the Fortified Technologies team. Request a quote for security, access control, connectivity, and more across Canada.",
+  });
   const navigate = useNavigate();
   const { mutate, isPending } = useContact();
   const [submitError, setSubmitError] = useState<string | null>(null);
+  const [loadedAt] = useState(() => Date.now());
 
   const { register, handleSubmit, formState: { errors }, control } = useForm<FormValues>({
     resolver: zodResolver(schema)
@@ -60,7 +66,7 @@ export default function Contact() {
 
   const onSubmit = (data: FormValues) => {
     setSubmitError(null);
-    const payload: ContactFormRequest = {
+    const payload = {
       firstName: data.firstName,
       lastName: data.lastName,
       email: data.email,
@@ -68,7 +74,9 @@ export default function Contact() {
       interest: data.interest,
       role: data.role,
       message: data.message,
-    };
+      _hp: "",
+      _loadedAt: loadedAt,
+    } as unknown as ContactFormRequest;
     mutate({ data: payload }, {
       onSuccess: () => navigate("/thank-you"),
       onError: (error) => {
@@ -140,6 +148,14 @@ export default function Contact() {
                 <p className="text-muted-foreground font-sans mb-8">Share your technology challenges and let us craft a custom solution.</p>
                 
                 <form onSubmit={handleSubmit(onSubmit)} className="space-y-6 font-sans">
+                  <input
+                    type="text"
+                    name="_hp"
+                    aria-hidden="true"
+                    tabIndex={-1}
+                    style={{ display: "none" }}
+                    autoComplete="off"
+                  />
                   <div className="grid md:grid-cols-2 gap-6">
                     <div className="space-y-2">
                       <Label>First Name *</Label>

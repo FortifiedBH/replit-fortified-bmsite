@@ -61,90 +61,95 @@ function Header() {
     setMobileOpen(false);
   }, [location.pathname]);
 
+  useEffect(() => {
+    document.body.style.overflow = mobileOpen ? "hidden" : "";
+    return () => { document.body.style.overflow = ""; };
+  }, [mobileOpen]);
+
   return (
-    <header
-      style={{
-        height: "70px",
-        backgroundColor: isScrolled ? "#001F3ECC" : "transparent",
-        backdropFilter: isScrolled ? "blur(40px)" : "none",
-        WebkitBackdropFilter: isScrolled ? "blur(40px)" : "none",
-        borderBottom: isScrolled ? "1px solid rgba(255,255,255,0.15)" : "1px solid rgba(0,0,0,0.06)",
-        transition: "background-color 0.35s ease, border-color 0.35s ease",
-      }}
-      className="fixed top-0 w-full z-50"
-    >
-      <div className="max-w-[1300px] mx-auto px-4 h-full flex items-center justify-between">
-        {/* Logo */}
-        <Link to="/" className="flex items-center">
-          <img
-            src={LOGO_NAVY}
-            alt="Fortified Technologies"
-            className="h-8 w-auto"
-          />
-        </Link>
-
-        {/* Desktop Nav */}
-        <nav className="hidden lg:flex items-center">
-          {NAV_LINKS.map((nav) => (
-            <div key={nav.name} className="relative group">
-              <button
-                style={{ color: isScrolled ? "rgba(255,255,255,0.90)" : "rgba(0,0,0,0.80)" }}
-                className="flex items-center gap-1 font-display text-xs tracking-widest uppercase px-3 py-6 hover:opacity-100 transition-all"
-              >
-                {nav.name}
-                <ChevronDown className="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180" />
-              </button>
-              {/* Dropdown */}
-              <div className="absolute top-full left-0 w-64 bg-white shadow-xl opacity-0 translate-y-2 invisible group-hover:opacity-100 group-hover:translate-y-0 group-hover:visible transition-all duration-200 rounded-b-sm">
-                {nav.items.map(item => (
-                  <Link
-                    key={item.name}
-                    to={item.href}
-                    className="block px-5 py-3 text-sm font-sans text-[#001F3E] border-b border-gray-100 last:border-0 transition-colors hover:bg-[#E0F479] hover:text-[#001F3E]"
-                  >
-                    {item.name}
-                  </Link>
-                ))}
-              </div>
-            </div>
-          ))}
-          <Link
-            to="/contact-us"
-            style={{ color: isScrolled ? "rgba(255,255,255,0.90)" : "rgba(0,0,0,0.80)" }}
-            className="font-display text-xs tracking-widest uppercase px-3 py-6 hover:opacity-100 transition-all"
-          >
-            Contact
+    <>
+      <header
+        style={{
+          height: "70px",
+          backgroundColor: isScrolled ? "#001F3ECC" : "transparent",
+          backdropFilter: isScrolled ? "blur(40px)" : "none",
+          WebkitBackdropFilter: isScrolled ? "blur(40px)" : "none",
+          borderBottom: isScrolled ? "1px solid rgba(255,255,255,0.15)" : "1px solid rgba(0,0,0,0.06)",
+          transition: "background-color 0.35s ease, border-color 0.35s ease",
+        }}
+        className="fixed top-0 w-full z-50"
+      >
+        <div className="max-w-[1300px] mx-auto px-4 h-full flex items-center justify-between">
+          <Link to="/" className="flex items-center">
+            <img
+              src={LOGO_NAVY}
+              alt="Fortified Technologies"
+              width={256}
+              height={39}
+              className="h-8 w-auto"
+            />
           </Link>
-        </nav>
 
-        {/* Right side */}
-        <div className="hidden lg:flex items-center gap-5">
-          <a
-            href="tel:18448524299"
-            style={{ color: isScrolled ? "rgba(255,255,255,0.85)" : "rgba(0,0,0,0.70)" }}
-            className="flex items-center gap-2 font-display text-xs tracking-widest uppercase hover:opacity-100 transition-all"
-          >
-            <Phone className="w-3.5 h-3.5" /> 1 (844) 852-4299
-          </a>
-          <Button size="sm" asChild>
-            <a href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/" target="_blank" rel="noreferrer">
-              Book a Virtual Call
+          <nav className="hidden lg:flex items-center">
+            {NAV_LINKS.map((nav) => (
+              <div key={nav.name} className="relative group">
+                <button
+                  style={{ color: isScrolled ? "rgba(255,255,255,0.90)" : "rgba(0,0,0,0.80)" }}
+                  className="flex items-center gap-1 font-display text-xs tracking-widest uppercase px-3 py-6 hover:opacity-100 transition-all"
+                  aria-expanded="false"
+                >
+                  {nav.name}
+                  <ChevronDown className="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180" aria-hidden="true" />
+                </button>
+                <div className="absolute top-full left-0 w-64 bg-white shadow-xl opacity-0 translate-y-2 invisible group-hover:opacity-100 group-hover:translate-y-0 group-hover:visible transition-all duration-200 rounded-b-sm z-30">
+                  {nav.items.map(item => (
+                    <Link
+                      key={item.name}
+                      to={item.href}
+                      className="block px-5 py-3 text-sm font-sans text-[#001F3E] border-b border-gray-100 last:border-0 transition-colors hover:bg-[#E0F479] hover:text-[#001F3E]"
+                    >
+                      {item.name}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            ))}
+            <Link
+              to="/contact-us"
+              style={{ color: isScrolled ? "rgba(255,255,255,0.90)" : "rgba(0,0,0,0.80)" }}
+              className="font-display text-xs tracking-widest uppercase px-3 py-6 hover:opacity-100 transition-all"
+            >
+              Contact
+            </Link>
+          </nav>
+
+          <div className="hidden lg:flex items-center gap-5">
+            <a
+              href="tel:18448524299"
+              style={{ color: isScrolled ? "rgba(255,255,255,0.85)" : "rgba(0,0,0,0.70)" }}
+              className="flex items-center gap-2 font-display text-xs tracking-widest uppercase hover:opacity-100 transition-all"
+            >
+              <Phone className="w-3.5 h-3.5" aria-hidden="true" /> 1 (844) 852-4299
             </a>
-          </Button>
+            <Button size="sm" asChild>
+              <a href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/" target="_blank" rel="noreferrer">
+                Book a Virtual Call
+              </a>
+            </Button>
+          </div>
+
+          <button
+            style={{ color: isScrolled ? "white" : "#001F3E" }}
+            className="lg:hidden p-3"
+            onClick={() => setMobileOpen(true)}
+            aria-label="Open navigation menu"
+            data-testid="button-mobile-menu-open"
+          >
+            <Menu className="w-6 h-6" aria-hidden="true" />
+          </button>
         </div>
+      </header>
 
-        {/* Mobile hamburger */}
-        <button
-          style={{ color: isScrolled ? "white" : "#001F3E" }}
-          className="lg:hidden p-2"
-          onClick={() => setMobileOpen(true)}
-          aria-label="Open menu"
-        >
-          <Menu className="w-6 h-6" />
-        </button>
-      </div>
-
-      {/* Mobile Menu */}
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
@@ -152,13 +157,21 @@ function Header() {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: "100%" }}
             transition={{ type: "tween", duration: 0.3 }}
-            className="fixed inset-0 z-50 overflow-y-auto"
+            className="fixed inset-0 z-40 overflow-y-auto"
             style={{ backgroundColor: "#001F3E" }}
+            role="dialog"
+            aria-modal="true"
+            aria-label="Navigation menu"
           >
             <div className="p-4 flex justify-between items-center" style={{ borderBottom: "1px solid rgba(255,255,255,0.12)" }}>
-              <img src={LOGO_STEEL} alt="Fortified Technologies" className="h-7 w-auto" />
-              <button onClick={() => setMobileOpen(false)} className="text-white p-2" aria-label="Close menu">
-                <X className="w-6 h-6" />
+              <img src={LOGO_STEEL} alt="Fortified Technologies" width={150} height={23} className="h-7 w-auto" />
+              <button
+                onClick={() => setMobileOpen(false)}
+                className="text-white p-3"
+                aria-label="Close navigation menu"
+                data-testid="button-mobile-menu-close"
+              >
+                <X className="w-6 h-6" aria-hidden="true" />
               </button>
             </div>
             <div className="p-6 flex flex-col gap-6">
@@ -177,7 +190,7 @@ function Header() {
               <Link to="/contact-us" className="font-display text-white text-base uppercase tracking-wider mt-2">Contact Us</Link>
               <div className="mt-6 pt-6 flex flex-col gap-4" style={{ borderTop: "1px solid rgba(255,255,255,0.12)" }}>
                 <a href="tel:18448524299" className="flex items-center gap-2 text-white font-display text-base">
-                  <Phone className="w-4 h-4 text-[#E0F479]" /> +1 (844) 852-4299
+                  <Phone className="w-4 h-4 text-[#E0F479]" aria-hidden="true" /> +1 (844) 852-4299
                 </a>
                 <Button className="w-full" asChild>
                   <a href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/" target="_blank" rel="noreferrer">
@@ -189,7 +202,7 @@ function Header() {
           </motion.div>
         )}
       </AnimatePresence>
-    </header>
+    </>
   );
 }
 

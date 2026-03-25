@@ -1,40 +1,81 @@
+import React, { lazy, Suspense, Component, type ReactNode, type ErrorInfo } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 
 import Home from "@/pages/Home";
-import Contact from "@/pages/Contact";
-import ThankYou from "@/pages/ThankYou";
-import Customers from "@/pages/Customers";
-import Blog from "@/pages/Blog";
-import Gallery from "@/pages/Gallery";
-import FaqGlossary from "@/pages/FaqGlossary";
-import AboutUs from "@/pages/AboutUs";
-import OurPartners from "@/pages/OurPartners";
-import UseCases from "@/pages/UseCases";
-import Industries from "@/pages/Industries";
-import Resources from "@/pages/Resources";
 
-import ProactiveSecurity from "@/pages/services/ProactiveSecurity";
-import AccessControl from "@/pages/services/AccessControl";
-import IntercomSystems from "@/pages/services/IntercomSystems";
-import LiveVideoAlarm from "@/pages/services/LiveVideoAlarm";
-import ConnectivitySolutions from "@/pages/services/ConnectivitySolutions";
-import CablingServices from "@/pages/services/CablingServices";
-import SecurityAssessment from "@/pages/services/SecurityAssessment";
-import AirQualityMonitoring from "@/pages/services/AirQualityMonitoring";
-import GuestManagement from "@/pages/services/GuestManagement";
+const Contact                = lazy(() => import("@/pages/Contact"));
+const ThankYou               = lazy(() => import("@/pages/ThankYou"));
+const Customers              = lazy(() => import("@/pages/Customers"));
+const Blog                   = lazy(() => import("@/pages/Blog"));
+const Gallery                = lazy(() => import("@/pages/Gallery"));
+const FaqGlossary            = lazy(() => import("@/pages/FaqGlossary"));
+const AboutUs                = lazy(() => import("@/pages/AboutUs"));
+const OurPartners            = lazy(() => import("@/pages/OurPartners"));
+const UseCases               = lazy(() => import("@/pages/UseCases"));
+const Industries             = lazy(() => import("@/pages/Industries"));
+const Resources              = lazy(() => import("@/pages/Resources"));
+const ProactiveSecurity      = lazy(() => import("@/pages/services/ProactiveSecurity"));
+const AccessControl          = lazy(() => import("@/pages/services/AccessControl"));
+const IntercomSystems        = lazy(() => import("@/pages/services/IntercomSystems"));
+const LiveVideoAlarm         = lazy(() => import("@/pages/services/LiveVideoAlarm"));
+const ConnectivitySolutions  = lazy(() => import("@/pages/services/ConnectivitySolutions"));
+const CablingServices        = lazy(() => import("@/pages/services/CablingServices"));
+const SecurityAssessment     = lazy(() => import("@/pages/services/SecurityAssessment"));
+const AirQualityMonitoring   = lazy(() => import("@/pages/services/AirQualityMonitoring"));
+const GuestManagement        = lazy(() => import("@/pages/services/GuestManagement"));
+const FutureCloudSecurity    = lazy(() => import("@/pages/posts/FutureCloudSecurity"));
+const NetworkIntegration     = lazy(() => import("@/pages/posts/NetworkIntegration"));
+const SmartTechnology        = lazy(() => import("@/pages/posts/SmartTechnology"));
+const SecurityCat            = lazy(() => import("@/pages/categories/Security"));
+const ConnectivityCat        = lazy(() => import("@/pages/categories/Connectivity"));
+const InfrastructureCat      = lazy(() => import("@/pages/categories/Infrastructure"));
+const NotFound               = lazy(() => import("@/pages/not-found"));
 
-import FutureCloudSecurity from "@/pages/posts/FutureCloudSecurity";
-import NetworkIntegration from "@/pages/posts/NetworkIntegration";
-import SmartTechnology from "@/pages/posts/SmartTechnology";
+class ChunkErrorBoundary extends Component<{ children: ReactNode }, { reload: boolean }> {
+  constructor(props: { children: ReactNode }) {
+    super(props);
+    this.state = { reload: false };
+  }
+  static getDerivedStateFromError(error: Error) {
+    const msg = error.message ?? "";
+    const isChunkError =
+      error.name === "ChunkLoadError" ||
+      msg.includes("Loading chunk") ||
+      msg.includes("Failed to fetch dynamically imported module") ||
+      msg.includes("Importing a module script failed");
+    if (isChunkError) {
+      window.location.reload();
+      return { reload: true };
+    }
+    return { reload: false };
+  }
+  componentDidCatch(_error: Error, _info: ErrorInfo) {}
+  render() {
+    if (this.state.reload) return null;
+    return this.props.children;
+  }
+}
 
-import SecurityCat from "@/pages/categories/Security";
-import ConnectivityCat from "@/pages/categories/Connectivity";
-import InfrastructureCat from "@/pages/categories/Infrastructure";
+function PageSkeleton() {
+  return (
+    <div className="min-h-screen flex items-center justify-center" style={{ backgroundColor: "#F4F5F1" }}>
+      <div className="w-8 h-8 border-2 border-[#001F3E] border-t-transparent rounded-full animate-spin" />
+    </div>
+  );
+}
 
-import NotFound from "@/pages/not-found";
+function LazyRoute({ component: Comp }: { component: React.LazyExoticComponent<React.ComponentType> }) {
+  return (
+    <ChunkErrorBoundary>
+      <Suspense fallback={<PageSkeleton />}>
+        <Comp />
+      </Suspense>
+    </ChunkErrorBoundary>
+  );
+}
 
 const queryClient = new QueryClient();
 
@@ -42,37 +83,37 @@ function AppRoutes() {
   return (
     <Routes>
       <Route path="/" element={<Home />} />
-      <Route path="/contact-us" element={<Contact />} />
-      <Route path="/thank-you" element={<ThankYou />} />
-      <Route path="/customers" element={<Customers />} />
-      <Route path="/blog" element={<Blog />} />
-      <Route path="/gallery" element={<Gallery />} />
-      <Route path="/resources/faq-glossary" element={<FaqGlossary />} />
-      <Route path="/resources/about-us" element={<AboutUs />} />
-      <Route path="/our-partners" element={<OurPartners />} />
-      <Route path="/use-cases" element={<UseCases />} />
-      <Route path="/industries" element={<Industries />} />
-      <Route path="/resources" element={<Resources />} />
+      <Route path="/contact-us" element={<LazyRoute component={Contact} />} />
+      <Route path="/thank-you" element={<LazyRoute component={ThankYou} />} />
+      <Route path="/customers" element={<LazyRoute component={Customers} />} />
+      <Route path="/blog" element={<LazyRoute component={Blog} />} />
+      <Route path="/gallery" element={<LazyRoute component={Gallery} />} />
+      <Route path="/resources/faq-glossary" element={<LazyRoute component={FaqGlossary} />} />
+      <Route path="/resources/about-us" element={<LazyRoute component={AboutUs} />} />
+      <Route path="/our-partners" element={<LazyRoute component={OurPartners} />} />
+      <Route path="/use-cases" element={<LazyRoute component={UseCases} />} />
+      <Route path="/industries" element={<LazyRoute component={Industries} />} />
+      <Route path="/resources" element={<LazyRoute component={Resources} />} />
 
-      <Route path="/services/proactive-security" element={<ProactiveSecurity />} />
-      <Route path="/services/access-control" element={<AccessControl />} />
-      <Route path="/services/intercom-systems" element={<IntercomSystems />} />
-      <Route path="/services/live-video-alarm" element={<LiveVideoAlarm />} />
-      <Route path="/services/connectivity-solutions" element={<ConnectivitySolutions />} />
-      <Route path="/services/cabling-services" element={<CablingServices />} />
-      <Route path="/services/security-assessment-cpted" element={<SecurityAssessment />} />
-      <Route path="/services/air-quality-monitoring" element={<AirQualityMonitoring />} />
-      <Route path="/services/guest-management-workplace-solutions" element={<GuestManagement />} />
+      <Route path="/services/proactive-security" element={<LazyRoute component={ProactiveSecurity} />} />
+      <Route path="/services/access-control" element={<LazyRoute component={AccessControl} />} />
+      <Route path="/services/intercom-systems" element={<LazyRoute component={IntercomSystems} />} />
+      <Route path="/services/live-video-alarm" element={<LazyRoute component={LiveVideoAlarm} />} />
+      <Route path="/services/connectivity-solutions" element={<LazyRoute component={ConnectivitySolutions} />} />
+      <Route path="/services/cabling-services" element={<LazyRoute component={CablingServices} />} />
+      <Route path="/services/security-assessment-cpted" element={<LazyRoute component={SecurityAssessment} />} />
+      <Route path="/services/air-quality-monitoring" element={<LazyRoute component={AirQualityMonitoring} />} />
+      <Route path="/services/guest-management-workplace-solutions" element={<LazyRoute component={GuestManagement} />} />
 
-      <Route path="/the-future-of-cloud-based-security-systems" element={<FutureCloudSecurity />} />
-      <Route path="/network-integration-strategies-for-distributed-organizations" element={<NetworkIntegration />} />
-      <Route path="/smart-technology-solutions-for-modern-businesses" element={<SmartTechnology />} />
+      <Route path="/the-future-of-cloud-based-security-systems" element={<LazyRoute component={FutureCloudSecurity} />} />
+      <Route path="/network-integration-strategies-for-distributed-organizations" element={<LazyRoute component={NetworkIntegration} />} />
+      <Route path="/smart-technology-solutions-for-modern-businesses" element={<LazyRoute component={SmartTechnology} />} />
 
-      <Route path="/category/security" element={<SecurityCat />} />
-      <Route path="/category/connectivity" element={<ConnectivityCat />} />
-      <Route path="/category/infrastructure" element={<InfrastructureCat />} />
+      <Route path="/category/security" element={<LazyRoute component={SecurityCat} />} />
+      <Route path="/category/connectivity" element={<LazyRoute component={ConnectivityCat} />} />
+      <Route path="/category/infrastructure" element={<LazyRoute component={InfrastructureCat} />} />
 
-      <Route path="*" element={<NotFound />} />
+      <Route path="*" element={<LazyRoute component={NotFound} />} />
     </Routes>
   );
 }

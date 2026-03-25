@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import { ChevronRight, Star, Building2, GraduationCap, Landmark, Heart, Globe, Briefcase } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { useState, type SyntheticEvent } from "react";
+import { useSEO } from "@/hooks/useSEO";
 
 function Img({ src, alt, className, lazy = true, ...rest }: React.ImgHTMLAttributes<HTMLImageElement> & { lazy?: boolean }) {
   const [failed, setFailed] = useState(false);
@@ -70,6 +71,11 @@ const industries = [
 ];
 
 export default function Home() {
+  useSEO({
+    title: "Fortified Technologies | Integrated Security & Connectivity Solutions",
+    description: "Bridging advanced technology with your real-world needs. Security as a Platform, access control, intercom, live video alarm, connectivity and more — across Canada.",
+    ogImage: "https://fortified-tech.com/wp-content/uploads/2025/11/CY53-E_BBox_In_Situ_BG.png",
+  });
   return (
     <Layout>
       <section
@@ -219,10 +225,15 @@ export default function Home() {
         <div className="text-center mb-6">
           <h3 className="font-display text-xs uppercase tracking-widest" style={{ color: "rgba(0,0,0,0.40)" }}>Proudly Trusted By:</h3>
         </div>
-        <div className="relative overflow-hidden">
-          <div className="whitespace-nowrap flex gap-10 items-center animate-[marquee_60s_linear_infinite] px-4">
-            {[...IMG.clientLogos, ...IMG.clientLogos].map((logo, i) => (
-              <Img key={i} src={logo} alt="" className="h-10 w-auto grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all shrink-0" />
+        <div className="relative overflow-hidden flex">
+          <div className="whitespace-nowrap flex gap-10 items-center animate-[marquee_60s_linear_infinite] px-4 shrink-0" style={{ willChange: "transform" }}>
+            {IMG.clientLogos.map((logo, i) => (
+              <Img key={i} src={logo} alt="" width={120} height={40} className="h-10 w-auto grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all shrink-0" />
+            ))}
+          </div>
+          <div className="whitespace-nowrap flex gap-10 items-center animate-[marquee_60s_linear_infinite] px-4 shrink-0" style={{ willChange: "transform" }} aria-hidden="true">
+            {IMG.clientLogos.map((logo, i) => (
+              <Img key={i} src={logo} alt="" width={120} height={40} className="h-10 w-auto grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all shrink-0" />
             ))}
           </div>
         </div>

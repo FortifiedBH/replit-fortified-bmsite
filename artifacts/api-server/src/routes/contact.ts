@@ -5,6 +5,15 @@ import { db, contactsTable } from "@workspace/db";
 const router: IRouter = Router();
 
 router.post("/contact", async (req, res) => {
+  if (req.body._hp && req.body._hp !== "") {
+    return res.json({ success: true, message: "Thank you for your inquiry." });
+  }
+
+  const loadedAt = Number(req.body._loadedAt);
+  if (loadedAt && Date.now() - loadedAt < 3000) {
+    return res.status(400).json({ success: false, error: "Submission rejected." });
+  }
+
   const parsed = SubmitContactFormBody.safeParse(req.body);
   if (!parsed.success) {
     return res.status(400).json({
