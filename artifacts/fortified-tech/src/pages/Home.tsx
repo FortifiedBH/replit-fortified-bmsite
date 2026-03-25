@@ -478,8 +478,8 @@ export default function Home() {
                 <Link to={srv.link} className="block group">
                   <div
                     style={{
-                      height: "280px",
-                      borderRadius: "10px",
+                      minHeight: "350px",
+                      borderRadius: "8px",
                       backgroundImage: `url(${srv.img})`,
                       backgroundSize: "cover",
                       backgroundPosition: "center",
@@ -491,7 +491,7 @@ export default function Home() {
                     }}
                   >
                     {/* Very subtle bottom vignette */}
-                    <div aria-hidden style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, rgba(0,0,0,0.28) 0%, transparent 45%)", borderRadius: "10px", zIndex: 0 }} />
+                    <div aria-hidden style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, rgba(0,0,0,0.28) 0%, transparent 45%)", borderRadius: "8px", zIndex: 0 }} />
                     {/* White pill label */}
                     <div className="relative z-10 px-3 pb-3">
                       <div
