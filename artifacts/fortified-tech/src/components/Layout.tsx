@@ -77,13 +77,9 @@ function Header() {
         {/* Logo */}
         <Link to="/" className="flex items-center">
           <img
-            src={LOGO_NAVY}
+            src={isScrolled ? LOGO_STEEL : LOGO_NAVY}
             alt="Fortified Technologies"
             className="h-8 w-auto"
-            style={{
-              filter: isScrolled ? "brightness(0) invert(1)" : "none",
-              transition: "filter 0.35s ease",
-            }}
           />
         </Link>
 
@@ -104,16 +100,7 @@ function Header() {
                   <Link
                     key={item.name}
                     to={item.href}
-                    className="block px-5 py-3 text-sm font-sans text-[#001F3E] border-b border-gray-100 last:border-0 transition-colors"
-                    style={{}}
-                    onMouseEnter={e => {
-                      (e.currentTarget as HTMLElement).style.backgroundColor = "#E0F479";
-                      (e.currentTarget as HTMLElement).style.color = "#001F3E";
-                    }}
-                    onMouseLeave={e => {
-                      (e.currentTarget as HTMLElement).style.backgroundColor = "";
-                      (e.currentTarget as HTMLElement).style.color = "";
-                    }}
+                    className="block px-5 py-3 text-sm font-sans text-[#001F3E] border-b border-gray-100 last:border-0 transition-colors hover:bg-[#E0F479] hover:text-[#001F3E]"
                   >
                     {item.name}
                   </Link>

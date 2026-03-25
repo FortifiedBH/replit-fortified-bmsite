@@ -64,7 +64,6 @@ const industries = [
 export default function Home() {
   return (
     <Layout>
-      {/* ── HERO ── */}
       <section
         style={{
           minHeight: "calc(100vh - 70px)",
@@ -136,7 +135,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── YOUR LOCAL SECURITY PARTNER ── */}
       <section className="py-20 bg-white">
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="text-center mb-14">
@@ -172,7 +170,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── VALUES BAR ── */}
       <section className="py-6 border-y" style={{ backgroundColor: "#F4F5F1", borderColor: "rgba(0,0,0,0.08)" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <div className="flex items-center justify-center gap-6 flex-wrap">
@@ -186,7 +183,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── FORTIFIED DIFFERENCE ── */}
       <section className="py-20 bg-white">
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -214,7 +210,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── CLIENT LOGO CAROUSEL ── */}
       <section className="py-10 bg-white overflow-hidden" style={{ borderTop: "1px solid rgba(0,0,0,0.07)", borderBottom: "1px solid rgba(0,0,0,0.07)" }}>
         <div className="text-center mb-6">
           <h3 className="font-display text-xs uppercase tracking-widest" style={{ color: "rgba(0,0,0,0.40)" }}>Proudly Trusted By:</h3>
@@ -228,7 +223,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── WHY CHOOSE US (DARK) ── */}
       <section className="py-24" style={{ backgroundColor: "#001F3E" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
@@ -255,7 +249,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── INDUSTRIES ── */}
       <section className="py-20 bg-white">
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="text-center mb-4">
@@ -293,7 +286,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── PHOTO GALLERY GRID ── */}
       <section className="py-16" style={{ backgroundColor: "#F4F5F1" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
@@ -308,7 +300,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── SERVICES GRID (background-image cards) ── */}
       <section className="py-20 bg-white">
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
@@ -370,7 +361,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── TESTIMONIALS ── */}
       <section className="py-20" style={{ backgroundColor: "#F4F5F1" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-5 gap-12 items-start">
@@ -422,7 +412,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── GET IN TOUCH ── */}
       <section className="py-20 bg-white">
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">

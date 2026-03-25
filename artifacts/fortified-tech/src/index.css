@@ -64,7 +64,9 @@
 @layer base {
   body {
     @apply bg-white text-foreground antialiased font-sans;
-    selection-background-color: var(--accent-hex);
+  }
+  ::selection {
+    background-color: var(--accent-hex);
   }
 
   h1, h2, h3, h4, h5, h6 {
