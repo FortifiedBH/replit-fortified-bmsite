@@ -1,0 +1,78 @@
+{
+  "body": {
+    "color": "rgba(0, 0, 0, 0.75)",
+    "background-color": "rgb(255, 255, 255)",
+    "border-color": "rgba(0, 0, 0, 0.75)",
+    "font-family": "Outfit, sans-serif",
+    "font-size": "18px",
+    "font-weight": "400",
+    "line-height": "27px",
+    "letter-spacing": "normal"
+  },
+  "h1": {
+    "font-family": "\"Bakbak One\", sans-serif",
+    "font-size": "46px",
+    "font-weight": "400",
+    "line-height": "46px",
+    "letter-spacing": "normal",
+    "color": "rgb(255, 255, 255)"
+  },
+  "h2": {
+    "font-family": "\"Bakbak One\", sans-serif",
+    "font-size": "40px",
+    "font-weight": "400",
+    "line-height": "48px",
+    "letter-spacing": "normal",
+    "color": "rgb(0, 31, 62)"
+  },
+  "h3": {
+    "font-family": "\"Bakbak One\", sans-serif",
+    "font-size": "24px",
+    "font-weight": "300",
+    "line-height": "33.6px",
+    "letter-spacing": "normal",
+    "color": "rgb(0, 31, 62)"
+  },
+  "p": {
+    "font-family": "Outfit, sans-serif",
+    "font-size": "18px",
+    "font-weight": "400",
+    "line-height": "27px",
+    "letter-spacing": "normal",
+    "color": "rgba(0, 0, 0, 0.75)"
+  },
+  "primaryBtn": {
+    "color": "rgb(0, 0, 0)",
+    "background-color": "rgba(2, 1, 1, 0)",
+    "border-color": "rgb(0, 0, 0)",
+    "font-family": "Outfit, sans-serif",
+    "font-size": "14px",
+    "font-weight": "500",
+    "line-height": "14px",
+    "letter-spacing": "normal",
+    "padding": "0px 10px 0px 0px",
+    "border-radius": "6px"
+  },
+  "header": {
+    "color": "rgba(0, 0, 0, 0.75)",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "border-color": "rgba(0, 0, 0, 0.75)",
+    "padding": "0px",
+    "height": "70px"
+  },
+  "navLink": {
+    "font-family": "Outfit, sans-serif",
+    "font-size": "16px",
+    "font-weight": "500",
+    "line-height": "19.2px",
+    "letter-spacing": "normal",
+    "color": "rgb(0, 0, 0)"
+  },
+  "card": null,
+  "footer": {
+    "color": "rgba(0, 0, 0, 0.75)",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "border-color": "rgba(0, 0, 0, 0.75)",
+    "padding": "0px"
+  }
+}
