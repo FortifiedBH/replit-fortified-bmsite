@@ -17,6 +17,11 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import type { ContactFormRequest } from "@workspace/api-client-react";
 
+interface ContactPayload extends ContactFormRequest {
+  _hp?: string;
+  _loadedAt?: number;
+}
+
 const interestOptions = [
   "Security as a Platform",
   "Access Control",
@@ -66,7 +71,7 @@ export default function Contact() {
 
   const onSubmit = (data: FormValues) => {
     setSubmitError(null);
-    const payload = {
+    const payload: ContactPayload = {
       firstName: data.firstName,
       lastName: data.lastName,
       email: data.email,
@@ -76,7 +81,7 @@ export default function Contact() {
       message: data.message,
       _hp: "",
       _loadedAt: loadedAt,
-    } as unknown as ContactFormRequest;
+    };
     mutate({ data: payload }, {
       onSuccess: () => navigate("/thank-you"),
       onError: (error) => {

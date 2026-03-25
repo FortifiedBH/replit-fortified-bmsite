@@ -80,7 +80,7 @@ export default function Home() {
     <Layout>
       <section
         style={{
-          minHeight: "830px",
+          minHeight: "calc(100vh - 70px)",
           backgroundImage: `url(${IMG.hero})`,
           backgroundSize: "cover",
           backgroundPosition: "center top",

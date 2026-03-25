@@ -33,10 +33,10 @@
   --primary: 210 100% 12%;
   --primary-foreground: 0 0% 100%;
 
-  /* #E0F479 — volt/lime from live site */
-  --accent-hex: #E0F479;
-  --accent: 72 89% 72%;
-  --accent-foreground: 210 100% 12%;
+  /* #C8F8A9 — mint/volt from live site */
+  --accent-hex: #C8F8A9;
+  --accent: 100 87% 82%;
+  --accent-foreground: 165 47% 15%;
 
   /* #F4F5F1 — warm off-white from live site */
   --background: 0 0% 100%;
@@ -52,10 +52,10 @@
   --ring: 72 89% 72%;
 
   /* Button tokens — live site values */
-  --btn-bg: #E0F479;
-  --btn-text: #001F3E;
-  --btn-hover-bg: #001F3E;
-  --btn-hover-text: #F4F5F1;
+  --btn-bg: #C8F8A9;
+  --btn-text: #0F3D3A;
+  --btn-hover-bg: #0F3D3A;
+  --btn-hover-text: #F2F5F1;
 
   /* Sticky header */
   --sticky-header-bg: #001F3ECC;

@@ -3,12 +3,12 @@ import { Slot } from "@radix-ui/react-slot";
 import { cn } from "@/lib/utils";
 
 const variantStyles = {
-  primary: "bg-[#E0F479] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F4F5F1]",
-  accent:  "bg-[#001F3E] text-[#F4F5F1] hover:bg-[#E0F479] hover:text-[#001F3E]",
-  outline: "bg-[#F4F5F1] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F4F5F1]",
-  ghost:   "bg-[#F4F5F1] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F4F5F1]",
-  default: "bg-[#E0F479] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F4F5F1]",
-  white:   "bg-[#F4F5F1] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F4F5F1]",
+  primary: "bg-[#C8F8A9] text-[#0F3D3A] hover:bg-[#0F3D3A] hover:text-[#F2F5F1]",
+  accent:  "bg-[#001F3E] text-[#F2F5F1] hover:bg-[#C8F8A9] hover:text-[#0F3D3A]",
+  outline: "bg-[#F2F5F1] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F2F5F1]",
+  ghost:   "bg-[#F2F5F1] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F2F5F1]",
+  default: "bg-[#C8F8A9] text-[#0F3D3A] hover:bg-[#0F3D3A] hover:text-[#F2F5F1]",
+  white:   "bg-[#F2F5F1] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F2F5F1]",
 };
 
 const sizeStyles = {
@@ -20,7 +20,7 @@ const sizeStyles = {
 };
 
 export function buttonVariants({ variant = "primary", size = "md" }: { variant?: keyof typeof variantStyles; size?: keyof typeof sizeStyles } = {}) {
-  const baseStyles = "inline-flex items-center justify-center font-sans font-medium rounded-[6px] transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#E0F479] focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none";
+  const baseStyles = "inline-flex items-center justify-center font-sans font-medium rounded-[6px] transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#C8F8A9] focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none";
   return cn(baseStyles, variantStyles[variant] || variantStyles.primary, sizeStyles[size] || sizeStyles.md);
 }
 
