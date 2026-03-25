@@ -6,6 +6,7 @@ export default function AirQualityMonitoring() {
       title="Air Quality Monitoring"
       heading="Air Quality Monitoring & Vape Detection"
       tagline="Intelligent environmental monitoring for healthier, safer indoor spaces and facilities."
+      heroImage="https://fortified-tech.com/wp-content/uploads/2025/11/250312_Office-Lifestyle-Photos_7R52463_R1.jpg"
       introHeading="Continuous Environmental Tracking"
       introText="The company provides cloud-connected sensors enabling continuous environmental tracking. Key capabilities include monitoring CO2 levels, temperature, humidity, and airborne pollutants, plus AI-powered hazard detection for vape, smoke, and chemical exposure."
       benefits={[

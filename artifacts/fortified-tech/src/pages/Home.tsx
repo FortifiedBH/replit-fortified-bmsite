@@ -374,20 +374,14 @@ export default function Home() {
         {/* Watermark pattern */}
         <div
           aria-hidden
-          className="absolute inset-0 select-none pointer-events-none overflow-hidden"
+          className="absolute inset-0 select-none pointer-events-none"
           style={{
-            fontSize: "80px",
-            fontWeight: 900,
-            letterSpacing: "0.12em",
-            lineHeight: 1.1,
-            color: "rgba(255,255,255,0.04)",
-            fontFamily: "inherit",
-            wordBreak: "break-all",
-            padding: "12px",
+            backgroundImage: `url(${IMG.brandIcon})`,
+            backgroundRepeat: "repeat",
+            backgroundSize: "160px 160px",
+            opacity: 0.06,
           }}
-        >
-          {"FORTIFIEDFORTIFIED".repeat(40)}
-        </div>
+        />
 
         <div className="max-w-[1300px] mx-auto px-4 relative z-10">
           <FadeIn>

@@ -1,10 +1,37 @@
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
-import { Card, CardContent } from "@/components/ui/card";
 import { Link } from "react-router-dom";
-import { BookOpen, HelpCircle, Users, ArrowRight } from "lucide-react";
+import { BookOpen, HelpCircle, Users, ChevronRight } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
+
+const NAVY = "rgb(0,31,62)";
+const VOLT = "#E0F479";
+const STEEL = "rgb(244,245,241)";
+
+const resources = [
+  {
+    icon: Users,
+    title: "Insights About Us",
+    desc: "Learn the story behind Fortified Technologies and our commitment to innovation.",
+    cta: "Learn More",
+    to: "/resources/about-us",
+  },
+  {
+    icon: BookOpen,
+    title: "Blog",
+    desc: "Latest insights on security and connectivity trends and industry news.",
+    cta: "Read Now",
+    to: "/blog",
+  },
+  {
+    icon: HelpCircle,
+    title: "FAQ and Glossary",
+    desc: "Quick answers to complex technology questions and industry terms.",
+    cta: "Explore Now",
+    to: "/resources/faq-glossary",
+  },
+];
 
 export default function Resources() {
   useSEO({
@@ -15,59 +42,72 @@ export default function Resources() {
   return (
     <Layout>
       <Breadcrumbs items={[{ label: "Resources" }]} />
-      
-      <section className="bg-primary py-24 relative overflow-hidden">
-        <div className="max-w-[1300px] mx-auto px-4 relative z-10 text-center">
+
+      {/* Hero */}
+      <section className="py-20" style={{ background: NAVY }}>
+        <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
-            <h1 className="text-5xl md:text-6xl font-display text-white mb-6">Resources</h1>
-            <p className="text-xl text-white/80 font-sans max-w-3xl mx-auto">
+            <span
+              className="inline-block font-sans text-xs mb-5 px-3 py-1"
+              style={{ background: VOLT, color: NAVY, borderRadius: "2px", fontWeight: 500 }}
+            >
+              Knowledge Center
+            </span>
+            <h1
+              className="font-display uppercase mb-5"
+              style={{ color: "#ffffff", fontSize: "clamp(2rem,4vw,52px)", lineHeight: 1.05 }}
+            >
+              Resources
+            </h1>
+            <p className="font-sans max-w-2xl mx-auto" style={{ color: "rgba(244,245,241,0.80)", fontSize: "18px", lineHeight: 1.6 }}>
               Delivering confidence, security, and reliability where it matters most.
             </p>
           </FadeIn>
         </div>
       </section>
 
-      <section className="py-24 bg-background">
+      {/* Resource cards */}
+      <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <div className="grid md:grid-cols-3 gap-8">
-            <FadeIn delay={0.1}>
-              <Link to="/resources/about-us">
-                <Card className="h-full hover:border-accent group bg-muted cursor-pointer transition-colors">
-                  <CardContent className="p-8 text-center">
-                    <Users className="w-12 h-12 text-primary mx-auto mb-6 group-hover:text-accent transition-colors" />
-                    <h3 className="text-2xl font-display text-primary mb-4">Insights About Us</h3>
-                    <p className="text-muted-foreground font-sans mb-8">Learn the story behind Fortified Technologies and our commitment to innovation</p>
-                    <span className="text-accent font-display uppercase text-sm tracking-wider flex items-center justify-center">Learn More <ArrowRight className="w-4 h-4 ml-2" /></span>
-                  </CardContent>
-                </Card>
-              </Link>
-            </FadeIn>
-            
-            <FadeIn delay={0.2}>
-              <Link to="/blog">
-                <Card className="h-full hover:border-accent group bg-muted cursor-pointer transition-colors">
-                  <CardContent className="p-8 text-center">
-                    <BookOpen className="w-12 h-12 text-primary mx-auto mb-6 group-hover:text-accent transition-colors" />
-                    <h3 className="text-2xl font-display text-primary mb-4">Blog</h3>
-                    <p className="text-muted-foreground font-sans mb-8">Latest insights on security and connectivity trends and industry news</p>
-                    <span className="text-accent font-display uppercase text-sm tracking-wider flex items-center justify-center">Read Now <ArrowRight className="w-4 h-4 ml-2" /></span>
-                  </CardContent>
-                </Card>
-              </Link>
-            </FadeIn>
-
-            <FadeIn delay={0.3}>
-              <Link to="/resources/faq-glossary">
-                <Card className="h-full hover:border-accent group bg-muted cursor-pointer transition-colors">
-                  <CardContent className="p-8 text-center">
-                    <HelpCircle className="w-12 h-12 text-primary mx-auto mb-6 group-hover:text-accent transition-colors" />
-                    <h3 className="text-2xl font-display text-primary mb-4">FAQ and Glossary</h3>
-                    <p className="text-muted-foreground font-sans mb-8">Quick answers to complex technology questions and industry terms</p>
-                    <span className="text-accent font-display uppercase text-sm tracking-wider flex items-center justify-center">Explore Now <ArrowRight className="w-4 h-4 ml-2" /></span>
-                  </CardContent>
-                </Card>
-              </Link>
-            </FadeIn>
+          <div className="grid md:grid-cols-3 gap-6">
+            {resources.map((r, i) => (
+              <FadeIn key={i} delay={i * 0.1}>
+                <Link
+                  to={r.to}
+                  className="group flex flex-col h-full transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+                  style={{
+                    background: "#ffffff",
+                    border: "1px solid rgba(0,0,0,0.08)",
+                    borderRadius: "4px",
+                    overflow: "hidden",
+                  }}
+                >
+                  <div className="p-8 text-center flex flex-col flex-1">
+                    <div
+                      className="mx-auto w-14 h-14 flex items-center justify-center mb-6 transition-colors group-hover:bg-[#E0F479]"
+                      style={{ background: NAVY, borderRadius: "4px" }}
+                    >
+                      <r.icon className="w-6 h-6 transition-colors group-hover:text-[#001F3E]" style={{ color: VOLT }} />
+                    </div>
+                    <h3
+                      className="font-display uppercase text-base mb-4 transition-colors"
+                      style={{ color: NAVY, fontWeight: 700 }}
+                    >
+                      {r.title}
+                    </h3>
+                    <p className="font-sans text-sm leading-relaxed flex-1 mb-8" style={{ color: "rgba(0,0,0,0.60)" }}>
+                      {r.desc}
+                    </p>
+                    <span
+                      className="inline-flex items-center justify-center gap-1 font-sans text-xs font-medium"
+                      style={{ color: NAVY }}
+                    >
+                      {r.cta} <ChevronRight className="w-3.5 h-3.5" />
+                    </span>
+                  </div>
+                </Link>
+              </FadeIn>
+            ))}
           </div>
         </div>
       </section>

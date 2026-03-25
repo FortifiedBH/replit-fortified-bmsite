@@ -6,6 +6,7 @@ export default function ConnectivitySolutions() {
       title="Connectivity Solutions"
       heading="Connectivity Solutions"
       tagline="Stay connected with LTE and Wireless network solutions. Reliable networks that power productivity."
+      heroImage="https://fortified-tech.com/wp-content/uploads/2025/11/250130_Alarms_LTE-Install_DM.jpg"
       introHeading="Connectivity Built for Modern Business"
       introText="As the world evolves, seamless connectivity is non-negotiable. Our Connectivity Solutions make certain that businesses remain connected and productive, even in challenging circumstances. We provide robust network equipment and data connectivity."
       benefits={[

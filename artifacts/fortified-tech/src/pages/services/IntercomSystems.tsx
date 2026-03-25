@@ -6,6 +6,7 @@ export default function IntercomSystems() {
       title="Intercom Systems"
       heading="Intercom Systems"
       tagline="State of the art communication and remote door control for doors, gates, and garage doors."
+      heroImage="https://fortified-tech.com/wp-content/uploads/2025/11/240917_INTERCOM_COMMAND_CALL_UNLOCK0.png"
       introHeading="Cloud-Managed Entry Communication"
       introText="We specialize in integrating advanced intercom solutions, delivering a seamless experience from consultation to implementation. Built for modern operations requiring clear audio, crisp video, and reliable access."
       benefits={[

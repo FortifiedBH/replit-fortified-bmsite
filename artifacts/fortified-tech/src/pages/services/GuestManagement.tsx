@@ -6,6 +6,7 @@ export default function GuestManagement() {
       title="Guest Management"
       heading="Workplace: Guest & Mailroom Management"
       tagline="Intelligent workplace experiences, designed for security, compliance, and efficiency."
+      heroImage="https://fortified-tech.com/wp-content/uploads/2025/12/210128_Dome_GolfClub_AdobeStock_145249803_R1-min-scaled.jpg"
       introHeading="A Smarter Way to Manage Visitors"
       introText="Fortified Technologies offers cloud-based visitor and delivery management solutions integrating security, access control, and real-time notifications. Transform your reception area into a secure, automated, and welcoming environment."
       benefits={[

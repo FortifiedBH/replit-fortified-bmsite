@@ -6,6 +6,7 @@ export default function SecurityAssessment() {
       title="Security Assessment (CPTED)"
       heading="Security Assessment – CPTED"
       tagline="Proactive security audits identifying design strategies to prevent crime and enhance safety."
+      heroImage="https://fortified-tech.com/wp-content/uploads/2025/11/201201_Dome_MentalHealthInSitu03_R1.jpg"
       introHeading="Crime Prevention Through Environmental Design"
       introText="The company offers assessments incorporating CPTED principles to help businesses design safer environments through strategic planning and design that enhance security by addressing potential vulnerabilities in lighting, layout, and access."
       benefits={[
