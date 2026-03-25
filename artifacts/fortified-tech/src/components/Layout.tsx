@@ -95,7 +95,7 @@ function Header() {
               <div key={nav.name} className="relative group">
                 <button
                   style={{ color: isScrolled ? "rgba(255,255,255,0.90)" : "rgba(0,0,0,0.80)" }}
-                  className="flex items-center gap-1 font-display text-xs tracking-widest uppercase px-3 py-6 hover:opacity-100 transition-all"
+                  className="flex items-center gap-1 font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 hover:opacity-100 transition-all"
                   aria-expanded="false"
                 >
                   {nav.name}
@@ -117,7 +117,7 @@ function Header() {
             <Link
               to="/contact-us"
               style={{ color: isScrolled ? "rgba(255,255,255,0.90)" : "rgba(0,0,0,0.80)" }}
-              className="font-display text-xs tracking-widest uppercase px-3 py-6 hover:opacity-100 transition-all"
+              className="font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 hover:opacity-100 transition-all"
             >
               Contact
             </Link>
@@ -127,7 +127,7 @@ function Header() {
             <a
               href="tel:18448524299"
               style={{ color: isScrolled ? "rgba(255,255,255,0.85)" : "rgba(0,0,0,0.70)" }}
-              className="flex items-center gap-2 font-display text-xs tracking-widest uppercase hover:opacity-100 transition-all"
+              className="flex items-center gap-2 font-sans font-medium text-xs tracking-widest uppercase hover:opacity-100 transition-all"
             >
               <Phone className="w-3.5 h-3.5" aria-hidden="true" /> 1 (844) 852-4299
             </a>
@@ -177,7 +177,7 @@ function Header() {
             <div className="p-6 flex flex-col gap-6">
               {NAV_LINKS.map(nav => (
                 <div key={nav.name}>
-                  <div className="font-display text-[#E0F479] mb-2 uppercase tracking-widest text-xs">{nav.name}</div>
+                  <div className="font-sans font-semibold text-[#E0F479] mb-2 uppercase tracking-widest text-xs">{nav.name}</div>
                   <div className="flex flex-col gap-3 pl-4" style={{ borderLeft: "1px solid rgba(255,255,255,0.12)" }}>
                     {nav.items.map(item => (
                       <Link key={item.name} to={item.href} className="text-white/75 hover:text-white font-sans text-sm transition-colors">
@@ -187,9 +187,9 @@ function Header() {
                   </div>
                 </div>
               ))}
-              <Link to="/contact-us" className="font-display text-white text-base uppercase tracking-wider mt-2">Contact Us</Link>
+              <Link to="/contact-us" className="font-sans font-medium text-white text-base uppercase tracking-wider mt-2">Contact Us</Link>
               <div className="mt-6 pt-6 flex flex-col gap-4" style={{ borderTop: "1px solid rgba(255,255,255,0.12)" }}>
-                <a href="tel:18448524299" className="flex items-center gap-2 text-white font-display text-base">
+                <a href="tel:18448524299" className="flex items-center gap-2 text-white font-sans font-medium text-base">
                   <Phone className="w-4 h-4 text-[#E0F479]" aria-hidden="true" /> +1 (844) 852-4299
                 </a>
                 <Button className="w-full" asChild>
