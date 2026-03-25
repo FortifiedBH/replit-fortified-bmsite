@@ -18,14 +18,22 @@ function Img({ src, alt, className, lazy = true, ...rest }: React.ImgHTMLAttribu
 }
 
 const IMG = {
-  hero:          "https://fortified-tech.com/wp-content/uploads/2025/11/CY53-E_BBox_In_Situ_BG.png",
-  logo:          "https://fortified-tech.com/wp-content/uploads/2025/11/fortified-technologies_horizontal-icon_volt-navy-1024x154.png",
-  logoSteel:     "https://fortified-tech.com/wp-content/uploads/2025/11/fortified-technologies_horizontal-icon_volt-steel-300x46.png",
-  accessControl: "https://fortified-tech.com/wp-content/uploads/2025/11/240612_AD34-AppleWallet_0045_03472300_R2.jpg",
-  intercom:      "https://fortified-tech.com/wp-content/uploads/2025/11/240917_INTERCOM_COMMAND_CALL_UNLOCK0.png",
-  officeLifestyle:"https://fortified-tech.com/wp-content/uploads/2025/11/250312_Office-Lifestyle-Photos_7R52463_R1.jpg",
-  retail:        "https://fortified-tech.com/wp-content/uploads/2025/11/230831_Sylvie_Retail_Main.png",
-  avatar:        "https://fortified-tech.com/wp-content/uploads/2025/12/download-150x150.png",
+  hero:              "https://fortified-tech.com/wp-content/uploads/2025/11/CY53-E_BBox_In_Situ_BG.png",
+  logo:              "https://fortified-tech.com/wp-content/uploads/2025/11/fortified-technologies_horizontal-icon_volt-navy-1024x154.png",
+  logoSteel:         "https://fortified-tech.com/wp-content/uploads/2025/11/fortified-technologies_horizontal-icon_volt-steel-300x46.png",
+  proactiveSecurity: "https://fortified-tech.com/wp-content/uploads/2025/11/250813_Interior_Lobby_Command_Devices_Print_Main0024.png",
+  accessControl:     "https://fortified-tech.com/wp-content/uploads/2025/11/240612_AD34-AppleWallet_0045_03472300_R2.jpg",
+  intercom:          "https://fortified-tech.com/wp-content/uploads/2025/11/240917_INTERCOM_COMMAND_CALL_UNLOCK0.png",
+  liveVideoAlarm:    "https://fortified-tech.com/wp-content/uploads/2025/11/250312_Office-Lifestyle-Photos_7R53501_R1.jpg",
+  connectivity:      "https://fortified-tech.com/wp-content/uploads/2025/11/250130_Alarms_LTE-Install_DM.jpg",
+  cabling:           "https://fortified-tech.com/wp-content/uploads/2025/11/250423_WAREHOUSE-ATL_7R54402_R1.jpg",
+  cpted:             "https://fortified-tech.com/wp-content/uploads/2025/11/201201_Dome_MentalHealthInSitu03_R1.jpg",
+  airQuality:        "https://fortified-tech.com/wp-content/uploads/2025/11/221025_SV23_meeting_DSC04633_R1-scaled.jpg",
+  guestManagement:   "https://fortified-tech.com/wp-content/uploads/2025/12/210128_Dome_GolfClub_AdobeStock_145249803_R1-min-scaled.jpg",
+  officeLifestyle:   "https://fortified-tech.com/wp-content/uploads/2025/11/250312_Office-Lifestyle-Photos_7R52463_R1.jpg",
+  leadership:        "https://fortified-tech.com/wp-content/uploads/2025/11/230227_Leadership_VKD00119_R1.jpg",
+  retail:            "https://fortified-tech.com/wp-content/uploads/2025/11/230831_Sylvie_Retail_Main.png",
+  avatar:            "https://fortified-tech.com/wp-content/uploads/2025/12/download-150x150.png",
   gallery: [
     "https://fortified-tech.com/wp-content/uploads/2025/12/down-net_http20251223-97-aa86tg.jpg",
     "https://fortified-tech.com/wp-content/uploads/2025/12/down-net_http20251223-154-hcrr92.jpg",
@@ -41,15 +49,15 @@ const IMG = {
 };
 
 const services = [
-  { title: "Proactive Security",         desc: "The future of security integrates your alarm, with your cameras and access control. All in one efficient and proactive response to deter threats, and seamlessly take action.", link: "/services/proactive-security",               img: IMG.hero },
+  { title: "Proactive Security",         desc: "The future of security integrates your alarm, with your cameras and access control. All in one efficient and proactive response to deter threats, and seamlessly take action.", link: "/services/proactive-security",               img: IMG.proactiveSecurity },
   { title: "Access Control",             desc: "Secure and granularly manage door, gate, and muster point access. Flexible user management from anywhere within seconds.",                                              link: "/services/access-control",                   img: IMG.accessControl },
   { title: "Intercom Systems",           desc: "State of the art communication and remote door control for doors, gates, and garage doors.",                                                                         link: "/services/intercom-systems",                 img: IMG.intercom },
-  { title: "Live Video Alarm",           desc: "Pair AI triggers such as line crossing and loitering with an immediate live agent response and loud speaker talk down to stop threats before an incident can occur.", link: "/services/live-video-alarm",                 img: IMG.hero },
-  { title: "Connectivity Solutions",     desc: "Stay connected with LTE and Wireless network solutions.",                                                                                                           link: "/services/connectivity-solutions",            img: IMG.officeLifestyle },
-  { title: "Cabling Services",           desc: "Professional structured low-voltage and fiber cabling.",                                                                                                            link: "/services/cabling-services",                 img: IMG.officeLifestyle },
-  { title: "Security Assessment (CPTED)",desc: "Proactive security audits identifying design strategies to prevent crime and enhance safety.",                                                                       link: "/services/security-assessment-cpted",        img: IMG.retail },
-  { title: "Air Quality Monitoring",     desc: "Advanced environmental monitoring systems for healthier indoor spaces.",                                                                                             link: "/services/air-quality-monitoring",            img: IMG.hero },
-  { title: "Guest Management",           desc: "Streamlined visitor and workplace management solutions.",                                                                                                            link: "/services/guest-management-workplace-solutions", img: IMG.accessControl },
+  { title: "Live Video Alarm",           desc: "Pair AI triggers such as line crossing and loitering with an immediate live agent response and loud speaker talk down to stop threats before an incident can occur.", link: "/services/live-video-alarm",                 img: IMG.liveVideoAlarm },
+  { title: "Connectivity Solutions",     desc: "Stay connected with LTE and Wireless network solutions.",                                                                                                           link: "/services/connectivity-solutions",            img: IMG.connectivity },
+  { title: "Cabling Services",           desc: "Professional structured low-voltage and fiber cabling.",                                                                                                            link: "/services/cabling-services",                 img: IMG.cabling },
+  { title: "Security Assessment (CPTED)",desc: "Proactive security audits identifying design strategies to prevent crime and enhance safety.",                                                                       link: "/services/security-assessment-cpted",        img: IMG.cpted },
+  { title: "Air Quality Monitoring",     desc: "Advanced environmental monitoring systems for healthier indoor spaces.",                                                                                             link: "/services/air-quality-monitoring",            img: IMG.airQuality },
+  { title: "Guest Management",           desc: "Streamlined visitor and workplace management solutions.",                                                                                                            link: "/services/guest-management-workplace-solutions", img: IMG.guestManagement },
 ];
 
 const industries = [
@@ -144,9 +152,9 @@ export default function Home() {
           </FadeIn>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { title: "Tailored Solutions for Complex Challenges", desc: "Access 7+ integrated systems; from surveillance to air quality, all working together for you.", cta: "Learn More", link: "/resources/about-us", img: IMG.hero },
+              { title: "Tailored Solutions for Complex Challenges", desc: "Access 7+ integrated systems; from surveillance to air quality, all working together for you.", cta: "Learn More", link: "/resources/about-us",        img: IMG.leadership },
               { title: "Simplified Management Platforms",          desc: "Manage everything easily; through a single, intuitive platform.",                                    cta: "Explore Now", link: "/services/proactive-security", img: IMG.intercom },
-              { title: "Unmatched Customer Support",               desc: "Receive dedicated support with expert guidance focused on your success.",                             cta: "Contact Us",  link: "/contact-us", img: IMG.officeLifestyle },
+              { title: "Unmatched Customer Support",               desc: "Receive dedicated support with expert guidance focused on your success.",                             cta: "Contact Us",  link: "/contact-us",              img: IMG.officeLifestyle },
             ].map((prop, i) => (
               <FadeIn key={i} delay={i * 0.1}>
                 <Card className="h-full overflow-hidden group hover:-translate-y-1 transition-transform duration-300" style={{ borderColor: "rgba(0,0,0,0.10)" }}>
