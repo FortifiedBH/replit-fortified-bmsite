@@ -1,7 +1,7 @@
 import { Layout } from "@/components/Layout";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ChevronRight, Star, Check } from "lucide-react";
+import { ChevronRight, Star, Check, Layers } from "lucide-react";
 import { useState, type SyntheticEvent } from "react";
 import { useSEO } from "@/hooks/useSEO";
 
@@ -364,28 +364,52 @@ export default function Home() {
       </section>
 
       {/* ── SECTION 5: WHY CHOOSE (NAVY) ─────────────────────────── */}
-      <section className="py-20" style={{ background: "rgb(0,31,62)" }}>
-        <div className="max-w-[1300px] mx-auto px-4">
+      <section className="py-20 relative overflow-hidden" style={{ background: "rgb(0,31,62)" }}>
+        {/* Watermark pattern */}
+        <div
+          aria-hidden
+          className="absolute inset-0 select-none pointer-events-none overflow-hidden"
+          style={{
+            fontSize: "80px",
+            fontWeight: 900,
+            letterSpacing: "0.12em",
+            lineHeight: 1.1,
+            color: "rgba(255,255,255,0.04)",
+            fontFamily: "inherit",
+            wordBreak: "break-all",
+            padding: "12px",
+          }}
+        >
+          {"FORTIFIEDFORTIFIED".repeat(40)}
+        </div>
+
+        <div className="max-w-[1300px] mx-auto px-4 relative z-10">
           <FadeIn>
-            <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(255,255,255,0.50)" }}>Why Choose Fortified Technologies?</p>
-            <div className="w-10 h-px mb-6" style={{ background: "rgba(224,244,121,0.35)" }} aria-hidden />
-            <h2 className="font-display uppercase mb-16" style={{ color: "rgb(216,225,229)", fontSize: "clamp(1.6rem,3.5vw,46px)", lineHeight: 1.1, maxWidth: "900px" }}>
+            {/* Volt pill badge */}
+            <span
+              className="inline-block font-sans text-xs mb-5 px-3 py-1"
+              style={{ background: "#E0F479", color: "rgb(0,31,62)", borderRadius: "2px", fontWeight: 500 }}
+            >
+              Why Choose Fortified Technologies?
+            </span>
+            {/* Full-width divider */}
+            <div className="w-full h-px mb-8" style={{ background: "rgba(255,255,255,0.15)" }} aria-hidden />
+            <h2 className="font-display uppercase mb-16" style={{ color: "#ffffff", fontSize: "46px", lineHeight: 1.1, maxWidth: "100%" }}>
               Our value is in bridging the gap between powerful technologies and real-world application. We specialize in making leading-edge systems work seamlessly within your organization.
             </h2>
           </FadeIn>
-          <div className="grid md:grid-cols-3 gap-10">
+          {/* 3 columns with vertical dividers */}
+          <div className="grid md:grid-cols-3 divide-x" style={{ borderColor: "rgba(255,255,255,0.12)" }}>
             {[
               { title: "Comprehensive Portfolio", desc: "You gain access to a complete suite of integrated security, safety, and connectivity solutions." },
               { title: "Simplified Management",   desc: "You manage all your systems from one intuitive platform." },
               { title: "Dedicated Support",       desc: "You receive ongoing guidance to ensure your solutions continue working the way you need them to." },
             ].map((box, i) => (
               <FadeIn key={i} delay={i * 0.1}>
-                <div className="flex flex-col gap-4">
-                  <div className="w-12 h-12 rounded-full flex items-center justify-center" style={{ background: "rgba(224,244,121,0.15)", border: "1px solid #E0F479" }}>
-                    <Check className="w-5 h-5" style={{ color: "#E0F479" }} />
-                  </div>
-                  <h4 className="font-display uppercase tracking-wide text-sm" style={{ color: "#E0F479" }}>{box.title}</h4>
-                  <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(216,225,229,0.80)" }}>{box.desc}</p>
+                <div className="flex flex-col gap-4 px-8 first:pl-0 last:pr-0">
+                  <Layers className="w-8 h-8" style={{ color: "#E0F479" }} />
+                  <h4 className="font-display uppercase tracking-wide text-sm font-bold" style={{ color: "#E0F479" }}>{box.title}</h4>
+                  <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>{box.desc}</p>
                 </div>
               </FadeIn>
             ))}
