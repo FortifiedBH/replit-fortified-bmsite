@@ -2,10 +2,12 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { Button } from "./ui/button";
 import { useNewsletter } from "@/hooks/use-newsletter";
-import { Mail, CheckCircle, Loader2, AlertCircle } from "lucide-react";
+import { CheckCircle, Loader2, AlertCircle, ArrowRight } from "lucide-react";
 import { FadeIn } from "./AnimatedSection";
+
+const NAVY = "rgb(0,31,62)";
+const VOLT = "#E0F479";
 
 const schema = z.object({
   email: z.string().email("Please enter a valid email address"),
@@ -15,9 +17,9 @@ export function NewsletterBar() {
   const [success, setSuccess] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
   const { mutate, isPending } = useNewsletter();
-  
+
   const { register, handleSubmit, formState: { errors }, reset } = useForm({
-    resolver: zodResolver(schema)
+    resolver: zodResolver(schema),
   });
 
   const onSubmit = (data: { email: string }) => {
@@ -30,45 +32,82 @@ export function NewsletterBar() {
       },
       onError: (error) => {
         setSubmitError(error?.message || "Subscription failed. Please try again.");
-      }
+      },
     });
   };
 
   return (
-    <section className="bg-primary text-primary-foreground py-16 relative overflow-hidden">
-      <div className="absolute inset-0 opacity-10" style={{ backgroundImage: `url(${import.meta.env.BASE_URL}images/pattern-bg.png)`, backgroundSize: 'cover' }}></div>
-      <div className="max-w-[1300px] mx-auto px-4 relative z-10">
-        <FadeIn className="max-w-3xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-display mb-4">Stay Informed</h2>
-          <p className="text-lg text-primary-foreground/80 mb-8 font-sans">
-            Get the latest technology and security insights delivered to your inbox
-          </p>
+    <section style={{ background: NAVY }}>
+      <div
+        className="max-w-[1300px] mx-auto px-4 py-10"
+        style={{ borderTop: "1px solid rgba(255,255,255,0.10)", borderBottom: "1px solid rgba(255,255,255,0.10)" }}
+      >
+        <FadeIn className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
 
-          <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
-            <div className="flex-grow relative">
-              <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
-                <Mail className="h-5 w-5 text-muted-foreground" />
-              </div>
+          {/* Left — heading + body */}
+          <div className="shrink-0 max-w-sm">
+            <p
+              className="font-display uppercase font-bold mb-1"
+              style={{ color: "#ffffff", fontSize: "clamp(1.1rem,2vw,22px)", letterSpacing: "0.04em" }}
+            >
+              Stay Informed
+            </p>
+            <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
+              Get the latest technology and security insights delivered to your inbox
+            </p>
+          </div>
+
+          {/* Right — form */}
+          <div className="flex-1 max-w-xl">
+            <form onSubmit={handleSubmit(onSubmit)} className="flex gap-0">
               <input
                 {...register("email")}
-                placeholder="Email address"
-                className="w-full pl-12 pr-4 h-14 bg-white/10 border border-white/20 text-white placeholder:text-white/50 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-all"
+                placeholder="Email"
+                className="flex-1 px-4 h-12 text-sm font-sans focus:outline-none"
+                style={{
+                  background: "rgba(255,255,255,0.92)",
+                  color: NAVY,
+                  border: "none",
+                  borderRadius: "6px 0 0 6px",
+                }}
               />
-              {errors.email && <p className="text-accent text-sm mt-1 absolute -bottom-6 left-0">{errors.email.message as string}</p>}
-            </div>
-            <Button variant="accent" size="lg" type="submit" disabled={isPending} className="sm:w-auto w-full h-14">
-              {isPending ? <Loader2 className="w-5 h-5 animate-spin" /> : success ? <CheckCircle className="w-5 h-5" /> : "Subscribe"}
-            </Button>
-          </form>
-          {submitError && (
-            <div className="flex items-center justify-center gap-2 mt-4 text-red-300">
-              <AlertCircle className="w-4 h-4" />
-              <p className="text-sm">{submitError}</p>
-            </div>
-          )}
-          <p className="text-sm text-primary-foreground/50 mt-6 font-sans">
-            By subscribing, you agree to our privacy policy
-          </p>
+              <button
+                type="submit"
+                disabled={isPending || success}
+                className="flex items-center gap-2 px-5 h-12 font-sans font-semibold text-sm shrink-0 transition-colors hover:brightness-90"
+                style={{
+                  background: VOLT,
+                  color: NAVY,
+                  border: "none",
+                  borderRadius: "0 6px 6px 0",
+                  cursor: isPending || success ? "default" : "pointer",
+                }}
+              >
+                {isPending
+                  ? <Loader2 className="w-4 h-4 animate-spin" />
+                  : success
+                  ? <CheckCircle className="w-4 h-4" />
+                  : <>Subscribe <ArrowRight className="w-4 h-4" /></>
+                }
+              </button>
+            </form>
+
+            {errors.email && (
+              <p className="font-sans text-xs mt-1" style={{ color: "#E0F479" }}>
+                {errors.email.message as string}
+              </p>
+            )}
+            {submitError && (
+              <div className="flex items-center gap-2 mt-1">
+                <AlertCircle className="w-3 h-3 text-red-300" />
+                <p className="font-sans text-xs text-red-300">{submitError}</p>
+              </div>
+            )}
+            <p className="font-sans text-xs mt-2" style={{ color: "rgba(255,255,255,0.40)" }}>
+              By subscribing, you agree to our privacy policy
+            </p>
+          </div>
+
         </FadeIn>
       </div>
     </section>

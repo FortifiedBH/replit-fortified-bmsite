@@ -618,17 +618,34 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── SECTION 12: ELEVATE SECURITY CTA (NAVY) ─────────────── */}
-      <section className="py-20" style={{ background: "rgb(0,31,62)" }}>
-        <div className="max-w-[1300px] mx-auto px-4 text-center">
+      {/* ── SECTION 12: ELEVATE SECURITY CTA (IMAGE BG) ────────── */}
+      <section
+        className="relative py-20 overflow-hidden"
+        style={{ minHeight: "320px" }}
+      >
+        {/* Background image */}
+        <Img
+          src={IMG.retail}
+          alt=""
+          className="absolute inset-0 w-full h-full object-cover"
+          lazy={false}
+        />
+        {/* Dark navy overlay */}
+        <div className="absolute inset-0" style={{ background: "rgba(0,31,62,0.78)" }} />
+        {/* Content */}
+        <div className="relative z-10 max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
-            <h3 className="font-display uppercase mb-6" style={{ color: "rgb(216,225,229)", fontSize: "clamp(1.6rem,3.5vw,46px)", lineHeight: 1.15 }}>
-              Elevate Security.<br />Simplify Management.<br />Get Started Today.
+            <h3
+              className="font-display uppercase mb-6"
+              style={{ fontSize: "clamp(1.8rem,4vw,52px)", lineHeight: 1.1 }}
+            >
+              <span style={{ color: "rgb(255,255,255)" }}>Elevate Security.<br />Simplify Management.<br /></span>
+              <span style={{ color: "#E0F479" }}>Get Started Today.</span>
             </h3>
-            <h5 className="font-sans mb-10 max-w-xl mx-auto" style={{ color: "rgb(244,245,241)", fontSize: "20px", lineHeight: 1.6 }}>
+            <p className="font-sans mb-10 max-w-lg mx-auto" style={{ color: "rgba(255,255,255,0.85)", fontSize: "17px", lineHeight: 1.7 }}>
               Have questions about how these solutions support your organization? Let's talk about what you need.
-            </h5>
-            <VoltBtn to="/contact-us">Get In Touch</VoltBtn>
+            </p>
+            <VoltBtn to="/contact-us">Get In Touch &rarr;</VoltBtn>
           </FadeIn>
         </div>
       </section>
