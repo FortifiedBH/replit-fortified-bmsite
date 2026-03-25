@@ -1,6 +1,6 @@
 import { ReactNode } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Phone, Menu, X, ChevronDown } from "lucide-react";
+import { Phone, Menu, X, ChevronDown, Youtube, Linkedin } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Button } from "./ui/button";
 import { NewsletterBar } from "./NewsletterBar";
@@ -208,36 +208,69 @@ function Header() {
 
 function Footer() {
   return (
-    <footer className="text-white pt-20 pb-10" style={{ backgroundColor: "#001F3E" }}>
+    <footer className="text-white py-16" style={{ backgroundColor: "#001F3E" }}>
       <div className="max-w-[1300px] mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
-          <div className="lg:col-span-2">
-            <Link to="/" className="inline-block mb-6">
-              <img src={LOGO_STEEL} alt="Fortified Technologies" className="h-9 w-auto" />
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 mb-12">
+
+          {/* Left column — brand + contact + social */}
+          <div className="lg:col-span-1">
+            <Link to="/" className="inline-block mb-5">
+              <img src={LOGO_STEEL} alt="Fortified Technologies" className="h-8 w-auto" />
             </Link>
-            <p className="text-white/60 font-sans mb-8 max-w-sm text-sm leading-relaxed">
-              Your Trusted Security & Connectivity Integration Partner. We bridge advanced technology with your real-world needs.
+            <p className="font-sans text-sm leading-relaxed mb-6" style={{ color: "rgba(255,255,255,0.85)" }}>
+              Your{" "}
+              <span style={{ color: "#E0F479" }}>Trusted</span>
+              {" "}Security & Connectivity{" "}
+              <span style={{ color: "#E0F479" }}>Integration Partner.</span>
             </p>
-            <div className="flex flex-col gap-3 font-sans text-white/80 text-sm">
-              <a href="mailto:info@fortified-tech.com" className="hover:text-[#E0F479] transition-colors">info@fortified-tech.com</a>
-              <a href="tel:18448524299" className="hover:text-[#E0F479] transition-colors">+1 (844) 852-4299</a>
+            <div className="flex flex-col gap-2 font-sans text-sm mb-6" style={{ color: "rgba(255,255,255,0.85)" }}>
+              <a href="mailto:info@fortified-tech.com" className="hover:text-[#E0F479] transition-colors">
+                E: info@fortified-tech.com
+              </a>
+              <a href="tel:18448524299" className="hover:text-[#E0F479] transition-colors">
+                P: +1 (844) 852-4299
+              </a>
+            </div>
+            <div className="flex gap-2">
+              <a
+                href="https://www.youtube.com/@fortifiedtechnologies"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="YouTube"
+                className="w-9 h-9 rounded flex items-center justify-center transition-colors hover:bg-[#E0F479] hover:text-[#001F3E]"
+                style={{ background: "rgba(255,255,255,0.10)", color: "#E0F479" }}
+              >
+                <Youtube className="w-4 h-4" />
+              </a>
+              <a
+                href="https://www.linkedin.com/company/fortified-technologies/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="LinkedIn"
+                className="w-9 h-9 rounded flex items-center justify-center transition-colors hover:bg-[#E0F479] hover:text-[#001F3E]"
+                style={{ background: "rgba(255,255,255,0.10)", color: "#E0F479" }}
+              >
+                <Linkedin className="w-4 h-4" />
+              </a>
             </div>
           </div>
 
+          {/* Services */}
           <div>
-            <h4 className="font-display text-sm mb-6 uppercase tracking-wider text-white">Services</h4>
-            <ul className="flex flex-col gap-3 font-sans text-white/60 text-sm">
+            <h4 className="font-display text-sm mb-5 font-semibold" style={{ color: "#E0F479" }}>Services</h4>
+            <ul className="flex flex-col gap-3 font-sans text-sm" style={{ color: "rgba(255,255,255,0.90)" }}>
               <li><Link to="/services/proactive-security" className="hover:text-[#E0F479] transition-colors">Video Security</Link></li>
               <li><Link to="/services/access-control" className="hover:text-[#E0F479] transition-colors">Access Control</Link></li>
               <li><Link to="/services/intercom-systems" className="hover:text-[#E0F479] transition-colors">Intercom Systems</Link></li>
               <li><Link to="/services/live-video-alarm" className="hover:text-[#E0F479] transition-colors">Live Video Alarm</Link></li>
-              <li><Link to="/services/air-quality-monitoring" className="hover:text-[#E0F479] transition-colors">Air Quality</Link></li>
+              <li><Link to="/services/air-quality-monitoring" className="hover:text-[#E0F479] transition-colors">Air Quality Monitoring</Link></li>
             </ul>
           </div>
 
+          {/* Company */}
           <div>
-            <h4 className="font-display text-sm mb-6 uppercase tracking-wider text-white">Company</h4>
-            <ul className="flex flex-col gap-3 font-sans text-white/60 text-sm">
+            <h4 className="font-display text-sm mb-5 font-semibold" style={{ color: "#E0F479" }}>Company</h4>
+            <ul className="flex flex-col gap-3 font-sans text-sm" style={{ color: "rgba(255,255,255,0.90)" }}>
               <li><Link to="/resources/about-us" className="hover:text-[#E0F479] transition-colors">About Us</Link></li>
               <li><Link to="/our-partners" className="hover:text-[#E0F479] transition-colors">Our Partners</Link></li>
               <li><Link to="/gallery" className="hover:text-[#E0F479] transition-colors">Gallery</Link></li>
@@ -245,30 +278,37 @@ function Footer() {
             </ul>
           </div>
 
+          {/* Resources */}
           <div>
-            <h4 className="font-display text-sm mb-6 uppercase tracking-wider text-white">Resources</h4>
-            <ul className="flex flex-col gap-3 font-sans text-white/60 text-sm mb-8">
+            <h4 className="font-display text-sm mb-5 font-semibold" style={{ color: "#E0F479" }}>Resources</h4>
+            <ul className="flex flex-col gap-3 font-sans text-sm" style={{ color: "rgba(255,255,255,0.90)" }}>
               <li><Link to="/industries" className="hover:text-[#E0F479] transition-colors">Industries</Link></li>
               <li><Link to="/use-cases" className="hover:text-[#E0F479] transition-colors">Use Cases</Link></li>
             </ul>
-            <h4 className="font-display text-sm mb-4 uppercase tracking-wider text-white">Consultation</h4>
-            <ul className="flex flex-col gap-3 font-sans text-sm">
-              <li><Link to="/contact-us" className="text-[#E0F479] hover:text-white transition-colors">Request Quote</Link></li>
-              <li><a href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/" target="_blank" rel="noreferrer" className="text-[#E0F479] hover:text-white transition-colors">Book a Call</a></li>
+          </div>
+
+          {/* Schedule Consultation */}
+          <div>
+            <h4 className="font-display text-sm mb-5 font-semibold" style={{ color: "#E0F479" }}>Schedule Consultation</h4>
+            <ul className="flex flex-col gap-3 font-sans text-sm" style={{ color: "rgba(255,255,255,0.90)" }}>
+              <li><Link to="/contact-us" className="hover:text-[#E0F479] transition-colors">Request Quote</Link></li>
+              <li>
+                <a href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/" target="_blank" rel="noreferrer" className="hover:text-[#E0F479] transition-colors">
+                  Book a Call
+                </a>
+              </li>
             </ul>
           </div>
+
         </div>
 
-        <div className="pt-8 flex flex-col md:flex-row justify-between items-center gap-4" style={{ borderTop: "1px solid rgba(255,255,255,0.12)" }}>
-          <p className="text-white/40 text-sm font-sans">
+        <div className="pt-6 flex flex-col md:flex-row justify-between items-center gap-3" style={{ borderTop: "1px solid rgba(255,255,255,0.10)" }}>
+          <p className="font-sans text-xs" style={{ color: "rgba(255,255,255,0.40)" }}>
             2026 © Fortified Technologies. All rights reserved.
           </p>
-          <div className="flex items-center gap-6 text-sm font-sans text-white/60">
+          <div className="flex items-center gap-5 font-sans text-xs" style={{ color: "rgba(255,255,255,0.50)" }}>
             <span className="hover:text-white transition-colors cursor-pointer">Terms & Conditions</span>
             <span className="hover:text-white transition-colors cursor-pointer">Privacy Policy</span>
-            <span className="w-px h-4 bg-white/20"></span>
-            <a href="https://www.youtube.com/@fortifiedtechnologies" target="_blank" rel="noreferrer" className="hover:text-[#E0F479] transition-colors uppercase tracking-wider font-display text-xs">YouTube</a>
-            <a href="https://www.linkedin.com/company/fortified-technologies/" target="_blank" rel="noreferrer" className="hover:text-[#E0F479] transition-colors uppercase tracking-wider font-display text-xs">LinkedIn</a>
           </div>
         </div>
       </div>
