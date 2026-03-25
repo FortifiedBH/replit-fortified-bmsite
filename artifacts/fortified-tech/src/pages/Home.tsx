@@ -160,27 +160,16 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── SECTION 2: YOUR LOCAL SECURITY PARTNER (3-col) ──────── */}
-      <section className="py-10" style={{ background: "rgb(255,255,255)" }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center gap-6 md:gap-0">
-            {/* 19% — Logo */}
-            <div className="md:w-[19%] flex justify-center md:justify-start">
-              <Img src={IMG.logo} alt="Fortified Technologies" className="h-12 w-auto" lazy={false} />
-            </div>
-            {/* 54% — Heading */}
-            <div className="md:w-[54%] md:px-6">
-              <h2 className="font-display uppercase leading-tight" style={{ color: "rgb(0,31,62)", fontSize: "40px" }}>
-                Your Local Security Partner
-              </h2>
-            </div>
-            {/* 36% — Supporting text */}
-            <div className="md:w-[36%]">
-              <p className="font-sans" style={{ color: "rgba(0,0,0,0.75)", fontSize: "18px", lineHeight: 1.6 }}>
-                Bridging advanced technology with your real-world needs.
-              </p>
-            </div>
-          </div>
+      {/* ── SECTION 2: YOUR LOCAL SECURITY PARTNER (centered) ───── */}
+      <section className="pt-12 pb-8" style={{ background: "rgb(255,255,255)" }}>
+        <div className="max-w-[1300px] mx-auto px-4 text-center">
+          <Img src={IMG.logo} alt="Fortified Technologies" className="h-10 w-auto mx-auto mb-4" lazy={false} />
+          <h2 className="font-display uppercase leading-tight mb-3" style={{ color: "rgb(0,31,62)", fontSize: "40px" }}>
+            Your Local Security Partner
+          </h2>
+          <p className="font-sans" style={{ color: "rgba(0,0,0,0.55)", fontSize: "18px", lineHeight: 1.6 }}>
+            Bridging advanced technology with your real-world needs.
+          </p>
         </div>
       </section>
 
@@ -194,22 +183,53 @@ export default function Home() {
               { title: "Unmatched Customer Support",                body: "Receive dedicated support with expert guidance focused on your success.",                            cta: "Contact Us",  to: "/contact-us",                 img: IMG.retail },
             ].map((card, i) => (
               <FadeIn key={i} delay={i * 0.1}>
-                <div className="flex flex-col h-full" style={{ background: "rgb(244,245,241)" }}>
-                  {/* Image area */}
-                  <div className="overflow-hidden" style={{ height: "220px", background: "#fff" }}>
-                    <Img src={card.img} alt={card.title} className="w-full h-full object-cover" />
+                <Link
+                  to={card.to}
+                  className="group flex flex-col h-full transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+                  style={{
+                    background: "rgb(255,255,255)",
+                    border: "1px solid rgba(0,0,0,0.10)",
+                    borderRadius: "4px",
+                    overflow: "hidden",
+                  }}
+                >
+                  {/* Image */}
+                  <div className="overflow-hidden" style={{ height: "240px" }}>
+                    <Img
+                      src={card.img}
+                      alt={card.title}
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
                   </div>
-                  {/* Content area */}
+                  {/* Content */}
                   <div className="p-6 flex flex-col flex-1">
-                    <h3 className="font-display uppercase mb-3" style={{ color: "rgb(0,31,62)", fontSize: "24px", lineHeight: 1.2 }}>
+                    <h3
+                      className="font-display uppercase mb-3 transition-colors duration-200 group-hover:text-[#001F3E]"
+                      style={{ color: "rgb(0,31,62)", fontSize: "20px", lineHeight: 1.2, fontWeight: 700 }}
+                    >
                       {card.title}
                     </h3>
-                    <p className="font-sans text-sm mb-6 flex-1" style={{ color: "rgba(0,0,0,0.75)", lineHeight: 1.6 }}>
+                    <p className="font-sans text-sm mb-6 flex-1" style={{ color: "rgba(0,0,0,0.60)", lineHeight: 1.6 }}>
                       {card.body}
                     </p>
-                    <WhiteBtn to={card.to}>{card.cta}</WhiteBtn>
+                    {/* Arrow button */}
+                    <div
+                      className="flex items-center justify-between px-4 py-3 transition-colors duration-200 group-hover:bg-[#001F3E] group-hover:border-[#001F3E]"
+                      style={{ border: "1px solid rgba(0,0,0,0.12)", borderRadius: "4px", background: "rgb(255,255,255)" }}
+                    >
+                      <span
+                        className="font-sans text-sm transition-colors duration-200 group-hover:text-[#E0F479]"
+                        style={{ color: "rgb(0,31,62)" }}
+                      >
+                        {card.cta}
+                      </span>
+                      <ChevronRight
+                        className="w-4 h-4 transition-all duration-200 group-hover:translate-x-1 group-hover:text-[#E0F479]"
+                        style={{ color: "rgb(0,31,62)" }}
+                      />
+                    </div>
                   </div>
-                </div>
+                </Link>
               </FadeIn>
             ))}
           </div>
