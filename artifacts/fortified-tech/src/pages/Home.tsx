@@ -344,19 +344,25 @@ export default function Home() {
         </div>
 
         {/* PROUDLY TRUSTED BY — inside Section 4 */}
-        <div className="pb-16">
-          <div className="max-w-[1300px] mx-auto px-4 mb-8">
+        <div className="pb-16 pt-4">
+          <div className="max-w-[1300px] mx-auto px-4 mb-10 text-center">
             <h2 className="font-display uppercase" style={{ color: "rgb(0,31,62)", fontSize: "46px" }}>Proudly Trusted By:</h2>
           </div>
-          <div className="relative overflow-hidden flex">
-            <div className="whitespace-nowrap flex gap-10 items-center animate-[marquee_60s_linear_infinite] px-4 shrink-0" style={{ willChange: "transform" }}>
-              {IMG.clientLogos.map((logo, i) => (
-                <Img key={i} src={logo} alt="" width={120} height={40} className="h-10 w-auto grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all shrink-0" />
+          <div className="max-w-[1300px] mx-auto px-4">
+            {/* Row 1: logos 1–6 */}
+            <div className="grid grid-cols-6 gap-8 items-center mb-10">
+              {IMG.clientLogos.slice(0, 6).map((logo, i) => (
+                <div key={i} className="flex items-center justify-center">
+                  <Img src={logo} alt="" className="max-h-14 w-auto max-w-full object-contain" />
+                </div>
               ))}
             </div>
-            <div className="whitespace-nowrap flex gap-10 items-center animate-[marquee_60s_linear_infinite] px-4 shrink-0" style={{ willChange: "transform" }} aria-hidden="true">
-              {IMG.clientLogos.map((logo, i) => (
-                <Img key={i} src={logo} alt="" width={120} height={40} className="h-10 w-auto grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all shrink-0" />
+            {/* Row 2: logos 7–12 */}
+            <div className="grid grid-cols-6 gap-8 items-center">
+              {IMG.clientLogos.slice(6, 12).map((logo, i) => (
+                <div key={i} className="flex items-center justify-center">
+                  <Img src={logo} alt="" className="max-h-14 w-auto max-w-full object-contain" />
+                </div>
               ))}
             </div>
           </div>
