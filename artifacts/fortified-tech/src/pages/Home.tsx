@@ -555,49 +555,65 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── SECTION 10: START TODAY HEADING ─────────────────────── */}
-      <section className="pt-20 pb-8" style={{ background: "rgb(255,255,255)" }}>
+      {/* ── SECTIONS 10 + 11: START TODAY + CONTACT + GALLERY ─────── */}
+      <section className="py-20" style={{ background: "rgb(255,255,255)" }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn>
-            <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.75)" }}>Get In Touch</p>
-            <h2 className="font-display uppercase" style={{ color: "rgb(0,31,62)", fontSize: "clamp(1.8rem,3vw,46px)", lineHeight: 1.1, maxWidth: "680px" }}>
-              Start Today With Fortified Technologies
-            </h2>
-          </FadeIn>
-        </div>
-      </section>
+          <div className="grid lg:grid-cols-2 gap-6 items-stretch">
 
-      {/* ── SECTION 11: CONTACT + GALLERY ────────────────────────── */}
-      <section className="pb-20" style={{ background: "rgb(255,255,255)" }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-0 overflow-hidden rounded-xl">
-            {/* Left — contact panel (38%) */}
-            <div className="flex flex-col justify-center p-10" style={{ background: "rgba(0,31,62,0.40)" }}>
-              <h5 className="font-display uppercase mb-3" style={{ color: "rgb(255,255,255)", fontSize: "20px" }}>Have a Question for us?</h5>
-              <p className="font-sans mb-8" style={{ color: "rgb(255,255,255)", fontSize: "18px", lineHeight: 1.6 }}>
-                Fill out the form, and let's talk about how we can support your business with tailored solutions.
-              </p>
-              <div className="mb-8">
-                <VoltBtn to="/contact-us">Get in Touch</VoltBtn>
+            {/* Left — heading + photo with overlay CTA */}
+            <FadeIn className="flex flex-col gap-5">
+              <h2 className="font-display uppercase leading-tight" style={{ color: "rgb(0,31,62)", fontSize: "clamp(1.8rem,3vw,42px)" }}>
+                Start Today With<br />Fortified Technologies
+              </h2>
+              <div
+                className="relative flex-1 overflow-hidden"
+                style={{ borderRadius: "8px", minHeight: "380px" }}
+              >
+                <Img
+                  src={IMG.officeLifestyle}
+                  alt="Fortified Technologies team"
+                  className="absolute inset-0 w-full h-full object-cover"
+                />
+                {/* Frosted CTA overlay at bottom */}
+                <div
+                  className="absolute left-4 right-4 bottom-4 p-5"
+                  style={{
+                    background: "rgba(0,31,62,0.82)",
+                    backdropFilter: "blur(8px)",
+                    borderRadius: "6px",
+                  }}
+                >
+                  <p className="font-sans font-bold mb-1" style={{ color: "#ffffff", fontSize: "15px" }}>
+                    Have a Question for us?
+                  </p>
+                  <p className="font-sans mb-4" style={{ color: "rgba(255,255,255,0.75)", fontSize: "13px", lineHeight: 1.6 }}>
+                    Fill out the form, and let's talk about how we can support your business with tailored solutions.
+                  </p>
+                  <VoltBtn to="/contact-us">Get in Touch</VoltBtn>
+                </div>
               </div>
-              <div className="flex flex-col gap-2 text-sm font-sans" style={{ color: "rgba(255,255,255,0.80)" }}>
-                <a href="tel:18448524299" className="hover:text-[#E0F479] transition-colors">+1 (844) 852-4299</a>
-                <a href="mailto:info@fortified-tech.com" className="hover:text-[#E0F479] transition-colors">info@fortified-tech.com</a>
+            </FadeIn>
+
+            {/* Right — gallery panel */}
+            <FadeIn delay={0.1} className="flex flex-col">
+              <div className="flex flex-col overflow-hidden h-full" style={{ borderRadius: "8px", border: "1px solid rgba(0,0,0,0.10)" }}>
+              {/* Gallery header */}
+              <div className="flex items-center gap-3 px-5 py-4 shrink-0" style={{ background: "rgb(0,31,62)" }}>
+                <Img src={IMG.logoSteel} alt="Fortified Technologies" className="h-6 w-auto" />
+                <div style={{ width: "1px", height: "20px", background: "rgba(255,255,255,0.30)" }} />
+                <span className="font-sans font-semibold text-sm" style={{ color: "#ffffff" }}>Fortified Technologies Gallery</span>
               </div>
-            </div>
-            {/* Right — gallery */}
-            <div style={{ background: "rgb(255,255,255)" }}>
-              <div className="p-4 flex items-center gap-3" style={{ background: "rgb(0,31,62)" }}>
-                <Img src={IMG.logoSteel} alt="Fortified Technologies" className="h-7 w-auto" />
-              </div>
-              <div className="grid grid-cols-3 gap-1 p-1">
-                {IMG.gallery.slice(0, 6).map((img, i) => (
+              {/* 3×3 photo grid */}
+              <div className="grid grid-cols-3 gap-px flex-1" style={{ background: "rgba(0,0,0,0.08)" }}>
+                {IMG.gallery.slice(0, 9).map((img, i) => (
                   <div key={i} className="overflow-hidden" style={{ aspectRatio: "1" }}>
                     <Img src={img} alt="" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                   </div>
                 ))}
               </div>
-            </div>
+              </div>
+            </FadeIn>
+
           </div>
         </div>
       </section>
