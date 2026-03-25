@@ -472,14 +472,14 @@ export default function Home() {
       {/* ── SECTION 8: SERVICES GRID (4 cols, 9 items) ──────────── */}
       <section className="pb-20" style={{ background: "rgb(255,255,255)" }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
             {services.map((srv, i) => (
               <FadeIn key={i} delay={i * 0.05}>
                 <Link to={srv.link} className="block group">
                   <div
                     style={{
-                      minHeight: "350px",
-                      borderRadius: "8px",
+                      height: "280px",
+                      borderRadius: "10px",
                       backgroundImage: `url(${srv.img})`,
                       backgroundSize: "cover",
                       backgroundPosition: "center",
@@ -490,15 +490,31 @@ export default function Home() {
                       position: "relative",
                     }}
                   >
-                    <div aria-hidden style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, rgba(0,31,62,0.92) 0%, rgba(0,31,62,0.45) 55%, rgba(0,31,62,0.05) 100%)", borderRadius: "8px", zIndex: 0 }} />
-                    <div className="relative z-10 p-5">
-                      <h4 className="font-display uppercase text-sm mb-2" style={{ color: "#ffffff" }}>{srv.title}</h4>
-                      <p className="font-sans text-xs leading-relaxed mb-3" style={{ color: "rgba(255,255,255,0.70)", display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical", overflow: "hidden" }}>
-                        {srv.desc}
-                      </p>
-                      <span className="font-display text-xs uppercase tracking-wider flex items-center gap-1" style={{ color: "#E0F479" }}>
-                        Read Details <ChevronRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
-                      </span>
+                    {/* Very subtle bottom vignette */}
+                    <div aria-hidden style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, rgba(0,0,0,0.28) 0%, transparent 45%)", borderRadius: "10px", zIndex: 0 }} />
+                    {/* White pill label */}
+                    <div className="relative z-10 px-3 pb-3">
+                      <div
+                        className="flex items-center justify-between px-4 py-2.5 group-hover:bg-white transition-colors"
+                        style={{
+                          background: "rgba(255,255,255,0.92)",
+                          backdropFilter: "blur(6px)",
+                          borderRadius: "6px",
+                        }}
+                      >
+                        <span
+                          className="font-display uppercase text-xs tracking-wide leading-tight"
+                          style={{ color: "rgb(0,31,62)", fontWeight: 700 }}
+                        >
+                          {srv.title}
+                        </span>
+                        <span
+                          className="ml-3 shrink-0 w-6 h-6 flex items-center justify-center text-base font-light leading-none"
+                          style={{ color: "rgb(0,31,62)" }}
+                        >
+                          +
+                        </span>
+                      </div>
                     </div>
                   </div>
                 </Link>
