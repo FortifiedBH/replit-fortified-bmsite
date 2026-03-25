@@ -77,7 +77,7 @@ function Header() {
         {/* Logo */}
         <Link to="/" className="flex items-center">
           <img
-            src={isScrolled ? LOGO_STEEL : LOGO_NAVY}
+            src={LOGO_NAVY}
             alt="Fortified Technologies"
             className="h-8 w-auto"
           />
