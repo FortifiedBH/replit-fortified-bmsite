@@ -2,8 +2,14 @@ import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { useSEO } from "@/hooks/useSEO";
 
 export default function FaqGlossary() {
+  useSEO({
+    title: "FAQ & Glossary | Fortified Technologies",
+    description: "Answers to common questions about security systems, connectivity, and smart building technology. Explore our glossary of industry terms.",
+  });
+
   const faqs = [
     { q: "What services does Fortified Technologies offer?", a: "Fortified Technologies specializes in technology optimization with rigorous testing across physical security, communications, and networking. Services include Video Surveillance, Access Control, Intercom Systems, Environmental Monitoring, Workplace/Guest Management, Structured Cabling, Networking, and Wireless Connectivity Solutions." },
     { q: "What industries do you serve?", a: "The company provides cutting-edge security and monitoring solutions for: Oil/Gas, Alternative Energy, Warehousing, Education, Non-Profits, Corporations, Automotive, Manufacturing, Property Management, and Construction sectors." },

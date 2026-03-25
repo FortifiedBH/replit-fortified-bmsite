@@ -3,8 +3,15 @@ import { FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { CheckCircle2 } from "lucide-react";
+import { useSEO } from "@/hooks/useSEO";
 
 export default function ThankYou() {
+  useSEO({
+    title: "Thank You | Fortified Technologies",
+    description: "Thank you for reaching out. Our team will be in touch shortly.",
+    noindex: true,
+  });
+
   return (
     <Layout>
       <section className="min-h-[70vh] bg-background flex items-center justify-center py-20 relative overflow-hidden">

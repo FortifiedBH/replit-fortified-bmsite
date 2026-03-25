@@ -1,6 +1,7 @@
 import express, { type Express } from "express";
 import cors from "cors";
 import rateLimit from "express-rate-limit";
+import compression from "compression";
 import pinoHttp from "pino-http";
 import router from "./routes";
 import { logger } from "./lib/logger";
@@ -23,6 +24,7 @@ const formLimiter = rateLimit({
   legacyHeaders: false,
 });
 
+app.use(compression());
 app.use(
   pinoHttp({
     logger,

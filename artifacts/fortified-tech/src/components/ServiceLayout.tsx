@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { Link } from "react-router-dom";
 import { CheckCircle2, ShieldCheck, Zap, Activity, ChevronRight } from "lucide-react";
+import { useSEO } from "@/hooks/useSEO";
 
 export interface ServiceLayoutProps {
   title: string;
@@ -19,6 +20,11 @@ export interface ServiceLayoutProps {
 }
 
 export function ServiceLayout({ title, heading, tagline, introHeading, introText, benefits, solutions, heroImageText }: ServiceLayoutProps) {
+  useSEO({
+    title: `${title} | Fortified Technologies`,
+    description: tagline,
+  });
+
   const icons = [ShieldCheck, Zap, Activity, CheckCircle2];
 
   return (

@@ -6,6 +6,7 @@ import { FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { Calendar, User, Tag } from "lucide-react";
+import { useSEO } from "@/hooks/useSEO";
 
 interface BlogPostLayoutProps {
   title: string;
@@ -18,6 +19,11 @@ interface BlogPostLayoutProps {
 }
 
 export function BlogPostLayout({ title, category, date, author, imageText, metaDescription, children }: BlogPostLayoutProps) {
+  useSEO({
+    title: `${title} | Fortified Technologies`,
+    description: metaDescription,
+  });
+
   return (
     <Layout>
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: category, href: `/category/${category.toLowerCase()}` }, { label: title }]} />

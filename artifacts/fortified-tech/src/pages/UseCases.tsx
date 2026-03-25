@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { useSEO } from "@/hooks/useSEO";
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
@@ -63,6 +64,11 @@ const stories = [
 ];
 
 export default function UseCases() {
+  useSEO({
+    title: "Real-World Applications | Fortified Technologies",
+    description: "See how Fortified Technologies delivers measurable security, connectivity, and smart technology outcomes for businesses across industries.",
+  });
+
   const [activeStory, setActiveStory] = useState(0);
 
   return (

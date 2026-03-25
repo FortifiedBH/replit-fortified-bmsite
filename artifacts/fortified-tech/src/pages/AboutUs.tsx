@@ -5,8 +5,14 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Link } from "react-router-dom";
 import { Target, Flag, ShieldCheck, Zap, HeartHandshake, CheckCircle } from "lucide-react";
+import { useSEO } from "@/hooks/useSEO";
 
 export default function AboutUs() {
+  useSEO({
+    title: "About Us | Fortified Technologies",
+    description: "Fortified Technologies is a leading provider of smart security, connectivity, and building technology solutions. Learn about our mission, values, and expert team.",
+  });
+
   return (
     <Layout>
       <Breadcrumbs items={[{ label: "About Us" }]} />

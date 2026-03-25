@@ -5,8 +5,14 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Link } from "react-router-dom";
 import { Star, Quote } from "lucide-react";
+import { useSEO } from "@/hooks/useSEO";
 
 export default function Customers() {
+  useSEO({
+    title: "Our Customers | Fortified Technologies",
+    description: "Discover how Fortified Technologies has helped businesses across multiple industries with smart security, connectivity, and building technology solutions.",
+  });
+
   const partners = [
     "Kensington Properties", "West Direct Express", "Birch Mountain", "Whitecap Resources", 
     "FMC", "McDaniel", "CoolIt Systems", "Denvr Dataworks", "Wolseley", "Partners Development",

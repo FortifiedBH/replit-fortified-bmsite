@@ -3,6 +3,7 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import path from "path";
 import runtimeErrorOverlay from "@replit/vite-plugin-runtime-error-modal";
+import { compression } from "vite-plugin-compression2";
 
 const rawPort = process.env.PORT;
 
@@ -32,6 +33,12 @@ export default defineConfig({
     react(),
     tailwindcss(),
     runtimeErrorOverlay(),
+    ...(process.env.NODE_ENV === "production"
+      ? [
+          compression({ algorithm: "gzip", exclude: [/\.(png|jpe?g|gif|webp|svg|woff2?)$/i] }),
+          compression({ algorithm: "brotliCompress", exclude: [/\.(png|jpe?g|gif|webp|svg|woff2?)$/i] }),
+        ]
+      : []),
     ...(process.env.NODE_ENV !== "production" &&
     process.env.REPL_ID !== undefined
       ? [
@@ -57,6 +64,16 @@ export default defineConfig({
   build: {
     outDir: path.resolve(import.meta.dirname, "dist/public"),
     emptyOutDir: true,
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          vendor: ["react", "react-dom"],
+          router: ["react-router-dom"],
+          query: ["@tanstack/react-query"],
+          motion: ["framer-motion"],
+        },
+      },
+    },
   },
   server: {
     port,

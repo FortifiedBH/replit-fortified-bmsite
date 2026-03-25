@@ -3,8 +3,14 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
+import { useSEO } from "@/hooks/useSEO";
 
 export default function Industries() {
+  useSEO({
+    title: "Industries We Serve | Fortified Technologies",
+    description: "Fortified Technologies delivers expert security and connectivity solutions across oil & gas, education, healthcare, property management, construction, and more.",
+  });
+
   const industries = [
     { title: "Corporate Offices", desc: "Improve workplace safety, simplify visitor flow, and strengthen connectivity so your teams stay productive and your standards stay consistent." },
     { title: "Healthcare Facilities", desc: "Maintain a secure, compliant environment using connected video, access control, and air quality monitoring that supports patient care." },

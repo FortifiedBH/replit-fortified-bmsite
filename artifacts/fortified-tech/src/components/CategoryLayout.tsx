@@ -4,8 +4,16 @@ import { FadeIn } from "@/components/AnimatedSection";
 import { Card, CardContent } from "@/components/ui/card";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
+import { useSEO } from "@/hooks/useSEO";
 
 export function CategoryLayout({ activeCategory }: { activeCategory: string }) {
+  useSEO({
+    title: activeCategory === "All"
+      ? "Articles & Insights | Fortified Technologies"
+      : `${activeCategory} Insights | Fortified Technologies`,
+    description: "Expert tips, industry news, and practical advice on enhancing security and connectivity for your business.",
+  });
+
   const allPosts = [
     { title: "The future of cloud-based security systems", cat: "Infrastructure", date: "Nov 25, 2025", excerpt: "Exploring how modern organizations are transforming their security...", slug: "/the-future-of-cloud-based-security-systems" },
     { title: "Network integration strategies for distributed organizations", cat: "Connectivity", date: "Nov 25, 2025", excerpt: "Practical approaches to building resilient and secure communication networks", slug: "/network-integration-strategies-for-distributed-organizations" },

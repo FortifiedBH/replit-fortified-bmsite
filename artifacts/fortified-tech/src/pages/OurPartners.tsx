@@ -3,8 +3,14 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
+import { useSEO } from "@/hooks/useSEO";
 
 export default function OurPartners() {
+  useSEO({
+    title: "Our Partners | Fortified Technologies",
+    description: "Fortified Technologies partners with industry-leading technology vendors to deliver best-in-class security and connectivity solutions.",
+  });
+
   const techPartners = ["Schneider Electric", "Eaton", "APC", "Jabra GN", "Yealink", "Microsoft Teams", "Zoom", "Fluke", "Leviton", "Panduit", "Avaya", "Verkada", "Grandstream", "Ubiquiti"];
 
   return (

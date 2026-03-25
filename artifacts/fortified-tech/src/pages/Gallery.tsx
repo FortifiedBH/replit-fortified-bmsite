@@ -4,8 +4,14 @@ import { FadeIn } from "@/components/AnimatedSection";
 import { Button } from "@/components/ui/button";
 import { PlaceholderImage } from "@/components/PlaceholderImage";
 import { Link } from "react-router-dom";
+import { useSEO } from "@/hooks/useSEO";
 
 export default function Gallery() {
+  useSEO({
+    title: "Project Gallery | Fortified Technologies",
+    description: "Browse our gallery of completed security, connectivity, and smart building technology installations across a range of industries.",
+  });
+
   return (
     <Layout>
       <Breadcrumbs items={[{ label: "Gallery" }]} />

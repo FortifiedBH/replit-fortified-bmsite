@@ -4,8 +4,14 @@ import { FadeIn } from "@/components/AnimatedSection";
 import { Card, CardContent } from "@/components/ui/card";
 import { Link } from "react-router-dom";
 import { BookOpen, HelpCircle, Users, ArrowRight } from "lucide-react";
+import { useSEO } from "@/hooks/useSEO";
 
 export default function Resources() {
+  useSEO({
+    title: "Resources | Fortified Technologies",
+    description: "Access guides, FAQs, and expert resources on security, connectivity, and smart building technology from Fortified Technologies.",
+  });
+
   return (
     <Layout>
       <Breadcrumbs items={[{ label: "Resources" }]} />

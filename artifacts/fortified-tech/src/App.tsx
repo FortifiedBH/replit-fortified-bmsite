@@ -1,8 +1,9 @@
-import React, { lazy, Suspense, Component, type ReactNode, type ErrorInfo } from "react";
+import React, { lazy, Suspense, Component, useEffect, type ReactNode, type ErrorInfo } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { captureUtms } from "@/lib/utm";
 
 import Home from "@/pages/Home";
 
@@ -80,6 +81,10 @@ function LazyRoute({ component: Comp }: { component: React.LazyExoticComponent<R
 const queryClient = new QueryClient();
 
 function AppRoutes() {
+  useEffect(() => {
+    captureUtms();
+  }, []);
+
   return (
     <Routes>
       <Route path="/" element={<Home />} />
