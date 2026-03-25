@@ -240,27 +240,106 @@ export default function Home() {
       <section style={{ background: "rgb(244,245,241)" }}>
         <div className="max-w-[1300px] mx-auto px-4 py-20">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
+
+            {/* LEFT — photo + overlapping volt core-values card */}
             <FadeIn>
-              <div className="overflow-hidden rounded-2xl">
-                <Img src={IMG.officeLifestyle} alt="Fortified Technologies team" className="w-full h-[420px] object-cover" />
+              <div className="relative">
+                {/* Main photo */}
+                <Img
+                  src={IMG.officeLifestyle}
+                  alt="Fortified Technologies team meeting"
+                  className="w-full object-cover"
+                  style={{ height: "440px", display: "block" }}
+                />
+                {/* Volt overlay card — anchored bottom-right, overlapping */}
+                <div
+                  className="absolute overflow-hidden"
+                  style={{
+                    bottom: "-24px",
+                    right: "-24px",
+                    width: "220px",
+                    background: "#E0F479",
+                    padding: "20px",
+                  }}
+                >
+                  {/* Watermark text */}
+                  <div
+                    aria-hidden
+                    className="absolute inset-0 flex flex-wrap items-start content-start overflow-hidden select-none pointer-events-none"
+                    style={{
+                      fontSize: "10px",
+                      lineHeight: 1.6,
+                      letterSpacing: "0.04em",
+                      color: "rgba(0,31,62,0.10)",
+                      fontWeight: 700,
+                      fontFamily: "inherit",
+                      padding: "6px",
+                      wordBreak: "break-all",
+                    }}
+                  >
+                    {"FORTIFIED".repeat(60)}
+                  </div>
+                  {/* Card content */}
+                  <div className="relative z-10">
+                    <p className="font-display font-bold mb-3" style={{ color: "rgb(0,31,62)", fontSize: "14px" }}>
+                      Our Core Values
+                    </p>
+                    <ul className="space-y-1 mb-4">
+                      {["Integrity", "Innovation & Quality", "Customer Focus"].map((v) => (
+                        <li key={v} className="flex items-center gap-2 font-sans" style={{ color: "rgb(0,31,62)", fontSize: "13px" }}>
+                          <Check className="w-3.5 h-3.5 shrink-0" style={{ color: "rgb(0,31,62)" }} />
+                          {v}
+                        </li>
+                      ))}
+                    </ul>
+                    <Link
+                      to="/resources/about-us"
+                      className="flex items-center justify-between px-4 py-2 font-sans text-sm transition-opacity hover:opacity-80"
+                      style={{ background: "rgb(0,31,62)", color: "#ffffff", borderRadius: "2px" }}
+                    >
+                      <span>Learn More</span>
+                      <ChevronRight className="w-4 h-4" />
+                    </Link>
+                  </div>
+                </div>
               </div>
             </FadeIn>
+
+            {/* RIGHT — text content */}
             <FadeIn delay={0.2}>
-              <p className="font-sans uppercase tracking-widest text-xs mb-4" style={{ color: "rgba(0,0,0,0.75)" }}>About Us</p>
+              {/* "About Us" pill badge */}
+              <span
+                className="inline-block font-sans text-xs mb-4 px-3 py-1"
+                style={{ border: "1px solid rgba(0,31,62,0.25)", color: "rgb(0,31,62)", borderRadius: "2px" }}
+              >
+                About Us
+              </span>
               <h2 className="font-display uppercase mb-6" style={{ color: "rgb(0,31,62)", fontSize: "46px", lineHeight: 1.1 }}>
                 The Fortified Difference
               </h2>
-              <p className="font-sans mb-4" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
-                At Fortified Technologies, we don't invent the platforms, we make them work for you. As your integration partner, you receive end to end support, including consultation, system design, installation, and ongoing technical assistance.
+              <p className="font-sans mb-3" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
+                At Fortified Technologies, we don't invent the platforms, we make them work for you.
               </p>
-              <p className="font-sans mb-4" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
+              <p className="font-sans mb-3" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
+                As your integration partner, you receive end to end support, including consultation, system design, installation, and ongoing technical assistance.
+              </p>
+              <p className="font-sans mb-3" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
                 With decades of field experience dating back to 1995, you gain confidence from solutions built specifically around your organization's challenges.
               </p>
               <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
                 What defines the Fortified Difference is how we bring technology to life for you. When you choose us, you get more than just products, you get a partner committed to your long-term security and operational success.
               </p>
-              <VoltBtn to="/services/proactive-security">Explore Our Services</VoltBtn>
+              {/* Volt bordered arrow button */}
+              <Link
+                to="/services/proactive-security"
+                className="group inline-flex items-center gap-3 px-5 py-3 font-sans text-sm font-medium transition-all hover:opacity-80"
+                style={{ background: "#E0F479", color: "rgb(0,31,62)", border: "1px solid #E0F479", borderRadius: "2px" }}
+              >
+                <span>Explore Our Services</span>
+                <ChevronRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+              </Link>
             </FadeIn>
+
           </div>
         </div>
 
