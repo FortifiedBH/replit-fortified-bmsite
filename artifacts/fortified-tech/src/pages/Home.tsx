@@ -125,9 +125,19 @@ export default function Home() {
         }}
       >
         <div aria-hidden style={{ position: "absolute", inset: 0, background: "linear-gradient(190deg, rgba(0,31,62,0.07) 15%, #001F3E 85%)", zIndex: 0, pointerEvents: "none" }} />
-        <div className="relative z-10 max-w-[1300px] mx-auto px-4 w-full" style={{ marginBottom: "8vh" }}>
+        <div className="relative z-10 max-w-[1300px] mx-auto px-4 w-full" style={{ marginBottom: "10vh" }}>
           <FadeIn>
-            <div style={{ maxWidth: "66%", minWidth: "340px" }}>
+            <div
+              style={{
+                maxWidth: "66%",
+                minWidth: "340px",
+                backdropFilter: "blur(5px)",
+                WebkitBackdropFilter: "blur(5px)",
+                background: "rgba(0,31,62,0.25)",
+                borderRadius: "4px",
+                padding: "2.5rem 2.5rem 2.5rem 0",
+              }}
+            >
               <h1
                 className="font-display uppercase leading-tight"
                 style={{ color: "#ffffff", fontSize: "clamp(2rem, 3.5vw, 46px)", marginBottom: "1.25rem" }}
@@ -345,8 +355,8 @@ export default function Home() {
                 <Link to={srv.link} className="block group">
                   <div
                     style={{
-                      minHeight: "320px",
-                      borderRadius: "6px",
+                      minHeight: "350px",
+                      borderRadius: "8px",
                       backgroundImage: `url(${srv.img})`,
                       backgroundSize: "cover",
                       backgroundPosition: "center",
@@ -357,7 +367,7 @@ export default function Home() {
                       position: "relative",
                     }}
                   >
-                    <div aria-hidden style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, rgba(0,31,62,0.92) 0%, rgba(0,31,62,0.45) 55%, rgba(0,31,62,0.05) 100%)", borderRadius: "6px", zIndex: 0 }} />
+                    <div aria-hidden style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, rgba(0,31,62,0.92) 0%, rgba(0,31,62,0.45) 55%, rgba(0,31,62,0.05) 100%)", borderRadius: "8px", zIndex: 0 }} />
                     <div className="relative z-10 p-5">
                       <h4 className="font-display uppercase text-sm mb-2" style={{ color: "#ffffff" }}>{srv.title}</h4>
                       <p className="font-sans text-xs leading-relaxed mb-3" style={{ color: "rgba(255,255,255,0.70)", display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical", overflow: "hidden" }}>
