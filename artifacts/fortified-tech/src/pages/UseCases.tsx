@@ -18,7 +18,7 @@ export default function UseCases() {
       <Breadcrumbs items={[{ label: "Solutions" }, { label: "Use Cases" }]} />
       
       <section className="bg-primary py-24 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 relative z-10 text-center">
+        <div className="max-w-[1300px] mx-auto px-4 relative z-10 text-center">
           <FadeIn>
             <h1 className="text-5xl md:text-6xl font-display text-white mb-6">Real-World Applications</h1>
             <p className="text-xl text-white/80 font-sans max-w-3xl mx-auto">
@@ -49,7 +49,7 @@ export default function UseCases() {
       </section>
 
       <section className="py-24 bg-muted">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-display text-primary">Success Stories</h2>
           </FadeIn>

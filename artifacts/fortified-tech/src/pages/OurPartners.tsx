@@ -12,7 +12,7 @@ export default function OurPartners() {
       <Breadcrumbs items={[{ label: "Solutions" }, { label: "Our Partners" }]} />
       
       <section className="bg-primary py-24 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 relative z-10 text-center">
+        <div className="max-w-[1300px] mx-auto px-4 relative z-10 text-center">
           <FadeIn>
             <h1 className="text-5xl md:text-6xl font-display text-white mb-6">Our Partners</h1>
             <p className="text-xl text-white/80 font-sans max-w-3xl mx-auto mb-10">
@@ -24,7 +24,7 @@ export default function OurPartners() {
       </section>
 
       <section className="py-24 bg-background" id="tech-partners">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-display text-primary">Technology Partners</h2>
           </FadeIn>
@@ -41,7 +41,7 @@ export default function OurPartners() {
       </section>
 
       <section className="py-24 bg-muted border-y border-border">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-[1300px] mx-auto px-4">
           <div className="space-y-24">
             {[
               { name: "Verkada Security Solutions", desc: "You gain access to Verkada's smart security platform, bringing video surveillance, access control, and workplace management together in one unified system." },

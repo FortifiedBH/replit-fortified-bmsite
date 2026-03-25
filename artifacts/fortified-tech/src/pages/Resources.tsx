@@ -11,7 +11,7 @@ export default function Resources() {
       <Breadcrumbs items={[{ label: "Resources" }]} />
       
       <section className="bg-primary py-24 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 relative z-10 text-center">
+        <div className="max-w-[1300px] mx-auto px-4 relative z-10 text-center">
           <FadeIn>
             <h1 className="text-5xl md:text-6xl font-display text-white mb-6">Resources</h1>
             <p className="text-xl text-white/80 font-sans max-w-3xl mx-auto">
@@ -22,7 +22,7 @@ export default function Resources() {
       </section>
 
       <section className="py-24 bg-background">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid md:grid-cols-3 gap-8">
             <FadeIn delay={0.1}>
               <Link to="/resources/about-us">

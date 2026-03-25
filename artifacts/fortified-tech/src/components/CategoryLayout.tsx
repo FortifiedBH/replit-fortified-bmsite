@@ -20,7 +20,7 @@ export function CategoryLayout({ activeCategory }: { activeCategory: string }) {
       <Breadcrumbs items={[{ label: "Articles and Blog", href: "/blog" }, { label: activeCategory }]} />
       
       <section className="py-20 bg-background">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="text-center max-w-3xl mx-auto mb-16">
             <h1 className="text-4xl md:text-5xl font-display text-primary mb-6">
               {activeCategory === "All" ? "Articles & Insights" : `${activeCategory} Insights`}

@@ -18,7 +18,7 @@ function Img({ src, alt, className, lazy = true, ...rest }: React.ImgHTMLAttribu
 }
 
 const IMG = {
-  hero:          "https://fortified-tech.com/wp-content/uploads/2025/11/250813_Interior_Lobby_Command_Devices_Print_Main0024.png",
+  hero:          "https://fortified-tech.com/wp-content/uploads/2025/11/CY53-E_BBox_In_Situ_BG.png",
   logo:          "https://fortified-tech.com/wp-content/uploads/2025/11/fortified-technologies_horizontal-icon_volt-navy-1024x154.png",
   logoSteel:     "https://fortified-tech.com/wp-content/uploads/2025/11/fortified-technologies_horizontal-icon_volt-steel-300x46.png",
   accessControl: "https://fortified-tech.com/wp-content/uploads/2025/11/240612_AD34-AppleWallet_0045_03472300_R2.jpg",
@@ -80,13 +80,13 @@ export default function Home() {
           position: "relative",
         }}
       >
-        {/* Dark overlay */}
+        {/* Dark overlay — matches live site: 190deg gradient */}
         <div
           aria-hidden
           style={{
             position: "absolute",
             inset: 0,
-            background: "linear-gradient(to right, rgba(0,31,62,0.85) 0%, rgba(0,31,62,0.55) 60%, rgba(0,31,62,0.25) 100%)",
+            background: "linear-gradient(190deg, rgba(0,31,62,0.07) 15%, #001F3E 85%)",
             zIndex: 0,
             pointerEvents: "none",
           }}

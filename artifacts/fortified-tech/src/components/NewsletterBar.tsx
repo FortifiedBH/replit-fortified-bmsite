@@ -37,7 +37,7 @@ export function NewsletterBar() {
   return (
     <section className="bg-primary text-primary-foreground py-16 relative overflow-hidden">
       <div className="absolute inset-0 opacity-10" style={{ backgroundImage: `url(${import.meta.env.BASE_URL}images/pattern-bg.png)`, backgroundSize: 'cover' }}></div>
-      <div className="max-w-7xl mx-auto px-4 relative z-10">
+      <div className="max-w-[1300px] mx-auto px-4 relative z-10">
         <FadeIn className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-display mb-4">Stay Informed</h2>
           <p className="text-lg text-primary-foreground/80 mb-8 font-sans">

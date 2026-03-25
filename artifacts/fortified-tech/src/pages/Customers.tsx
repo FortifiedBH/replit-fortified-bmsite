@@ -34,7 +34,7 @@ export default function Customers() {
       <Breadcrumbs items={[{ label: "Customers" }]} />
       
       <section className="bg-primary py-24 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 relative z-10 text-center">
+        <div className="max-w-[1300px] mx-auto px-4 relative z-10 text-center">
           <FadeIn>
             <h1 className="text-5xl md:text-6xl font-display text-white mb-6">What Our Customers Are Saying</h1>
             <p className="text-xl text-white/80 font-sans max-w-3xl mx-auto">
@@ -45,7 +45,7 @@ export default function Customers() {
       </section>
 
       <section className="py-24 bg-background">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-display text-primary">Partners Who Power Our Technology Ecosystem</h2>
           </FadeIn>
@@ -62,7 +62,7 @@ export default function Customers() {
       </section>
 
       <section className="py-24 bg-muted border-t border-border">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-display text-primary mb-4">What Our Clients Say</h2>
             <div className="flex items-center justify-center gap-2 text-accent font-display text-2xl">

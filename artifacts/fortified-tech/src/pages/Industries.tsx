@@ -18,7 +18,7 @@ export default function Industries() {
       <Breadcrumbs items={[{ label: "Solutions" }, { label: "Industries" }]} />
       
       <section className="bg-primary py-24 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 relative z-10 text-center">
+        <div className="max-w-[1300px] mx-auto px-4 relative z-10 text-center">
           <FadeIn>
             <h1 className="text-5xl md:text-6xl font-display text-white mb-6">Industries</h1>
             <p className="text-xl text-white/80 font-sans max-w-3xl mx-auto">
@@ -29,7 +29,7 @@ export default function Industries() {
       </section>
 
       <section className="py-24 bg-background">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-[1300px] mx-auto px-4">
           <div className="space-y-6">
             {industries.map((ind, i) => (
               <FadeIn key={i} delay={i * 0.1}>

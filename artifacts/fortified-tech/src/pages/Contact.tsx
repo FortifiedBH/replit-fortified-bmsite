@@ -83,7 +83,7 @@ export default function Contact() {
       
       <section className="bg-primary py-24 relative overflow-hidden">
         <div className="absolute inset-0 bg-primary/20"></div>
-        <div className="max-w-7xl mx-auto px-4 relative z-10 text-center">
+        <div className="max-w-[1300px] mx-auto px-4 relative z-10 text-center">
           <FadeIn>
             <h1 className="text-5xl md:text-6xl font-display text-white mb-6">Contact Us</h1>
             <p className="text-xl text-white/80 font-sans max-w-2xl mx-auto">
@@ -94,7 +94,7 @@ export default function Contact() {
       </section>
 
       <section className="py-24 bg-background">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-3 gap-16">
             
             {/* Info */}

@@ -65,10 +65,10 @@ function Header() {
     <header
       style={{
         height: "70px",
-        backgroundColor: isScrolled ? "#001F3ECC" : "rgba(255,255,255,0.92)",
+        backgroundColor: isScrolled ? "#001F3ECC" : "transparent",
         backdropFilter: isScrolled ? "blur(40px)" : "none",
         WebkitBackdropFilter: isScrolled ? "blur(40px)" : "none",
-        borderBottom: isScrolled ? "1px solid rgba(255,255,255,0.15)" : "1px solid rgba(0,0,0,0.08)",
+        borderBottom: isScrolled ? "1px solid rgba(255,255,255,0.15)" : "1px solid rgba(0,0,0,0.06)",
         transition: "background-color 0.35s ease, border-color 0.35s ease",
       }}
       className="fixed top-0 w-full z-50"

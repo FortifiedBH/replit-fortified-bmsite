@@ -31,7 +31,7 @@ export function ServiceLayout({ title, heading, tagline, introHeading, introText
            <PlaceholderImage text={heroImageText} className="w-full h-full object-cover opacity-20 border-none" />
            <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/90 to-transparent"></div>
         </div>
-        <div className="max-w-7xl mx-auto px-4 relative z-10">
+        <div className="max-w-[1300px] mx-auto px-4 relative z-10">
           <FadeIn className="max-w-3xl">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-display text-white mb-6 leading-tight">
               {heading}
@@ -48,7 +48,7 @@ export function ServiceLayout({ title, heading, tagline, introHeading, introText
 
       {/* Intro & Benefits */}
       <section className="py-20 bg-background">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <FadeIn>
               <h2 className="text-3xl md:text-4xl font-display text-primary mb-6">{introHeading}</h2>
@@ -77,7 +77,7 @@ export function ServiceLayout({ title, heading, tagline, introHeading, introText
 
       {/* Solutions Grid */}
       <section className="py-20 bg-muted">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-3xl md:text-4xl font-display text-primary mb-6">Solutions Built For You</h2>
             <p className="text-lg text-muted-foreground font-sans">Discover comprehensive features designed for operational excellence.</p>
