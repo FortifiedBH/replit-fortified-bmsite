@@ -16,13 +16,10 @@ function Img({ src, alt, className, lazy = true, ...rest }: React.ImgHTMLAttribu
   return <img src={src} alt={alt} className={className} loading={lazy ? "lazy" : "eager"} onError={handleError} {...rest} />;
 }
 
-const VOLT = { background: "rgb(224,244,121)", color: "rgb(0,31,62)" };
-const VOLT_HOVER_CLASS = "hover:bg-[#001F3E] hover:text-[#F4F5F1]";
-
 function VoltBtn({ href, to, children, className = "" }: { href?: string; to?: string; children: React.ReactNode; className?: string }) {
-  const base = `inline-flex items-center justify-center px-5 py-3 rounded-[6px] font-[Outfit,sans-serif] font-[500] text-[14px] transition-colors cursor-pointer ${VOLT_HOVER_CLASS} ${className}`;
-  if (to) return <Link to={to} className="inline-flex items-center justify-center px-5 py-3 rounded-[6px] font-[Outfit,sans-serif] font-[500] text-[14px] transition-colors cursor-pointer hover:bg-[#001F3E] hover:text-[#F4F5F1] bg-[#e0f479]" style={VOLT}>{children}</Link>;
-  return <a href={href} target="_blank" rel="noreferrer" className={base} style={VOLT}>{children}</a>;
+  const base = `inline-flex items-center justify-center px-5 py-3 rounded-[6px] font-[Outfit,sans-serif] font-[500] text-[14px] transition-colors cursor-pointer bg-[#E0F479] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F4F5F1] ${className}`;
+  if (to) return <Link to={to} className={base}>{children}</Link>;
+  return <a href={href} target="_blank" rel="noreferrer" className={base}>{children}</a>;
 }
 
 function NavyBtn({ to, children, className = "" }: { to: string; children: React.ReactNode; className?: string }) {
