@@ -12,6 +12,7 @@ interface PageHeaderProps {
   title: string;
   subtitle?: string;
   breadcrumbs?: BreadcrumbItem[];
+  heroImage?: string;
 }
 
 export function PageHeader({ title, subtitle, breadcrumbs }: PageHeaderProps) {
