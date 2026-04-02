@@ -647,31 +647,31 @@ export default function Home() {
                 Start Today With<br />Fortified Technologies
               </h2>
               <div
-                className="relative overflow-hidden"
+                className="overflow-hidden"
                 style={{ borderRadius: "8px", minHeight: "300px" }}
               >
                 <Img
                   src={IMG.officeLifestyle}
                   alt="Fortified Technologies team"
-                  className="absolute inset-0 w-full h-full object-cover"
+                  className="w-full h-full object-cover"
+                  style={{ display: "block" }}
                 />
-                {/* Frosted CTA overlay at bottom */}
-                <div
-                  className="absolute left-4 right-4 bottom-4 p-5"
-                  style={{
-                    background: "rgba(0,31,62,0.82)",
-                    backdropFilter: "blur(8px)",
-                    borderRadius: "6px",
-                  }}
-                >
-                  <p className="font-sans font-bold mb-1" style={{ color: "#ffffff", fontSize: "15px" }}>
-                    Have a Question for us?
-                  </p>
-                  <p className="font-sans mb-4" style={{ color: "rgba(255,255,255,0.75)", fontSize: "13px", lineHeight: 1.6 }}>
-                    Fill out the form, and let's talk about how we can support your business with tailored solutions.
-                  </p>
-                  <VoltBtn to="/contact-us">Get in Touch &rarr;</VoltBtn>
-                </div>
+              </div>
+              {/* CTA card below image */}
+              <div
+                className="p-5"
+                style={{
+                  background: "rgba(0,31,62,0.9)",
+                  borderRadius: "8px",
+                }}
+              >
+                <p className="font-sans font-bold mb-1" style={{ color: "#ffffff", fontSize: "15px" }}>
+                  Have a Question for us?
+                </p>
+                <p className="font-sans mb-4" style={{ color: "rgba(255,255,255,0.75)", fontSize: "13px", lineHeight: 1.6 }}>
+                  Fill out the form, and let's talk about how we can support your business with tailored solutions.
+                </p>
+                <VoltBtn to="/contact-us">Get in Touch &rarr;</VoltBtn>
               </div>
 
               {/* Contact info cards */}
