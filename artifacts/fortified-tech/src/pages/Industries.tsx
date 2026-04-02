@@ -1,156 +1,156 @@
+import { useState } from "react";
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ChevronRight } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 
-const NAVY = "rgb(0,31,62)";
+const NAVY = "#001F3E";
 const VOLT = "#E0F479";
-const STEEL = "rgb(244,245,241)";
+const STEEL = "#F4F5F1";
 
 const industries = [
   {
-    title: "Oil and Gas Sector",
-    desc: "Get support securing critical infrastructure, remote sites, and personnel with solutions designed for demanding environments and continuous operations.",
+    name: "Corporate Offices",
+    desc: "Improve workplace safety, simplify visitor flow, and strengthen connectivity so your teams stay productive and your standards stay consistent.",
+    image: "/images/office-lifestyle.jpg",
   },
   {
-    title: "Education",
-    desc: "Create safer campuses and learning environments with guidance on integrated security, access control, and monitoring for students, staff, and visitors.",
+    name: "Healthcare Facilities",
+    desc: "Maintain a secure, compliant environment using connected video, access control, and air quality monitoring that supports patient care and protects staff and visitors.",
+    image: "/images/engineers-working.jpg",
   },
   {
-    title: "Real Estate Development",
-    desc: "Protect properties and manage access across growing developments with scalable systems that adapt as your projects expand.",
+    name: "Educational Institutions",
+    desc: "Create a safer, more connected campus with smart security tools like site-wide surveillance, emergency communication, and reliable network infrastructure.",
+    image: "/images/cpted.jpg",
   },
   {
-    title: "Non-Profit Organizations",
-    desc: "Operate safely and efficiently while staying within budget, using flexible security solutions that align with your mission.",
+    name: "Retail & Commercial Spaces",
+    desc: "Protect your spaces, understand traffic patterns, and improve operations with integrated security and workplace management that helps you respond faster and run smoother.",
+    image: "/images/gallery-1.jpg",
   },
   {
-    title: "Geographically Distributed Organizations",
-    desc: "Maintain visibility and control across multiple locations through centralized systems that keep every site connected and secure.",
+    name: "Nonprofits & Community Organizations",
+    desc: "Protect your people and spaces while using resources wisely. Affordable, scalable solutions help you stay secure without losing focus on your mission.",
+    image: "/images/leadership.jpg",
   },
 ];
 
 export default function Industries() {
   useSEO({
     title: "Industries We Serve | Fortified Technologies",
-    description: "Fortified Technologies delivers expert security and connectivity solutions across oil & gas, education, healthcare, property management, construction, and more.",
+    description: "Fortified Technologies delivers expert security and connectivity solutions across corporate offices, healthcare, education, retail, and nonprofits.",
   });
+
+  const [active, setActive] = useState(0);
+  const ind = industries[active];
 
   return (
     <Layout>
       <Breadcrumbs items={[{ label: "Solutions" }, { label: "Industries" }]} />
 
-      <section className="py-20" style={{ background: STEEL }}>
+      <section className="pt-14 pb-0" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-6">
-          <div className="grid lg:grid-cols-[380px_1fr] gap-16 items-start">
+          <FadeIn>
+            <p className="font-sans text-base leading-relaxed mb-8" style={{ color: NAVY, maxWidth: 860 }}>
+              Fortified Technologies provides tailored security and connectivity solutions for a wide range of industries. Our adaptable approach ensures that businesses of all sizes can benefit from advanced technology, robust security, and streamlined management through our Command Platform.
+            </p>
+          </FadeIn>
 
-            <FadeIn className="lg:sticky lg:top-28">
-              <span
-                className="inline-block font-sans text-xs mb-5 px-3 py-1"
-                style={{
-                  border: `1px solid ${NAVY}`,
-                  color: NAVY,
-                  borderRadius: "999px",
-                  fontWeight: 500,
-                  letterSpacing: "0.02em",
-                }}
-              >
-                Industries Served
-              </span>
-
-              <h1
-                className="font-display uppercase mb-5 leading-tight"
-                style={{ color: NAVY, fontSize: "clamp(1.8rem,3vw,38px)" }}
-              >
-                Serving Industries<br />Across Canada
-              </h1>
-
-              <p className="font-sans mb-4" style={{ color: "rgba(0,0,0,0.65)", fontSize: "15px", lineHeight: 1.7 }}>
-                You receive technology solutions designed for your industry, not one size fits all systems.
-              </p>
-              <p className="font-sans mb-10" style={{ color: "rgba(0,0,0,0.65)", fontSize: "15px", lineHeight: 1.7 }}>
-                Discover the industries supported and how these solutions apply to you.
-              </p>
-
-              <div className="flex flex-wrap gap-3">
-                <Link
-                  to="/services"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 font-sans font-medium text-sm transition-opacity hover:opacity-80"
-                  style={{ background: VOLT, color: NAVY, borderRadius: "4px" }}
-                >
-                  Explore Our Services <ArrowRight className="w-4 h-4" />
-                </Link>
-                <Link
-                  to="/contact-us"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 font-sans font-medium text-sm transition-colors hover:bg-navy/5"
+          <FadeIn delay={0.08}>
+            <div className="flex flex-wrap gap-2 mb-8">
+              {industries.map((item, i) => (
+                <button
+                  key={i}
+                  onClick={() => setActive(i)}
+                  className="font-sans text-sm px-4 py-2 transition-all"
                   style={{
-                    background: "#ffffff",
-                    color: NAVY,
-                    border: `1px solid ${NAVY}`,
+                    background: active === i ? NAVY : "#ffffff",
+                    color: active === i ? "#ffffff" : NAVY,
+                    border: `1px solid ${active === i ? NAVY : "rgba(0,31,62,0.22)"}`,
                     borderRadius: "4px",
+                    fontWeight: active === i ? 600 : 400,
                   }}
                 >
-                  Connect With Us Now <ArrowRight className="w-4 h-4" />
+                  {item.name}
+                </button>
+              ))}
+            </div>
+          </FadeIn>
+        </div>
+      </section>
+
+      <section className="pb-20" style={{ background: STEEL }}>
+        <div className="max-w-[1300px] mx-auto px-6">
+          <FadeIn key={active}>
+            <div
+              className="grid lg:grid-cols-2 overflow-hidden"
+              style={{ borderRadius: "8px", border: "1px solid rgba(0,0,0,0.09)", boxShadow: "0 2px 16px rgba(0,0,0,0.06)" }}
+            >
+              <div
+                className="relative min-h-[340px] lg:min-h-[440px]"
+                style={{
+                  backgroundImage: `url(${ind.image})`,
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+                }}
+              >
+                <div className="absolute inset-0" style={{ background: "rgba(0,31,62,0.30)" }} />
+                <div className="absolute top-5 left-5">
+                  <span
+                    className="font-sans text-xs px-3 py-1"
+                    style={{ background: VOLT, color: NAVY, borderRadius: "3px", fontWeight: 600 }}
+                  >
+                    Industries
+                  </span>
+                </div>
+              </div>
+
+              <div className="flex flex-col justify-center p-10 lg:p-14" style={{ background: "#ffffff" }}>
+                <h1
+                  className="font-display uppercase mb-5 leading-tight"
+                  style={{ color: NAVY, fontSize: "clamp(1.6rem,2.6vw,36px)" }}
+                >
+                  {ind.name}
+                </h1>
+                <p className="font-sans leading-relaxed mb-8" style={{ color: "rgba(0,0,0,0.62)", fontSize: "16px" }}>
+                  {ind.desc}
+                </p>
+                <Link
+                  to="/contact-us"
+                  className="inline-flex items-center gap-2 self-start font-sans font-semibold text-sm px-5 py-2.5 transition-opacity hover:opacity-80"
+                  style={{ background: NAVY, color: "#ffffff", borderRadius: "4px" }}
+                >
+                  Learn More <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>
-            </FadeIn>
-
-            <div className="grid sm:grid-cols-2 gap-4">
-              {industries.map((ind, i) => (
-                <FadeIn key={i} delay={i * 0.07}>
-                  <div
-                    className="p-6 h-full"
-                    style={{
-                      background: "#ffffff",
-                      border: "1px solid rgba(0,0,0,0.08)",
-                      borderRadius: "6px",
-                    }}
-                  >
-                    <p
-                      className="mb-3"
-                      style={{ color: NAVY, fontSize: "15px", lineHeight: 1.3, fontWeight: 700, fontFamily: "var(--font-sans)" }}
-                    >
-                      {ind.title}
-                    </p>
-                    <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.60)", fontSize: "14px" }}>
-                      {ind.desc}
-                    </p>
-                  </div>
-                </FadeIn>
-              ))}
-
-              {/* Volt highlight card */}
-              <FadeIn delay={industries.length * 0.07}>
-                <div
-                  className="p-6 h-full flex flex-col"
-                  style={{ background: VOLT, borderRadius: "6px" }}
-                >
-                  <p
-                    className="mb-3"
-                    style={{ color: NAVY, fontSize: "15px", lineHeight: 1.3, fontWeight: 700, fontFamily: "var(--font-sans)" }}
-                  >
-                    Fortified Technologies &amp; Other Industries
-                  </p>
-                  <p
-                    className="font-sans text-sm leading-relaxed mb-6 flex-1"
-                    style={{ color: "rgba(0,31,62,0.75)", fontSize: "14px" }}
-                  >
-                    Access security and connectivity solutions tailored to your unique operational needs, regardless of industry or environment.
-                  </p>
-                  <Link
-                    to="/contact-us"
-                    className="inline-flex items-center justify-between px-4 py-2.5 font-sans font-medium text-sm transition-opacity hover:opacity-80"
-                    style={{ background: NAVY, color: "#ffffff", borderRadius: "4px" }}
-                  >
-                    Learn More <ArrowRight className="w-4 h-4" />
-                  </Link>
-                </div>
-              </FadeIn>
             </div>
+          </FadeIn>
+        </div>
+      </section>
 
-          </div>
+      <section className="py-24" style={{ background: NAVY }}>
+        <div className="max-w-[1300px] mx-auto px-4 text-center">
+          <FadeIn>
+            <h2
+              className="font-display uppercase mb-5"
+              style={{ color: STEEL, fontSize: "clamp(1.6rem,3.2vw,44px)", lineHeight: 1.15 }}
+            >
+              Raise Security. Simplify Management.<br />Move Forward Today.
+            </h2>
+            <p className="font-sans mb-10 max-w-xl mx-auto" style={{ color: "rgba(244,245,241,0.75)", fontSize: "17px", lineHeight: 1.6 }}>
+              Find out how Fortified Technologies can raise your business' security and connectivity.
+            </p>
+            <Link
+              to="/contact-us"
+              className="inline-flex items-center gap-2 px-6 py-3 font-sans font-semibold text-sm transition-opacity hover:opacity-80"
+              style={{ background: VOLT, color: NAVY, borderRadius: "4px" }}
+            >
+              Get In Touch <ChevronRight className="w-4 h-4" />
+            </Link>
+          </FadeIn>
         </div>
       </section>
     </Layout>

@@ -58,7 +58,7 @@ const stories = [
     tab: "Logistics Operations",
     metric: "Zero",
     metricSub: "downtime",
-    metricLabel: "despite internet outages",
+    metricLabel: "avoid internet outages",
     desc: "A logistics company utilized our LTE Connectivity Solutions, ensuring zero downtime during critical operations despite internet outages.",
   },
 ];
@@ -78,7 +78,7 @@ export default function UseCases() {
       <section className="py-14 bg-white">
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn>
-            <h1 className="text-4xl md:text-5xl font-display uppercase mb-4 leading-tight" style={{ color: "#001F3E" }}>
+            <h1 className="font-display uppercase mb-4 leading-tight" style={{ color: "#001F3E", fontSize: "clamp(1.8rem,4vw,52px)" }}>
               Real-World Applications of Security Expertise
             </h1>
             <p className="font-sans text-base max-w-2xl" style={{ color: "rgba(0,0,0,0.55)" }}>
@@ -92,8 +92,8 @@ export default function UseCases() {
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-[420px_1fr] gap-12 items-start">
             <FadeIn>
-              <p className="text-xs font-display uppercase tracking-widest mb-3" style={{ color: "rgba(0,0,0,0.40)" }}>Use Cases</p>
-              <h2 className="text-3xl md:text-4xl font-display uppercase mb-6" style={{ color: "#001F3E" }}>Real World Applications</h2>
+              <p className="font-sans text-xs uppercase tracking-widest mb-3" style={{ color: "rgba(0,0,0,0.40)" }}>Use Cases</p>
+              <h2 className="font-display uppercase mb-6" style={{ color: "#001F3E", fontSize: "clamp(1.6rem,2.8vw,36px)" }}>Real World Applications</h2>
               <div className="relative">
                 <img
                   src={CASE_IMAGE}
@@ -101,7 +101,7 @@ export default function UseCases() {
                   className="w-full h-72 object-cover rounded-sm"
                 />
                 <div className="absolute bottom-0 left-0 right-0 m-4 rounded-sm p-5" style={{ backgroundColor: "#E0F479" }}>
-                  <h3 className="font-display text-sm uppercase tracking-wider mb-3" style={{ color: "#001F3E" }}>Our Core Values</h3>
+                  <h3 className="font-sans font-bold text-sm uppercase tracking-wider mb-3" style={{ color: "#001F3E" }}>Our Core Values</h3>
                   <ul className="space-y-1 mb-4">
                     {["Integrity", "Innovation & Quality", "Customer Focus"].map((v) => (
                       <li key={v} className="flex items-center gap-2 font-sans text-sm" style={{ color: "#001F3E" }}>
@@ -112,7 +112,7 @@ export default function UseCases() {
                   </ul>
                   <Link
                     to="/resources/about-us"
-                    className="inline-flex items-center gap-2 font-display text-xs uppercase tracking-wider px-4 py-2 rounded"
+                    className="inline-flex items-center gap-2 font-sans font-semibold text-xs uppercase tracking-wider px-4 py-2 rounded"
                     style={{ backgroundColor: "#001F3E", color: "#F4F5F1" }}
                   >
                     Learn More
@@ -134,11 +134,11 @@ export default function UseCases() {
                     <AccordionContent>
                       <div className="space-y-3 pb-2">
                         <div>
-                          <span className="font-display text-xs uppercase tracking-widest" style={{ color: "#001F3E" }}>Challenge:</span>
+                          <span className="font-sans font-bold text-xs uppercase tracking-widest" style={{ color: "#001F3E" }}>Challenge:</span>
                           <p className="font-sans text-sm mt-1" style={{ color: "rgba(0,0,0,0.65)" }}>{c.challenge}</p>
                         </div>
                         <div>
-                          <span className="font-display text-xs uppercase tracking-widest" style={{ color: "#001F3E" }}>Solution:</span>
+                          <span className="font-sans font-bold text-xs uppercase tracking-widest" style={{ color: "#001F3E" }}>Solution:</span>
                           <p className="font-sans text-sm mt-1" style={{ color: "rgba(0,0,0,0.65)" }}>{c.solution}</p>
                         </div>
                       </div>
@@ -151,17 +151,12 @@ export default function UseCases() {
         </div>
       </section>
 
-      <section className="py-10 overflow-hidden" style={{ backgroundColor: "#001F3E" }}>
-        <div className="flex gap-8 items-center justify-center flex-wrap opacity-10">
-          {Array.from({ length: 12 }).map((_, i) => (
-            <img key={i} src={BRAND_ICON} alt="" className="h-16 w-16 select-none pointer-events-none" aria-hidden="true" />
-          ))}
-        </div>
-      </section>
-
       <section className="py-24" style={{ backgroundColor: "#F4F5F1" }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn className="mb-10">
+          <FadeIn className="mb-3">
+            <h2 className="font-display uppercase mb-8" style={{ color: "#001F3E", fontSize: "clamp(1.4rem,2.4vw,32px)" }}>
+              Success Stories
+            </h2>
             <div className="flex flex-wrap gap-2 border-b" style={{ borderColor: "rgba(0,0,0,0.12)" }}>
               {stories.map((s, i) => (
                 <button
@@ -180,8 +175,8 @@ export default function UseCases() {
             </div>
           </FadeIn>
 
-          <FadeIn key={activeStory}>
-            <div className="grid md:grid-cols-2 gap-12 items-center">
+          <FadeIn key={activeStory} delay={0.05}>
+            <div className="grid md:grid-cols-2 gap-12 items-center pt-10">
               <div className="flex flex-col items-start gap-4">
                 <img src={BRAND_ICON} alt="Fortified Technologies" className="h-14 w-14" />
                 <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.60)" }}>
@@ -192,13 +187,13 @@ export default function UseCases() {
                 </Button>
               </div>
               <div className="flex flex-col items-start gap-1">
-                <span className="text-6xl md:text-7xl font-display" style={{ color: "#001F3E" }}>
+                <span className="font-display" style={{ color: "#001F3E", fontSize: "clamp(3rem,6vw,72px)", lineHeight: 1 }}>
                   {stories[activeStory].metric}
                 </span>
-                <span className="font-sans text-sm" style={{ color: "rgba(0,0,0,0.50)" }}>
+                <span className="font-sans text-sm mt-1" style={{ color: "rgba(0,0,0,0.50)" }}>
                   {stories[activeStory].metricSub}
                 </span>
-                <div className="mt-4 px-4 py-2 rounded text-xs font-display uppercase tracking-wider" style={{ backgroundColor: "#E0F479", color: "#001F3E" }}>
+                <div className="mt-4 px-4 py-2 font-sans font-semibold text-xs uppercase tracking-wider" style={{ backgroundColor: "#E0F479", color: "#001F3E", borderRadius: "4px" }}>
                   {stories[activeStory].metricLabel}
                 </div>
               </div>
@@ -210,7 +205,10 @@ export default function UseCases() {
       <section className="py-20" style={{ backgroundColor: "#001F3E" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
-            <h2 className="text-3xl md:text-4xl font-display uppercase mb-4 text-white">
+            <h2
+              className="font-display uppercase mb-4"
+              style={{ color: "#F4F5F1", fontSize: "clamp(1.6rem,3.2vw,42px)", lineHeight: 1.15 }}
+            >
               Elevate Security. Simplify Management. Start Today.
             </h2>
             <p className="font-sans text-sm mb-8" style={{ color: "rgba(255,255,255,0.60)" }}>
@@ -220,36 +218,6 @@ export default function UseCases() {
               <Link to="/contact-us">Get In Touch</Link>
             </Button>
           </FadeIn>
-        </div>
-      </section>
-
-      <section className="py-16 bg-white">
-        <div className="max-w-[1300px] mx-auto px-4">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <FadeIn>
-              <h2 className="text-3xl md:text-4xl font-display uppercase mb-3" style={{ color: "#001F3E" }}>Stay Informed</h2>
-              <p className="font-sans text-sm" style={{ color: "rgba(0,0,0,0.55)" }}>
-                Get the latest technology and security insights delivered to your inbox
-              </p>
-            </FadeIn>
-            <FadeIn delay={0.15}>
-              <form
-                className="flex gap-3"
-                onSubmit={(e) => e.preventDefault()}
-              >
-                <input
-                  type="email"
-                  placeholder="Email"
-                  className="flex-1 border px-4 py-2 text-sm font-sans rounded focus:outline-none focus:ring-1"
-                  style={{ borderColor: "rgba(0,0,0,0.20)", color: "#001F3E" }}
-                />
-                <Button type="submit">Subscribe</Button>
-              </form>
-              <p className="text-xs font-sans mt-2" style={{ color: "rgba(0,0,0,0.40)" }}>
-                By subscribing, you agree to our privacy policy
-              </p>
-            </FadeIn>
-          </div>
         </div>
       </section>
     </Layout>
