@@ -1,7 +1,7 @@
 import { Layout } from "@/components/Layout";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ChevronRight, Star, Check, Layers } from "lucide-react";
+import { ChevronRight, ChevronLeft, Star, Check, Layers } from "lucide-react";
 import { useState, type SyntheticEvent } from "react";
 import { useSEO } from "@/hooks/useSEO";
 
@@ -91,9 +91,9 @@ const services = [
 ];
 
 const testimonials = [
-  { name: "Kurtis N", text: "Working with the Fortified team has been a pleasure. The service was exceptional, friendly and the team was very knowledgeable. I would highly recommend this company to anyone." },
-  { name: "Greg F",   text: "I can't say enough great things about Fortified Technologies. I am remote and they always offer top notch service and support. Always available for projects and emergencies. Highly recommended." },
-  { name: "Breck C.", text: "Just had the best experience with Matt and Josh from their team. Matt helped me with our terrible phone system and they will sell me a more efficient system – which I'm very happy to buy from Josh!!! Thanks Guys!" },
+  { name: "Kurtis N", role: "Customer", ratingDesc: "Excellent, professional products & service", text: "Working with the Fortified team has been a pleasure. The service was exceptional, friendly and the team was very knowledgeable. I would highly recommend this company to anyone." },
+  { name: "Greg F",   role: "Customer", ratingDesc: "Top notch service and support",              text: "I can't say enough great things about Fortified Technologies. I am remote and they always offer top notch service and support. Always available for projects and emergencies. Highly recommended." },
+  { name: "Breck C.", role: "Customer", ratingDesc: "Great experience, highly recommended",       text: "Just had the best experience with Matt and Josh from their team. Matt helped me with our terrible phone system and they will sell me a more efficient system – which I'm very happy to buy from Josh!!! Thanks Guys!" },
 ];
 
 export default function Home() {
@@ -104,6 +104,11 @@ export default function Home() {
     ogImageWidth: 1024,
     ogImageHeight: 768,
   });
+
+  const [activeIdx, setActiveIdx] = useState(0);
+  const prevTestimonial = () => setActiveIdx(i => (i - 1 + testimonials.length) % testimonials.length);
+  const nextTestimonial = () => setActiveIdx(i => (i + 1) % testimonials.length);
+  const rev = testimonials[activeIdx];
 
   return (
     <Layout>
@@ -525,33 +530,114 @@ export default function Home() {
           </div>
         </div>
       </section>
-      {/* ── SECTION 9: TESTIMONIALS (NAVY) ───────────────────────── */}
-      <section className="py-20" style={{ background: "rgb(0,31,62)" }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 gap-4">
-            <div>
-              <h5 className="font-display uppercase" style={{ color: "rgb(244,245,241)", fontSize: "20px" }}>What Our Clients Say</h5>
-              <div className="flex mt-2 gap-1">{[1,2,3,4,5].map(n=><Star key={n} className="w-4 h-4" style={{ fill:"#E0F479", color:"#E0F479" }}/>)}</div>
-              <p className="font-sans mt-1 text-xs" style={{ color: "rgba(244,245,241,0.65)" }}>5.0 / 5.0 · Google Reviews</p>
-            </div>
-            <VoltBtn to="/customers">Read All Testimonials</VoltBtn>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {testimonials.map((rev, i) => (
-              <FadeIn key={i} delay={i * 0.1}>
-                <div className="p-6 rounded-lg h-full flex flex-col" style={{ background: "rgba(255,255,255,0.07)", border: "1px solid rgba(224,244,121,0.20)" }}>
-                  <div className="flex gap-1 mb-4">{[1,2,3,4,5].map(n=><Star key={n} className="w-3.5 h-3.5" style={{ fill:"#E0F479", color:"#E0F479" }}/>)}</div>
-                  <p className="font-sans text-sm leading-relaxed mb-6 flex-1" style={{ color: "rgba(216,225,229,0.85)" }}>&ldquo;{rev.text}&rdquo;</p>
-                  <div className="flex items-center gap-3">
-                    <Img src={IMG.avatar} alt={rev.name} className="w-8 h-8 rounded-full" />
-                    <div>
-                      <p className="font-display text-xs" style={{ color: "rgb(244,245,241)" }}>{rev.name}</p>
-                      <p className="font-sans text-xs" style={{ color: "rgba(244,245,241,0.50)" }}>Verified Customer</p>
-                    </div>
+      {/* ── SECTION 9: TESTIMONIALS ───────────────────────────────── */}
+      <section style={{ background: "#F4F5F1" }}>
+        {/* Testimonial slider card */}
+        <div className="max-w-[1300px] mx-auto px-4 pt-12 pb-0">
+          <FadeIn>
+            <div className="bg-white rounded-xl p-8 md:p-12 shadow-sm">
+              <div className="flex flex-col md:flex-row gap-10">
+
+                {/* Left — avatar + name + nav arrows */}
+                <div className="flex flex-col items-start gap-3 md:w-44 shrink-0">
+                  <div
+                    className="w-16 h-16 rounded-full flex items-center justify-center"
+                    style={{ background: "#E5E7EB" }}
+                  >
+                    {/* Person silhouette */}
+                    <svg viewBox="0 0 40 40" className="w-9 h-9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="20" cy="14" r="7" fill="#9CA3AF"/>
+                      <path d="M4 36c0-8.837 7.163-16 16-16s16 7.163 16 16" fill="#9CA3AF"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <p className="font-sans font-semibold text-sm" style={{ color: "#001F3E" }}>{rev.name}</p>
+                    <p className="font-sans text-xs mt-0.5" style={{ color: "#6B7280" }}>{rev.role}</p>
+                  </div>
+                  {/* Prev / Next */}
+                  <div className="flex gap-2 mt-4">
+                    <button
+                      onClick={prevTestimonial}
+                      aria-label="Previous testimonial"
+                      className="w-9 h-9 flex items-center justify-center rounded transition-colors hover:bg-[#001F3E] hover:text-white hover:border-[#001F3E]"
+                      style={{ border: "1px solid #D1D5DB", color: "#374151" }}
+                    >
+                      <ChevronLeft className="w-4 h-4" />
+                    </button>
+                    <button
+                      onClick={nextTestimonial}
+                      aria-label="Next testimonial"
+                      className="w-9 h-9 flex items-center justify-center rounded transition-colors hover:bg-[#001F3E] hover:text-white hover:border-[#001F3E]"
+                      style={{ border: "1px solid #D1D5DB", color: "#374151" }}
+                    >
+                      <ChevronRight className="w-4 h-4" />
+                    </button>
                   </div>
                 </div>
-              </FadeIn>
-            ))}
+
+                {/* Right — quote content */}
+                <div className="flex-1 flex flex-col">
+                  {/* Opening quote */}
+                  <span
+                    className="font-serif leading-none mb-3 select-none"
+                    style={{ fontSize: "52px", color: "#001F3E", lineHeight: 1 }}
+                  >
+                    &ldquo;
+                  </span>
+                  <p className="font-sans leading-relaxed flex-1" style={{ color: "#001F3E", fontSize: "15px" }}>
+                    {rev.text}
+                  </p>
+                  {/* Bottom row: rating + closing quote */}
+                  <div
+                    className="flex items-center justify-between mt-8 pt-5"
+                    style={{ borderTop: "1px solid #E5E7EB" }}
+                  >
+                    <div className="flex items-baseline gap-4">
+                      <span className="font-sans font-bold" style={{ color: "#001F3E", fontSize: "22px" }}>5.0/5.0</span>
+                      <span className="font-sans text-sm" style={{ color: "#6B7280" }}>{rev.ratingDesc}</span>
+                    </div>
+                    <span
+                      className="font-serif leading-none select-none"
+                      style={{ fontSize: "52px", color: "#001F3E", lineHeight: 1 }}
+                    >
+                      &rdquo;
+                    </span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </FadeIn>
+        </div>
+
+        {/* Navy bar */}
+        <div className="mt-8" style={{ background: "#001F3E" }}>
+          <div className="max-w-[1300px] mx-auto px-4 py-5 flex flex-col md:flex-row items-center justify-between gap-4">
+            <h5
+              className="font-display uppercase"
+              style={{ color: "#ffffff", fontSize: "18px", letterSpacing: "0.04em" }}
+            >
+              What Our Clients Say
+            </h5>
+            {/* Google Reviews badge */}
+            <div className="flex items-center gap-3">
+              <div
+                className="w-9 h-9 rounded-full flex items-center justify-center bg-white shrink-0"
+              >
+                {/* Google G */}
+                <svg viewBox="0 0 24 24" className="w-5 h-5" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                  <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                  <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+                  <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+                </svg>
+              </div>
+              <div className="flex items-center gap-1.5">
+                <span className="font-sans font-bold text-sm" style={{ color: "#E0F479" }}>5.0</span>
+                <span className="font-sans text-sm" style={{ color: "rgba(255,255,255,0.80)" }}>Google Reviews</span>
+              </div>
+            </div>
+            <VoltBtn to="/customers">Read All Testimonials &rarr;</VoltBtn>
           </div>
         </div>
       </section>
