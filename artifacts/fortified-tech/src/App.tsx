@@ -1,4 +1,4 @@
-import React, { lazy, Suspense, Component, useEffect, type ReactNode, type ErrorInfo } from "react";
+import React, { lazy, Suspense, Component, useEffect, type ReactNode } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
@@ -37,27 +37,21 @@ const TermsConditions        = lazy(() => import("@/pages/TermsConditions"));
 const PrivacyPolicy          = lazy(() => import("@/pages/PrivacyPolicy"));
 const NotFound               = lazy(() => import("@/pages/not-found"));
 
-class ChunkErrorBoundary extends Component<{ children: ReactNode }, { reload: boolean }> {
-  constructor(props: { children: ReactNode }) {
-    super(props);
-    this.state = { reload: false };
-  }
-  static getDerivedStateFromError(error: Error) {
+class ChunkErrorBoundary extends Component<{ children: ReactNode }, { reloading: boolean }> {
+  state = { reloading: false };
+  componentDidCatch(error: Error) {
     const msg = error.message ?? "";
-    const isChunkError =
+    const isChunk =
       error.name === "ChunkLoadError" ||
       msg.includes("Loading chunk") ||
       msg.includes("Failed to fetch dynamically imported module") ||
       msg.includes("Importing a module script failed");
-    if (isChunkError) {
-      window.location.reload();
-      return { reload: true };
+    if (isChunk && !this.state.reloading) {
+      this.setState({ reloading: true }, () => window.location.reload());
     }
-    return { reload: false };
   }
-  componentDidCatch(_error: Error, _info: ErrorInfo) {}
   render() {
-    if (this.state.reload) return null;
+    if (this.state.reloading) return null;
     return this.props.children;
   }
 }
