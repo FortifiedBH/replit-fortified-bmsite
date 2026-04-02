@@ -166,41 +166,55 @@ export default function ProactiveSecurity() {
       {/* Our Process */}
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn className="mb-12">
-            <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.45)" }}>
-              Our Process
-            </p>
-            <h2 className="font-display uppercase" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,40px)", lineHeight: 1.1 }}>
-              Advanced Security, Delivered by Fortified
-            </h2>
-          </FadeIn>
-          <div className="flex flex-col gap-10">
-            {PROCESS_STEPS.map((step, i) => (
-              <FadeIn key={i} delay={i * 0.08}>
-                <div className="grid lg:grid-cols-[200px_1fr] gap-6 items-start" style={{ borderTop: "1px solid rgba(0,0,0,0.08)", paddingTop: "2.5rem" }}>
-                  <p className="font-display uppercase font-bold text-sm" style={{ color: NAVY }}>
-                    {step.label}
-                  </p>
-                  <p className="font-sans leading-relaxed" style={{ color: "rgba(0,0,0,0.65)", fontSize: "15px" }}>
-                    {step.text}
-                  </p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-          <FadeIn>
-            <div className="mt-10" style={{ borderTop: "1px solid rgba(0,0,0,0.08)", paddingTop: "2rem" }}>
-              <a
-                href="https://www.youtube.com/@fortifiedtechnologies"
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 font-sans font-medium text-sm px-5 py-3 rounded-[6px] transition-opacity hover:opacity-80"
-                style={{ background: NAVY, color: "#ffffff" }}
+          <div className="grid lg:grid-cols-2 gap-16 items-start">
+            <FadeIn>
+              <span
+                className="inline-block font-sans text-xs mb-4 px-3 py-1 border"
+                style={{ color: "rgba(0,31,62,0.60)", borderColor: "rgba(0,31,62,0.20)", borderRadius: "2px" }}
               >
-                <Youtube className="w-4 h-4" /> View On YouTube
-              </a>
-            </div>
-          </FadeIn>
+                Our Process
+              </span>
+              <h2 className="font-display uppercase mb-6" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,40px)", lineHeight: 1.1 }}>
+                Advanced Security, Delivered by Fortified
+              </h2>
+              <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.65)", fontSize: "15px", lineHeight: 1.75 }}>
+                {PROCESS_STEPS[0].text}
+              </p>
+              <div className="flex flex-col gap-6">
+                {PROCESS_STEPS.slice(1).map((step, i) => (
+                  <div key={i} className="pl-5" style={{ borderLeft: "3px solid rgba(0,31,62,0.15)" }}>
+                    <p className="font-sans font-bold mb-2" style={{ color: NAVY, fontSize: "15px" }}>
+                      {step.label}
+                    </p>
+                    <p className="font-sans" style={{ color: "rgba(0,0,0,0.65)", fontSize: "14px", lineHeight: 1.75 }}>
+                      {step.text}
+                    </p>
+                  </div>
+                ))}
+              </div>
+              <div className="mt-8">
+                <a
+                  href="https://www.youtube.com/@fortifiedtechnologies"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 font-sans font-medium text-sm px-5 py-3 rounded-[6px] transition-opacity hover:opacity-80"
+                  style={{ background: NAVY, color: "#ffffff" }}
+                >
+                  <Youtube className="w-4 h-4" /> View On YouTube
+                </a>
+              </div>
+            </FadeIn>
+
+            <FadeIn delay={0.15}>
+              <img
+                src="/images/proactive-security.png"
+                alt="Fortified Technologies security installation"
+                className="w-full rounded-lg object-cover"
+                style={{ maxHeight: "600px" }}
+                loading="lazy"
+              />
+            </FadeIn>
+          </div>
         </div>
       </section>
 
