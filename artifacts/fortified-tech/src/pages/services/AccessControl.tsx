@@ -1,6 +1,7 @@
 import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
+import { SolutionsSection } from "@/components/SolutionsSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
@@ -214,86 +215,13 @@ export default function AccessControl() {
         </div>
       </section>
 
-      <section className="py-20" style={{ background: STEEL }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <div className="grid lg:grid-cols-[1fr_1.4fr] gap-16 items-start">
-
-            {/* LEFT — sticky column */}
-            <div className="lg:sticky lg:top-[88px]">
-              <FadeIn>
-                <span
-                  className="inline-block font-sans text-xs mb-4 px-3 py-1 border"
-                  style={{ color: "rgba(0,31,62,0.60)", borderColor: "rgba(0,31,62,0.20)", borderRadius: "2px" }}
-                >
-                  Solutions
-                </span>
-                <h2
-                  className="font-display uppercase mb-5"
-                  style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}
-                >
-                  Fortified Access Control Solutions
-                </h2>
-                <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
-                  Fortified offers a range of secure and intelligent access control devices designed
-                  for businesses, schools, healthcare facilities, and enterprise environments.
-                </p>
-                <div className="flex flex-wrap gap-4">
-                  <Link
-                    to="/contact-us"
-                    className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
-                    style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
-                  >
-                    Build A Quote <ArrowRight className="w-4 h-4" />
-                  </Link>
-                  <Link
-                    to="/contact-us"
-                    className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-colors"
-                    style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}
-                  >
-                    Connect Us Now <ArrowRight className="w-4 h-4" />
-                  </Link>
-                </div>
-              </FadeIn>
-            </div>
-
-            {/* RIGHT — scrolling cards */}
-            <div className="flex flex-col gap-4">
-              {SOLUTIONS.map((s, i) => (
-                <FadeIn key={i} delay={i * 0.06}>
-                  <div
-                    className="p-7 flex flex-col"
-                    style={{
-                      background: "#ffffff",
-                      border: "1px solid rgba(0,0,0,0.08)",
-                      borderRadius: "4px",
-                    }}
-                  >
-                    <h4
-                      className="font-display text-sm mb-3"
-                      style={{ color: NAVY, fontWeight: 700 }}
-                    >
-                      {s.title}
-                    </h4>
-                    <p className="font-sans text-sm leading-relaxed mb-5" style={{ color: "rgba(0,0,0,0.65)", lineHeight: 1.7 }}>
-                      {s.text}
-                    </p>
-                    <div style={{ borderTop: "1px solid rgba(0,0,0,0.07)", paddingTop: "16px" }}>
-                      <Link
-                        to="/contact-us"
-                        className="inline-flex items-center justify-between w-full font-sans text-xs font-medium transition-opacity hover:opacity-70"
-                        style={{ color: NAVY }}
-                      >
-                        Discover Now <ArrowRight className="w-3.5 h-3.5" />
-                      </Link>
-                    </div>
-                  </div>
-                </FadeIn>
-              ))}
-            </div>
-
-          </div>
-        </div>
-      </section>
+      <SolutionsSection
+        heading="Fortified Access Control Solutions"
+        description="Fortified offers a range of secure and intelligent access control devices designed for businesses, schools, healthcare facilities, and enterprise environments."
+        solutions={SOLUTIONS}
+        secondaryCta={{ label: "Connect Us Now", href: "/contact-us" }}
+        cardLayout="stack"
+      />
 
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">

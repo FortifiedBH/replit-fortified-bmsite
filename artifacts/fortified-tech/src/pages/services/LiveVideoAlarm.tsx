@@ -1,5 +1,6 @@
 import { Layout } from "@/components/Layout";
 import { FadeIn } from "@/components/AnimatedSection";
+import { SolutionsSection } from "@/components/SolutionsSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
@@ -140,50 +141,13 @@ export default function LiveVideoAlarm() {
       </section>
 
       {/* ── Alarm Solutions ──────────────────────────────────────── */}
-      <section className="py-20" style={{ background: STEEL }}>
-        <div className="max-w-[1300px] mx-auto px-4 grid lg:grid-cols-[1fr_1.5fr] gap-16 items-start">
-
-          {/* Left: heading + intro + CTAs */}
-          <FadeIn className="lg:sticky lg:top-28">
-            <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
-              Solutions
-            </span>
-            <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
-              Alarm Solutions
-            </h2>
-            <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
-              Fortified offers a range of wired and wireless alarm devices to help your business protect its premises as well as its most valuable assets. Advanced alarms allow you to proactively de-escalate a situation before damage is done, helping to preserve the integrity of your site in a way traditional alarm solutions can't.
-            </p>
-            <div className="flex flex-wrap gap-3">
-              <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-2.5 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}>
-                Build A Quote <ArrowRight className="w-4 h-4" />
-              </Link>
-              <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-2.5 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}>
-                Connect Now <ArrowRight className="w-4 h-4" />
-              </Link>
-            </div>
-          </FadeIn>
-
-          {/* Right: 2-column grid of solution cards (no number badges) */}
-          <div className="grid sm:grid-cols-2 gap-4">
-            {SOLUTIONS.map((s, i) => (
-              <FadeIn key={i} delay={i * 0.07}>
-                <div className="p-6 flex flex-col h-full" style={{ background: "#ffffff", border: "1px solid rgba(0,0,0,0.07)", borderRadius: "6px" }}>
-                  <h4 className="font-display uppercase font-bold text-sm mb-2" style={{ color: NAVY }}>
-                    {s.title}
-                  </h4>
-                  <p className="font-sans text-xs leading-relaxed flex-1" style={{ color: "rgba(0,0,0,0.62)" }}>
-                    {s.text}
-                  </p>
-                  <Link to="/contact-us" className="mt-4 inline-flex items-center gap-1 font-sans text-xs font-medium transition-opacity hover:opacity-70" style={{ color: NAVY }}>
-                    Discover Now <ArrowRight className="w-3.5 h-3.5" />
-                  </Link>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <SolutionsSection
+        heading="Alarm Solutions"
+        description="Fortified offers a range of wired and wireless alarm devices to help your business protect its premises as well as its most valuable assets. Advanced alarms allow you to proactively de-escalate a situation before damage is done, helping to preserve the integrity of your site in a way traditional alarm solutions can't."
+        solutions={SOLUTIONS}
+        secondaryCta={{ label: "Connect Now", href: "/contact-us" }}
+        cardLayout="grid"
+      />
 
       {/* ── Beyond Security ──────────────────────────────────────── */}
       <section className="py-20" style={{ background: "#ffffff" }}>
