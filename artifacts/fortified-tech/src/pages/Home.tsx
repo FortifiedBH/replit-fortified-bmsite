@@ -559,16 +559,22 @@ export default function Home() {
                     <button
                       onClick={prevTestimonial}
                       aria-label="Previous testimonial"
-                      className="w-9 h-9 flex items-center justify-center rounded transition-colors hover:bg-[#001F3E] hover:text-white"
-                      style={{ border: "1px solid #D1D5DB", color: "#374151", background: "transparent" }}
+                      className="w-9 h-9 flex items-center justify-center rounded cursor-pointer select-none
+                        border border-[#D1D5DB] text-[#374151] bg-transparent
+                        transition-all duration-200
+                        hover:bg-[#001F3E] hover:text-white hover:border-[#001F3E] hover:scale-110 hover:shadow-md
+                        active:scale-95"
                     >
                       <ArrowLeft className="w-4 h-4" />
                     </button>
                     <button
                       onClick={nextTestimonial}
                       aria-label="Next testimonial"
-                      className="w-9 h-9 flex items-center justify-center rounded transition-colors hover:bg-[#001F3E] hover:text-white"
-                      style={{ border: "1px solid #D1D5DB", color: "#374151", background: "transparent" }}
+                      className="w-9 h-9 flex items-center justify-center rounded cursor-pointer select-none
+                        border border-[#D1D5DB] text-[#374151] bg-transparent
+                        transition-all duration-200
+                        hover:bg-[#001F3E] hover:text-white hover:border-[#001F3E] hover:scale-110 hover:shadow-md
+                        active:scale-95"
                     >
                       <ArrowRight className="w-4 h-4" />
                     </button>
