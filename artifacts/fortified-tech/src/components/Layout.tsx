@@ -316,8 +316,8 @@ function Footer() {
             2026 © Fortified Technologies. All rights reserved.
           </p>
           <div className="flex items-center gap-5 font-sans text-xs" style={{ color: "rgba(255,255,255,0.50)" }}>
-            <span className="hover:text-white transition-colors cursor-pointer">Terms & Conditions</span>
-            <span className="hover:text-white transition-colors cursor-pointer">Privacy Policy</span>
+            <Link to="/terms-conditions" className="hover:text-white transition-colors">Terms &amp; Conditions</Link>
+            <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
           </div>
         </div>
       </div>

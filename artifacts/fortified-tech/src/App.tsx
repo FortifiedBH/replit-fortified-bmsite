@@ -33,6 +33,8 @@ const SmartTechnology        = lazy(() => import("@/pages/posts/SmartTechnology"
 const SecurityCat            = lazy(() => import("@/pages/categories/Security"));
 const ConnectivityCat        = lazy(() => import("@/pages/categories/Connectivity"));
 const InfrastructureCat      = lazy(() => import("@/pages/categories/Infrastructure"));
+const TermsConditions        = lazy(() => import("@/pages/TermsConditions"));
+const PrivacyPolicy          = lazy(() => import("@/pages/PrivacyPolicy"));
 const NotFound               = lazy(() => import("@/pages/not-found"));
 
 class ChunkErrorBoundary extends Component<{ children: ReactNode }, { reload: boolean }> {
@@ -118,6 +120,8 @@ function AppRoutes() {
       <Route path="/category/connectivity" element={<LazyRoute component={ConnectivityCat} />} />
       <Route path="/category/infrastructure" element={<LazyRoute component={InfrastructureCat} />} />
 
+      <Route path="/terms-conditions" element={<LazyRoute component={TermsConditions} />} />
+      <Route path="/privacy-policy" element={<LazyRoute component={PrivacyPolicy} />} />
       <Route path="*" element={<LazyRoute component={NotFound} />} />
     </Routes>
   );
