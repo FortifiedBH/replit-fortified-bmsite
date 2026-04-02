@@ -21,7 +21,7 @@ function Img({ src, alt, className }: { src: string; alt: string; className?: st
 }
 
 const galleryImages = [
-  "/images/gallery-10.jpg",
+  "/images/gallery-1.jpg",
   "/images/gallery-2.jpg",
   "/images/gallery-3.jpg",
   "/images/gallery-4.jpg",
@@ -30,6 +30,7 @@ const galleryImages = [
   "/images/gallery-7.jpg",
   "/images/gallery-8.jpg",
   "/images/gallery-9.jpg",
+  "/images/gallery-10.jpg",
   "/images/proactive-security.png",
   "/images/live-video-alarm.jpg",
   "/images/cabling.jpg",
