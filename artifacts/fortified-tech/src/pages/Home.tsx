@@ -309,11 +309,9 @@ export default function Home() {
               {/* Volt bordered arrow button */}
               <Link
                 to="/services/proactive-security"
-                className="group inline-flex items-center gap-3 px-5 py-3 font-sans text-sm font-medium transition-all hover:opacity-80"
-                style={{ background: "#E0F479", color: "rgb(0,31,62)", border: "1px solid #E0F479", borderRadius: "2px" }}
+                className="inline-flex items-center gap-2 px-5 py-3 font-sans text-sm font-medium rounded-[2px] bg-[#E0F479] text-[#001F3E] hover:bg-[#001F3E] hover:text-white transition-colors duration-200"
               >
-                <span>Explore Our Services</span>
-                <ChevronRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                Explore Our Services &rarr;
               </Link>
             </FadeIn>
 
