@@ -1,7 +1,7 @@
 import { Layout } from "@/components/Layout";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ChevronRight, ChevronLeft, Star, Check, Layers } from "lucide-react";
+import { ChevronRight, ArrowLeft, ArrowRight, Star, Check, Layers } from "lucide-react";
 import { useState, type SyntheticEvent } from "react";
 import { useSEO } from "@/hooks/useSEO";
 
