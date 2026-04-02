@@ -2,14 +2,16 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useSEO } from "@/hooks/useSEO";
 import { Layout } from "@/components/Layout";
-import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import { Check } from "lucide-react";
 
+const NAVY = "#001F3E";
+const VOLT = "#E0F479";
+const STEEL = "#F4F5F1";
 const BRAND_ICON = "/images/brand-icon.png";
-const CASE_IMAGE = "/images/cpted.jpg";
+const CASE_IMAGE = "https://fortified-tech.com/wp-content/uploads/2025/11/201201_Dome_MentalHealthInSitu02_R1.jpg";
 
 const useCases = [
   {
@@ -73,65 +75,73 @@ export default function UseCases() {
 
   return (
     <Layout>
-      <PageHeader
-        title="Real-World Applications of Security Expertise"
-        subtitle="Our solutions adapt to a variety of real-world scenarios, providing practical benefits and enhancing operational efficiency across multiple environments."
-        breadcrumbs={[{ label: "Solutions" }, { label: "Real-World Applications of Security Expertise" }]}
-      />
-
-      <section className="pb-20 bg-white">
-        <div className="max-w-[1300px] mx-auto px-4">
-          <div className="grid lg:grid-cols-[420px_1fr] gap-12 items-start">
+      <section className="py-20 bg-white">
+        <div className="max-w-[1300px] mx-auto px-6">
+          <div className="grid lg:grid-cols-[420px_1fr] gap-16 items-start">
             <FadeIn>
               <p className="font-sans text-xs uppercase tracking-widest mb-3" style={{ color: "rgba(0,0,0,0.40)" }}>Use Cases</p>
-              <h2 className="font-display uppercase mb-6" style={{ color: "#001F3E", fontSize: "clamp(1.6rem,2.8vw,36px)" }}>Real World Applications</h2>
+              <h2 className="font-display uppercase mb-8 leading-tight" style={{ color: NAVY, fontSize: "clamp(1.8rem,3vw,42px)" }}>
+                Real World Applications
+              </h2>
               <div className="relative">
                 <img
                   src={CASE_IMAGE}
                   alt="Security technology in use"
-                  className="w-full h-72 object-cover rounded-sm"
+                  className="w-full object-cover rounded-sm"
+                  style={{ height: "380px" }}
                 />
-                <div className="absolute bottom-0 left-0 right-0 m-4 rounded-sm p-5" style={{ backgroundColor: "#E0F479" }}>
-                  <h3 className="font-sans font-bold text-sm uppercase tracking-wider mb-3" style={{ color: "#001F3E" }}>Our Core Values</h3>
-                  <ul className="space-y-1 mb-4">
+                <div
+                  className="absolute bottom-0 right-0 m-4 rounded-sm p-5"
+                  style={{ backgroundColor: VOLT, maxWidth: "220px" }}
+                >
+                  <p
+                    className="font-sans font-bold text-xs uppercase tracking-wider mb-3"
+                    style={{ color: NAVY }}
+                  >
+                    Our Core Values
+                  </p>
+                  <ul className="space-y-1.5 mb-4">
                     {["Integrity", "Innovation & Quality", "Customer Focus"].map((v) => (
-                      <li key={v} className="flex items-center gap-2 font-sans text-sm" style={{ color: "#001F3E" }}>
-                        <Check className="w-4 h-4 shrink-0" style={{ color: "#001F3E" }} />
+                      <li key={v} className="flex items-center gap-2 font-sans text-sm" style={{ color: NAVY }}>
+                        <Check className="w-3.5 h-3.5 shrink-0" style={{ color: NAVY }} />
                         {v}
                       </li>
                     ))}
                   </ul>
                   <Link
                     to="/resources/about-us"
-                    className="inline-flex items-center gap-2 font-sans font-semibold text-xs uppercase tracking-wider px-4 py-2 rounded"
-                    style={{ backgroundColor: "#001F3E", color: "#F4F5F1" }}
+                    className="inline-flex items-center gap-2 font-sans font-semibold text-xs px-4 py-2 rounded transition-opacity hover:opacity-80"
+                    style={{ backgroundColor: NAVY, color: "#ffffff" }}
                   >
-                    Learn More
+                    Learn More →
                   </Link>
                 </div>
               </div>
             </FadeIn>
 
-            <FadeIn delay={0.15}>
-              <p className="font-sans text-sm mb-6" style={{ color: "rgba(0,0,0,0.55)" }}>
+            <FadeIn delay={0.12}>
+              <p className="font-sans text-sm mb-8 leading-relaxed" style={{ color: "rgba(0,0,0,0.55)" }}>
                 Below are some key use cases demonstrating how Fortified Technologies can help.
               </p>
               <Accordion type="single" collapsible defaultValue="case-0" className="w-full">
                 {useCases.map((c, i) => (
                   <AccordionItem key={i} value={`case-${i}`} style={{ borderColor: "rgba(0,0,0,0.12)" }}>
-                    <AccordionTrigger className="font-display uppercase tracking-wide text-sm text-left hover:no-underline" style={{ color: "#001F3E" }}>
+                    <AccordionTrigger
+                      className="font-sans normal-case tracking-normal font-semibold text-base text-left hover:no-underline"
+                      style={{ color: NAVY }}
+                    >
                       {c.title}
                     </AccordionTrigger>
                     <AccordionContent>
-                      <div className="space-y-3 pb-2">
-                        <div>
-                          <span className="font-sans font-bold text-xs uppercase tracking-widest" style={{ color: "#001F3E" }}>Challenge:</span>
-                          <p className="font-sans text-sm mt-1" style={{ color: "rgba(0,0,0,0.65)" }}>{c.challenge}</p>
-                        </div>
-                        <div>
-                          <span className="font-sans font-bold text-xs uppercase tracking-widest" style={{ color: "#001F3E" }}>Solution:</span>
-                          <p className="font-sans text-sm mt-1" style={{ color: "rgba(0,0,0,0.65)" }}>{c.solution}</p>
-                        </div>
+                      <div className="space-y-4 pb-2 pt-1">
+                        <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.65)" }}>
+                          <span className="font-bold" style={{ color: NAVY }}>Challenge:</span>{" "}
+                          {c.challenge}
+                        </p>
+                        <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.65)" }}>
+                          <span className="font-bold" style={{ color: NAVY }}>Solution:</span>{" "}
+                          {c.solution}
+                        </p>
                       </div>
                     </AccordionContent>
                   </AccordionItem>
@@ -142,10 +152,10 @@ export default function UseCases() {
         </div>
       </section>
 
-      <section className="py-24" style={{ backgroundColor: "#F4F5F1" }}>
-        <div className="max-w-[1300px] mx-auto px-4">
+      <section className="py-24" style={{ backgroundColor: STEEL }}>
+        <div className="max-w-[1300px] mx-auto px-6">
           <FadeIn className="mb-3">
-            <h2 className="font-display uppercase mb-8" style={{ color: "#001F3E", fontSize: "clamp(1.4rem,2.4vw,32px)" }}>
+            <h2 className="font-display uppercase mb-8" style={{ color: NAVY, fontSize: "clamp(1.4rem,2.4vw,32px)" }}>
               Success Stories
             </h2>
             <div className="flex flex-wrap gap-2 border-b" style={{ borderColor: "rgba(0,0,0,0.12)" }}>
@@ -155,8 +165,8 @@ export default function UseCases() {
                   onClick={() => setActiveStory(i)}
                   className="font-display text-xs uppercase tracking-wider pb-3 px-1 border-b-2 transition-colors"
                   style={{
-                    borderBottomColor: activeStory === i ? "#001F3E" : "transparent",
-                    color: activeStory === i ? "#001F3E" : "rgba(0,0,0,0.45)",
+                    borderBottomColor: activeStory === i ? NAVY : "transparent",
+                    color: activeStory === i ? NAVY : "rgba(0,0,0,0.45)",
                     marginBottom: "-1px",
                   }}
                 >
@@ -178,13 +188,13 @@ export default function UseCases() {
                 </Button>
               </div>
               <div className="flex flex-col items-start gap-1">
-                <span className="font-display" style={{ color: "#001F3E", fontSize: "clamp(3rem,6vw,72px)", lineHeight: 1 }}>
+                <span className="font-display" style={{ color: NAVY, fontSize: "clamp(3rem,6vw,72px)", lineHeight: 1 }}>
                   {stories[activeStory].metric}
                 </span>
                 <span className="font-sans text-sm mt-1" style={{ color: "rgba(0,0,0,0.50)" }}>
                   {stories[activeStory].metricSub}
                 </span>
-                <div className="mt-4 px-4 py-2 font-sans font-semibold text-xs uppercase tracking-wider" style={{ backgroundColor: "#E0F479", color: "#001F3E", borderRadius: "4px" }}>
+                <div className="mt-4 px-4 py-2 font-sans font-semibold text-xs uppercase tracking-wider" style={{ backgroundColor: VOLT, color: NAVY, borderRadius: "4px" }}>
                   {stories[activeStory].metricLabel}
                 </div>
               </div>
@@ -194,11 +204,11 @@ export default function UseCases() {
       </section>
 
       <section className="py-20" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(https://fortified-tech.com/wp-content/uploads/2025/11/250813_Interior_Lobby_Command_Devices_Print_Main0024.png)", backgroundSize: "cover", backgroundPosition: "center" }}>
-        <div className="max-w-[1300px] mx-auto px-4 text-center">
+        <div className="max-w-[1300px] mx-auto px-6 text-center">
           <FadeIn>
             <h2
               className="font-display uppercase mb-4"
-              style={{ color: "#F4F5F1", fontSize: "clamp(1.6rem,3.2vw,42px)", lineHeight: 1.15 }}
+              style={{ color: STEEL, fontSize: "clamp(1.6rem,3.2vw,42px)", lineHeight: 1.15 }}
             >
               Elevate Security. Simplify Management. Start Today.
             </h2>
