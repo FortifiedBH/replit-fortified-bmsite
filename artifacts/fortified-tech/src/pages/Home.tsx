@@ -531,20 +531,21 @@ export default function Home() {
         </div>
       </section>
       {/* ── SECTION 9: TESTIMONIALS ───────────────────────────────── */}
-      <section style={{ background: "#F4F5F1" }}>
-        {/* Testimonial slider card */}
-        <div className="max-w-[1300px] mx-auto px-4 pt-12 pb-0">
+      <section className="py-16" style={{ background: "#ffffff" }}>
+        <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn>
-            <div className="bg-white rounded-xl p-8 md:p-12 shadow-sm">
-              <div className="flex flex-col md:flex-row gap-10">
+            {/* Card + navy bar share rounded corners via overflow-hidden */}
+            <div className="rounded-xl overflow-hidden">
 
-                {/* Left — avatar + name + nav arrows */}
+              {/* Card body — steel background */}
+              <div className="p-8 md:p-12 flex flex-col md:flex-row gap-10" style={{ background: "#F4F5F1" }}>
+
+                {/* Left — avatar + name + role + arrows */}
                 <div className="flex flex-col items-start gap-3 md:w-44 shrink-0">
                   <div
                     className="w-16 h-16 rounded-full flex items-center justify-center"
-                    style={{ background: "#E5E7EB" }}
+                    style={{ background: "#D1D5DB" }}
                   >
-                    {/* Person silhouette */}
                     <svg viewBox="0 0 40 40" className="w-9 h-9" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <circle cx="20" cy="14" r="7" fill="#9CA3AF"/>
                       <path d="M4 36c0-8.837 7.163-16 16-16s16 7.163 16 16" fill="#9CA3AF"/>
@@ -554,30 +555,28 @@ export default function Home() {
                     <p className="font-sans font-semibold text-sm" style={{ color: "#001F3E" }}>{rev.name}</p>
                     <p className="font-sans text-xs mt-0.5" style={{ color: "#6B7280" }}>{rev.role}</p>
                   </div>
-                  {/* Prev / Next */}
                   <div className="flex gap-2 mt-4">
                     <button
                       onClick={prevTestimonial}
                       aria-label="Previous testimonial"
-                      className="w-9 h-9 flex items-center justify-center rounded transition-colors hover:bg-[#001F3E] hover:text-white hover:border-[#001F3E]"
-                      style={{ border: "1px solid #D1D5DB", color: "#374151" }}
+                      className="w-9 h-9 flex items-center justify-center rounded transition-colors hover:bg-[#001F3E] hover:text-white"
+                      style={{ border: "1px solid #D1D5DB", color: "#374151", background: "transparent" }}
                     >
-                      <ChevronLeft className="w-4 h-4" />
+                      <ArrowLeft className="w-4 h-4" />
                     </button>
                     <button
                       onClick={nextTestimonial}
                       aria-label="Next testimonial"
-                      className="w-9 h-9 flex items-center justify-center rounded transition-colors hover:bg-[#001F3E] hover:text-white hover:border-[#001F3E]"
-                      style={{ border: "1px solid #D1D5DB", color: "#374151" }}
+                      className="w-9 h-9 flex items-center justify-center rounded transition-colors hover:bg-[#001F3E] hover:text-white"
+                      style={{ border: "1px solid #D1D5DB", color: "#374151", background: "transparent" }}
                     >
-                      <ChevronRight className="w-4 h-4" />
+                      <ArrowRight className="w-4 h-4" />
                     </button>
                   </div>
                 </div>
 
                 {/* Right — quote content */}
-                <div className="flex-1 flex flex-col">
-                  {/* Opening quote */}
+                <div className="flex-1 flex flex-col min-w-0">
                   <span
                     className="font-serif leading-none mb-3 select-none"
                     style={{ fontSize: "52px", color: "#001F3E", lineHeight: 1 }}
@@ -587,10 +586,9 @@ export default function Home() {
                   <p className="font-sans leading-relaxed flex-1" style={{ color: "#001F3E", fontSize: "15px" }}>
                     {rev.text}
                   </p>
-                  {/* Bottom row: rating + closing quote */}
                   <div
                     className="flex items-center justify-between mt-8 pt-5"
-                    style={{ borderTop: "1px solid #E5E7EB" }}
+                    style={{ borderTop: "1px solid #D1D5DB" }}
                   >
                     <div className="flex items-baseline gap-4">
                       <span className="font-sans font-bold" style={{ color: "#001F3E", fontSize: "22px" }}>5.0/5.0</span>
@@ -606,39 +604,39 @@ export default function Home() {
                 </div>
 
               </div>
+
+              {/* Navy bar — inside the rounded card */}
+              <div style={{ background: "#001F3E" }}>
+                <div className="px-8 md:px-12 py-5 flex flex-col md:flex-row items-center justify-between gap-4">
+                  <h5
+                    className="font-display uppercase"
+                    style={{ color: "#ffffff", fontSize: "18px", letterSpacing: "0.04em" }}
+                  >
+                    What Our Clients Say
+                  </h5>
+                  {/* Right group: Google badge + CTA button */}
+                  <div className="flex items-center gap-4">
+                    <div className="flex items-center gap-2">
+                      <div className="w-9 h-9 rounded-full flex items-center justify-center bg-white shrink-0">
+                        <svg viewBox="0 0 24 24" className="w-5 h-5" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                          <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                          <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+                          <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+                        </svg>
+                      </div>
+                      <div className="flex flex-col leading-tight">
+                        <span className="font-sans font-bold text-sm" style={{ color: "#E0F479" }}>5.0</span>
+                        <span className="font-sans text-xs" style={{ color: "rgba(255,255,255,0.80)" }}>Google Reviews</span>
+                      </div>
+                    </div>
+                    <VoltBtn to="/customers">Read All Testimonials &rarr;</VoltBtn>
+                  </div>
+                </div>
+              </div>
+
             </div>
           </FadeIn>
-        </div>
-
-        {/* Navy bar */}
-        <div className="mt-8" style={{ background: "#001F3E" }}>
-          <div className="max-w-[1300px] mx-auto px-4 py-5 flex flex-col md:flex-row items-center justify-between gap-4">
-            <h5
-              className="font-display uppercase"
-              style={{ color: "#ffffff", fontSize: "18px", letterSpacing: "0.04em" }}
-            >
-              What Our Clients Say
-            </h5>
-            {/* Google Reviews badge */}
-            <div className="flex items-center gap-3">
-              <div
-                className="w-9 h-9 rounded-full flex items-center justify-center bg-white shrink-0"
-              >
-                {/* Google G */}
-                <svg viewBox="0 0 24 24" className="w-5 h-5" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-                  <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-                  <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
-                  <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
-                </svg>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <span className="font-sans font-bold text-sm" style={{ color: "#E0F479" }}>5.0</span>
-                <span className="font-sans text-sm" style={{ color: "rgba(255,255,255,0.80)" }}>Google Reviews</span>
-              </div>
-            </div>
-            <VoltBtn to="/customers">Read All Testimonials &rarr;</VoltBtn>
-          </div>
         </div>
       </section>
       {/* ── SECTIONS 10 + 11: START TODAY + CONTACT + GALLERY ─────── */}
