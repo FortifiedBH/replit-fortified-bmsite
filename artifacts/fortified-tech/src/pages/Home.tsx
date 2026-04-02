@@ -21,7 +21,7 @@ const VOLT_HOVER_CLASS = "hover:bg-[#001F3E] hover:text-[#F4F5F1]";
 
 function VoltBtn({ href, to, children, className = "" }: { href?: string; to?: string; children: React.ReactNode; className?: string }) {
   const base = `inline-flex items-center justify-center px-5 py-3 rounded-[6px] font-[Outfit,sans-serif] font-[500] text-[14px] transition-colors cursor-pointer ${VOLT_HOVER_CLASS} ${className}`;
-  if (to) return <Link to={to} className={base} style={VOLT}>{children}</Link>;
+  if (to) return <Link to={to} className="inline-flex items-center justify-center px-5 py-3 rounded-[6px] font-[Outfit,sans-serif] font-[500] text-[14px] transition-colors cursor-pointer hover:bg-[#001F3E] hover:text-[#F4F5F1] bg-[#e0f479]" style={VOLT}>{children}</Link>;
   return <a href={href} target="_blank" rel="noreferrer" className={base} style={VOLT}>{children}</a>;
 }
 
