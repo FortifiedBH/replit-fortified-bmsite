@@ -368,7 +368,7 @@ export default function Home() {
             </span>
             {/* Full-width divider */}
             <div className="w-full h-px mb-8" style={{ background: "rgba(255,255,255,0.15)" }} aria-hidden />
-            <h2 className="font-display uppercase mb-16" style={{ color: "#ffffff", fontSize: "46px", lineHeight: 1.1, maxWidth: "100%" }}>
+            <h2 className="font-display uppercase mb-16" style={{ color: "#ffffff", fontSize: "37px", lineHeight: 1.1, maxWidth: "100%" }}>
               Our value is in bridging the gap between powerful technologies and real-world application. We specialize in making leading-edge systems work seamlessly within your organization.
             </h2>
           </FadeIn>
