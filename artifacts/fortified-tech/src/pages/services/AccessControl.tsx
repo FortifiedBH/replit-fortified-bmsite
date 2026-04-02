@@ -1,5 +1,6 @@
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ChevronRight, Check } from "lucide-react";
@@ -106,22 +107,10 @@ export default function AccessControl() {
     <Layout>
       <Breadcrumbs items={[{ label: "Services" }, { label: "Access Control" }]} />
 
-      <section className="py-10" style={{ background: STEEL }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn>
-            <h1
-              className="font-display uppercase mb-3"
-              style={{ color: NAVY, fontSize: "clamp(2rem,4vw,48px)", lineHeight: 1.1 }}
-            >
-              Access Control
-            </h1>
-            <p className="font-sans max-w-xl" style={{ color: "rgba(0,31,62,0.70)", fontSize: "16px", lineHeight: 1.65 }}>
-              Secure and granularly manage door, gate, and muster point access. Flexible user
-              management from anywhere within seconds.
-            </p>
-          </FadeIn>
-        </div>
-      </section>
+      <PageHeader
+        title="Access Control"
+        subtitle="Secure and granularly manage door, gate, and muster point access. Flexible user management from anywhere within seconds."
+      />
 
       <section className="py-0" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto">

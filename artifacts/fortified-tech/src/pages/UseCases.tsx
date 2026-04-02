@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { useSEO } from "@/hooks/useSEO";
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
@@ -75,18 +76,10 @@ export default function UseCases() {
     <Layout>
       <Breadcrumbs items={[{ label: "Solutions" }, { label: "Real-World Applications of Security Expertise" }]} />
 
-      <section className="py-14 bg-white">
-        <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn>
-            <h1 className="font-display uppercase mb-4 leading-tight" style={{ color: "#001F3E", fontSize: "clamp(1.8rem,4vw,52px)" }}>
-              Real-World Applications of Security Expertise
-            </h1>
-            <p className="font-sans text-base max-w-2xl" style={{ color: "rgba(0,0,0,0.55)" }}>
-              Our solutions adapt to a variety of real-world scenarios, providing practical benefits and enhancing operational efficiency across multiple environments.
-            </p>
-          </FadeIn>
-        </div>
-      </section>
+      <PageHeader
+        title="Real-World Applications of Security Expertise"
+        subtitle="Our solutions adapt to a variety of real-world scenarios, providing practical benefits and enhancing operational efficiency across multiple environments."
+      />
 
       <section className="pb-20 bg-white">
         <div className="max-w-[1300px] mx-auto px-4">

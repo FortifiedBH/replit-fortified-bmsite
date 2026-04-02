@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, ChevronRight } from "lucide-react";
@@ -51,14 +52,13 @@ export default function Industries() {
     <Layout>
       <Breadcrumbs items={[{ label: "Solutions" }, { label: "Industries" }]} />
 
-      <section className="pt-14 pb-0" style={{ background: STEEL }}>
-        <div className="max-w-[1300px] mx-auto px-6">
-          <FadeIn>
-            <p className="font-sans text-base leading-relaxed mb-8" style={{ color: NAVY, maxWidth: 860 }}>
-              Fortified Technologies provides tailored security and connectivity solutions for a wide range of industries. Our adaptable approach ensures that businesses of all sizes can benefit from advanced technology, robust security, and streamlined management through our Command Platform.
-            </p>
-          </FadeIn>
+      <PageHeader
+        title="Industries We Serve"
+        subtitle="Fortified Technologies provides tailored security and connectivity solutions for a wide range of industries. Our adaptable approach ensures that businesses of all sizes can benefit from advanced technology, robust security, and streamlined management through our Command Platform."
+      />
 
+      <section className="pt-10 pb-0" style={{ background: STEEL }}>
+        <div className="max-w-[1300px] mx-auto px-6">
           <FadeIn delay={0.08}>
             <div className="flex flex-wrap gap-2 mb-8">
               {industries.map((item, i) => (

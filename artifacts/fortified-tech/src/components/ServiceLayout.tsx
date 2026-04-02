@@ -1,5 +1,6 @@
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ChevronRight, Check } from "lucide-react";
@@ -53,69 +54,7 @@ export function ServiceLayout({
     <Layout>
       <Breadcrumbs items={[{ label: "Services" }, { label: title }]} />
 
-      <section
-        style={{
-          minHeight: "calc(100vh - 70px)",
-          background: NAVY,
-          position: "relative",
-          display: "flex",
-          alignItems: "flex-end",
-        }}
-      >
-        {heroImage && (
-          <div
-            style={{
-              position: "absolute",
-              inset: 0,
-              backgroundImage: `url(${heroImage})`,
-              backgroundSize: "cover",
-              backgroundPosition: "center",
-              opacity: 0.35,
-            }}
-            aria-hidden
-          />
-        )}
-        <div
-          aria-hidden
-          style={{
-            position: "absolute",
-            inset: 0,
-            background: `linear-gradient(180deg, rgba(0,31,62,0.2) 0%, rgba(0,31,62,0.92) 80%)`,
-            backdropFilter: "blur(5px)",
-            WebkitBackdropFilter: "blur(5px)",
-          }}
-        />
-        <div className="relative z-10 max-w-[1300px] mx-auto px-4 w-full" style={{ paddingBottom: "4rem" }}>
-          <FadeIn>
-            <h1
-              className="font-display uppercase leading-tight mb-5"
-              style={{ color: "#ffffff", fontSize: "clamp(2rem,4vw,52px)" }}
-            >
-              {heading}
-            </h1>
-            <p
-              className="font-sans mb-8"
-              style={{
-                color: "rgba(244,245,241,0.85)",
-                fontSize: "18px",
-                lineHeight: 1.65,
-                maxWidth: "640px",
-                borderLeft: `3px solid ${VOLT}`,
-                paddingLeft: "1.25rem",
-              }}
-            >
-              {tagline}
-            </p>
-            <Link
-              to="/contact-us"
-              className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
-              style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
-            >
-              Connect Us Now <ChevronRight className="w-4 h-4" />
-            </Link>
-          </FadeIn>
-        </div>
-      </section>
+      <PageHeader title={heading} subtitle={tagline} />
 
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
