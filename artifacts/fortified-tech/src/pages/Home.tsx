@@ -110,7 +110,6 @@ export default function Home() {
 
   return (
     <Layout>
-
       {/* ── SECTION 1: HERO ─────────────────────────────────────── */}
       <section
         style={{
@@ -139,7 +138,7 @@ export default function Home() {
               }}
             >
               <h1
-                className="font-display uppercase leading-tight"
+                className="font-display uppercase leading-tight text-[#e0f479] bg-[transparent]"
                 style={{ color: "#ffffff", fontSize: "36.64px", marginBottom: "1.25rem" }}
               >
                 Secure Your Business with{" "}
@@ -159,7 +158,6 @@ export default function Home() {
           </FadeIn>
         </div>
       </section>
-
       {/* ── SECTION 2: YOUR LOCAL SECURITY PARTNER (centered) ───── */}
       <section className="pt-12 pb-8" style={{ background: "rgb(255,255,255)" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
@@ -172,7 +170,6 @@ export default function Home() {
           </p>
         </div>
       </section>
-
       {/* ── SECTION 3: 3 FEATURE CARDS ─────────────────────────── */}
       <section className="pb-12" style={{ background: "rgb(255,255,255)" }}>
         <div className="max-w-[1300px] mx-auto px-4">
@@ -235,7 +232,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ── SECTION 4: THE FORTIFIED DIFFERENCE + TRUSTED BY ─────── */}
       <section style={{ background: "rgb(244,245,241)" }}>
         <div className="max-w-[1300px] mx-auto px-4 py-20">
@@ -368,7 +364,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ── SECTION 5: WHY CHOOSE (NAVY) ─────────────────────────── */}
       <section className="py-20 relative overflow-hidden" style={{ background: "rgb(0,31,62)" }}>
         {/* Watermark pattern */}
@@ -416,7 +411,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ── SECTION 6: SERVING INDUSTRIES ───────────────────────── */}
       <section className="py-20" style={{ background: "rgb(244,245,241)" }}>
         <div className="max-w-[1300px] mx-auto px-4">
@@ -453,7 +447,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ── SECTION 7: SERVICES INTRO HEADING ───────────────────── */}
       <section className="pt-20 pb-8" style={{ background: "rgb(255,255,255)" }}>
         <div className="max-w-[1300px] mx-auto px-4">
@@ -468,7 +461,6 @@ export default function Home() {
           </FadeIn>
         </div>
       </section>
-
       {/* ── SECTION 8: SERVICES GRID (4 cols, 9 items) ──────────── */}
       <section className="pb-20" style={{ background: "rgb(255,255,255)" }}>
         <div className="max-w-[1300px] mx-auto px-4">
@@ -523,7 +515,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ── SECTION 9: TESTIMONIALS (NAVY) ───────────────────────── */}
       <section className="py-20" style={{ background: "rgb(0,31,62)" }}>
         <div className="max-w-[1300px] mx-auto px-4">
@@ -554,7 +545,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ── SECTIONS 10 + 11: START TODAY + CONTACT + GALLERY ─────── */}
       <section className="py-20" style={{ background: "rgb(255,255,255)" }}>
         <div className="max-w-[1300px] mx-auto px-4">
@@ -617,7 +607,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ── SECTION 12: ELEVATE SECURITY CTA (IMAGE BG) ────────── */}
       <section
         className="relative py-20 overflow-hidden"
@@ -649,7 +638,6 @@ export default function Home() {
           </FadeIn>
         </div>
       </section>
-
     </Layout>
   );
 }
