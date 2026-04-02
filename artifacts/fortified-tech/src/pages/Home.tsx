@@ -156,7 +156,7 @@ export default function Home() {
         </div>
       </section>
       {/* ── SECTION 3: 3 FEATURE CARDS ─────────────────────────── */}
-      <section className="pb-12" style={{ background: "rgb(244,245,241)" }}>
+      <section className="pb-12 bg-[#FFFFFF] text-[#000000]" style={{ background: "rgb(244,245,241)" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
