@@ -47,12 +47,12 @@ export function NewsletterBar() {
           {/* Left — heading + body */}
           <div className="shrink-0 max-w-sm">
             <p
-              className="font-display uppercase font-bold mb-1"
-              style={{ color: "#ffffff", fontSize: "clamp(1.1rem,2vw,22px)", letterSpacing: "0.04em" }}
+              className="font-display uppercase font-bold mb-2"
+              style={{ color: "#E0F479", fontSize: "clamp(1.1rem,2vw,22px)", letterSpacing: "0.04em" }}
             >
               Stay Informed
             </p>
-            <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
+            <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.80)" }}>
               Get the latest technology and security insights delivered to your inbox
             </p>
           </div>

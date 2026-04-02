@@ -251,7 +251,7 @@ function Footer() {
                 rel="noreferrer"
                 aria-label="YouTube"
                 className="w-9 h-9 rounded flex items-center justify-center transition-colors hover:bg-[#E0F479] hover:text-[#001F3E]"
-                style={{ background: "rgba(255,255,255,0.10)", color: "#E0F479" }}
+                style={{ background: "rgba(255,255,255,0.18)", color: "#ffffff" }}
               >
                 <Youtube className="w-4 h-4" />
               </a>
@@ -261,7 +261,7 @@ function Footer() {
                 rel="noreferrer"
                 aria-label="LinkedIn"
                 className="w-9 h-9 rounded flex items-center justify-center transition-colors hover:bg-[#E0F479] hover:text-[#001F3E]"
-                style={{ background: "rgba(255,255,255,0.10)", color: "#E0F479" }}
+                style={{ background: "rgba(255,255,255,0.18)", color: "#ffffff" }}
               >
                 <Linkedin className="w-4 h-4" />
               </a>
