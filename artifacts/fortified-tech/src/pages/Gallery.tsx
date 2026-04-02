@@ -80,7 +80,7 @@ export default function Gallery() {
       </section>
 
       {/* Bottom CTA */}
-      <section className="py-20" style={{ background: NAVY }}>
+      <section className="py-20" style={{ background: "rgba(0,31,62,0.9)" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
             <h2

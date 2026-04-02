@@ -164,7 +164,7 @@ export default function AccessControl() {
 
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-16 items-start">
+          <div className="grid lg:grid-cols-2 gap-16 items-stretch">
             <FadeIn>
               <span
                 className="inline-block font-sans text-xs mb-4 px-3 py-1 border"
@@ -202,12 +202,11 @@ export default function AccessControl() {
               </p>
             </FadeIn>
 
-            <FadeIn delay={0.15}>
+            <FadeIn delay={0.15} className="self-stretch">
               <img
-                src="/images/access-control.jpg"
-                alt="Smart door reader access control"
-                className="w-full rounded-lg object-cover"
-                style={{ maxHeight: "600px" }}
+                src="https://fortified-tech.com/wp-content/uploads/2025/11/smart-home-door-lock-system-min-scaled.webp"
+                alt="Smart home door lock system"
+                className="w-full h-full object-cover rounded-lg"
                 loading="lazy"
               />
             </FadeIn>
@@ -217,87 +216,82 @@ export default function AccessControl() {
 
       <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn className="mb-4">
-            <span
-              className="inline-block font-sans text-xs mb-3 px-3 py-1 border"
-              style={{ color: "rgba(0,31,62,0.60)", borderColor: "rgba(0,31,62,0.20)", borderRadius: "2px" }}
-            >
-              Solutions
-            </span>
-            <h2
-              className="font-display uppercase mb-4"
-              style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}
-            >
-              Fortified Access Control Solutions
-            </h2>
-            <p className="font-sans mb-10 max-w-3xl" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
-              Fortified offers a range of secure and intelligent access control devices designed
-              for businesses, schools, healthcare facilities, and enterprise environments.
-            </p>
-          </FadeIn>
+          <div className="grid lg:grid-cols-[1fr_1.4fr] gap-16 items-start">
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
-            {SOLUTIONS.map((s, i) => (
-              <FadeIn key={i} delay={i * 0.07}>
-                <div
-                  className="p-7 flex flex-col h-full"
-                  style={{
-                    background: "#ffffff",
-                    border: "1px solid rgba(0,0,0,0.07)",
-                    borderRadius: "4px",
-                  }}
+            {/* LEFT — sticky column */}
+            <div className="lg:sticky lg:top-[88px]">
+              <FadeIn>
+                <span
+                  className="inline-block font-sans text-xs mb-4 px-3 py-1 border"
+                  style={{ color: "rgba(0,31,62,0.60)", borderColor: "rgba(0,31,62,0.20)", borderRadius: "2px" }}
                 >
-                  <div
-                    className="font-display font-bold mb-4 flex items-center justify-center"
-                    style={{
-                      color: VOLT,
-                      fontSize: "13px",
-                      background: NAVY,
-                      width: "28px",
-                      height: "28px",
-                      borderRadius: "2px",
-                      flexShrink: 0,
-                    }}
-                  >
-                    {i + 1}
-                  </div>
-                  <h4
-                    className="font-display uppercase text-sm mb-3"
-                    style={{ color: NAVY, fontWeight: 700 }}
-                  >
-                    {s.title}
-                  </h4>
-                  <p className="font-sans text-xs leading-relaxed flex-1" style={{ color: "rgba(0,0,0,0.60)" }}>
-                    {s.text}
-                  </p>
+                  Solutions
+                </span>
+                <h2
+                  className="font-display uppercase mb-5"
+                  style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}
+                >
+                  Fortified Access Control Solutions
+                </h2>
+                <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
+                  Fortified offers a range of secure and intelligent access control devices designed
+                  for businesses, schools, healthcare facilities, and enterprise environments.
+                </p>
+                <div className="flex flex-wrap gap-4">
                   <Link
                     to="/contact-us"
-                    className="mt-5 inline-flex items-center gap-1 font-sans text-xs font-medium transition-opacity hover:opacity-70"
-                    style={{ color: NAVY }}
+                    className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
+                    style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
                   >
-                    Discover Now <ArrowRight className="w-3.5 h-3.5" />
+                    Build A Quote <ArrowRight className="w-4 h-4" />
+                  </Link>
+                  <Link
+                    to="/contact-us"
+                    className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-colors"
+                    style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}
+                  >
+                    Connect Us Now <ArrowRight className="w-4 h-4" />
                   </Link>
                 </div>
               </FadeIn>
-            ))}
-          </div>
+            </div>
 
-          <FadeIn className="flex flex-wrap gap-4">
-            <Link
-              to="/contact-us"
-              className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
-              style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
-            >
-              Build A Quote <ArrowRight className="w-4 h-4" />
-            </Link>
-            <Link
-              to="/contact-us"
-              className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-colors"
-              style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}
-            >
-              Connect Us Now <ArrowRight className="w-4 h-4" />
-            </Link>
-          </FadeIn>
+            {/* RIGHT — scrolling cards */}
+            <div className="flex flex-col gap-4">
+              {SOLUTIONS.map((s, i) => (
+                <FadeIn key={i} delay={i * 0.06}>
+                  <div
+                    className="p-7 flex flex-col"
+                    style={{
+                      background: "#ffffff",
+                      border: "1px solid rgba(0,0,0,0.08)",
+                      borderRadius: "4px",
+                    }}
+                  >
+                    <h4
+                      className="font-display text-sm mb-3"
+                      style={{ color: NAVY, fontWeight: 700 }}
+                    >
+                      {s.title}
+                    </h4>
+                    <p className="font-sans text-sm leading-relaxed mb-5" style={{ color: "rgba(0,0,0,0.65)", lineHeight: 1.7 }}>
+                      {s.text}
+                    </p>
+                    <div style={{ borderTop: "1px solid rgba(0,0,0,0.07)", paddingTop: "16px" }}>
+                      <Link
+                        to="/contact-us"
+                        className="inline-flex items-center justify-between w-full font-sans text-xs font-medium transition-opacity hover:opacity-70"
+                        style={{ color: NAVY }}
+                      >
+                        Discover Now <ArrowRight className="w-3.5 h-3.5" />
+                      </Link>
+                    </div>
+                  </div>
+                </FadeIn>
+              ))}
+            </div>
+
+          </div>
         </div>
       </section>
 

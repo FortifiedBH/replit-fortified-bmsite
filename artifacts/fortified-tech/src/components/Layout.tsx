@@ -12,6 +12,7 @@ const LOGO_STEEL = "https://fortified-tech.com/wp-content/uploads/2025/11/fortif
 const NAV_LINKS = [
   {
     name: "Products & Services",
+    href: "/services",
     items: [
       { name: "Security as a Platform (SAAP)", href: "/services/proactive-security" },
       { name: "Access Control",                href: "/services/access-control" },
@@ -193,7 +194,11 @@ function Header() {
             <div className="p-6 flex flex-col gap-6">
               {NAV_LINKS.map(nav => (
                 <div key={nav.name}>
-                  <div className="font-sans font-semibold text-[#E0F479] mb-2 uppercase tracking-widest text-xs">{nav.name}</div>
+                  {(nav as { href?: string }).href ? (
+                    <Link to={(nav as { href?: string }).href!} className="font-sans font-semibold text-[#E0F479] mb-2 uppercase tracking-widest text-xs block">{nav.name}</Link>
+                  ) : (
+                    <div className="font-sans font-semibold text-[#E0F479] mb-2 uppercase tracking-widest text-xs">{nav.name}</div>
+                  )}
                   <div className="flex flex-col gap-3 pl-4" style={{ borderLeft: "1px solid rgba(255,255,255,0.12)" }}>
                     {nav.items.map(item => (
                       <Link key={item.name} to={item.href} className="text-white/75 hover:text-white font-sans text-sm transition-colors">

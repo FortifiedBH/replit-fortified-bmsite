@@ -253,7 +253,7 @@ export default function ProactiveSecurity() {
       </section>
 
       {/* CTA */}
-      <section className="py-24" style={{ background: NAVY }}>
+      <section className="py-24" style={{ background: "rgba(0,31,62,0.9)" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
             <h2 className="font-display uppercase mb-6" style={{ color: STEEL, fontSize: "clamp(1.6rem,3.5vw,46px)", lineHeight: 1.15 }}>

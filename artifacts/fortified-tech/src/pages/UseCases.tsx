@@ -193,7 +193,7 @@ export default function UseCases() {
         </div>
       </section>
 
-      <section className="py-20" style={{ backgroundColor: "#001F3E" }}>
+      <section className="py-20" style={{ backgroundColor: "rgba(0,31,62,0.9)" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
             <h2
