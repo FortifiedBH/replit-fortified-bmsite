@@ -4,7 +4,6 @@ import { Phone, Menu, X, ChevronDown, Youtube, Linkedin } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Button } from "./ui/button";
 import { NewsletterBar } from "./NewsletterBar";
-import { cn } from "@/lib/utils";
 import { motion, AnimatePresence } from "framer-motion";
 
 const LOGO_NAVY  = "https://fortified-tech.com/wp-content/uploads/2025/11/fortified-technologies_horizontal-icon_volt-navy-1024x154.png";
@@ -48,12 +47,21 @@ const NAV_LINKS = [
 
 function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isVisible, setIsVisible] = useState(true);
   const [mobileOpen, setMobileOpen] = useState(false);
   const location = useLocation();
 
   useEffect(() => {
+    let prev = window.scrollY;
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 10);
+      const y = window.scrollY;
+      setIsScrolled(y > 60);
+      if (y > prev && y > 120) {
+        setIsVisible(false);
+      } else {
+        setIsVisible(true);
+      }
+      prev = y;
     };
     handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
@@ -62,6 +70,7 @@ function Header() {
 
   useEffect(() => {
     setMobileOpen(false);
+    setIsVisible(true);
   }, [location.pathname]);
 
   useEffect(() => {
@@ -74,18 +83,19 @@ function Header() {
       <header
         style={{
           height: "70px",
-          backgroundColor: isScrolled ? "#001F3ECC" : "transparent",
-          backdropFilter: isScrolled ? "blur(40px)" : "none",
-          WebkitBackdropFilter: isScrolled ? "blur(40px)" : "none",
+          backgroundColor: isScrolled ? "rgba(0,31,62,0.92)" : "transparent",
+          backdropFilter: isScrolled ? "blur(20px)" : "none",
+          WebkitBackdropFilter: isScrolled ? "blur(20px)" : "none",
           borderBottom: isScrolled ? "1px solid rgba(255,255,255,0.08)" : "none",
-          transition: "background-color 0.3s ease, backdrop-filter 0.3s ease",
+          transition: "background-color 0.3s ease, transform 0.3s ease, backdrop-filter 0.3s ease",
+          transform: isVisible ? "translateY(0)" : "translateY(-100%)",
         }}
         className="fixed top-0 w-full z-50"
       >
         <div className="max-w-[1300px] mx-auto px-4 h-full flex items-center justify-between">
           <Link to="/" className="flex items-center">
             <img
-              src={LOGO_NAVY}
+              src={LOGO_STEEL}
               alt="Fortified Technologies"
               width={256}
               height={39}
@@ -99,16 +109,14 @@ function Header() {
                 {(nav as { href?: string }).href ? (
                   <Link
                     to={(nav as { href?: string }).href!}
-                    style={{ color: isScrolled ? "#ffffff" : "#001F3E" }}
-                    className="flex items-center gap-1 font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 hover:opacity-70 transition-all"
+                    className="flex items-center gap-1 font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 text-white hover:opacity-70 transition-all"
                   >
                     {nav.name}
                     <ChevronDown className="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180" aria-hidden="true" />
                   </Link>
                 ) : (
                   <button
-                    style={{ color: isScrolled ? "#ffffff" : "#001F3E" }}
-                    className="flex items-center gap-1 font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 hover:opacity-70 transition-all"
+                    className="flex items-center gap-1 font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 text-white hover:opacity-70 transition-all"
                     aria-expanded="false"
                   >
                     {nav.name}
@@ -130,8 +138,7 @@ function Header() {
             ))}
             <Link
               to="/contact-us"
-              style={{ color: isScrolled ? "#ffffff" : "#001F3E" }}
-              className="font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 hover:opacity-70 transition-all"
+              className="font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 text-white hover:opacity-70 transition-all"
             >
               Contact
             </Link>
@@ -140,8 +147,7 @@ function Header() {
           <div className="hidden lg:flex items-center gap-5">
             <a
               href="tel:18448524299"
-              style={{ color: isScrolled ? "#ffffff" : "#001F3E" }}
-              className="flex items-center gap-2 font-sans font-medium text-xs tracking-widest uppercase hover:opacity-70 transition-all"
+              className="flex items-center gap-2 font-sans font-medium text-xs tracking-widest uppercase text-white hover:opacity-70 transition-all"
             >
               <Phone className="w-3.5 h-3.5" aria-hidden="true" /> 1 (844) 852-4299
             </a>
@@ -153,8 +159,7 @@ function Header() {
           </div>
 
           <button
-            style={{ color: isScrolled ? "#ffffff" : "#001F3E" }}
-            className="lg:hidden p-3"
+            className="lg:hidden p-3 text-white"
             onClick={() => setMobileOpen(true)}
             aria-label="Open navigation menu"
             data-testid="button-mobile-menu-open"
