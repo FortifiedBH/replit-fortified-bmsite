@@ -1,20 +1,19 @@
 import { Link } from "react-router-dom";
-import { ChevronRight } from "lucide-react";
 
-export function Breadcrumbs({ items }: { items: { label: string, href?: string }[] }) {
+export function Breadcrumbs({ items }: { items: { label: string; href?: string }[] }) {
   return (
-    <div className="bg-muted border-b border-border py-3">
-      <div className="max-w-[1300px] mx-auto px-4 flex items-center gap-2 text-sm font-sans text-muted-foreground overflow-x-auto whitespace-nowrap">
-        <Link to="/" className="hover:text-primary transition-colors">Home</Link>
+    <div style={{ background: "#ffffff", borderBottom: "1px solid rgba(0,0,0,0.10)" }}>
+      <div className="max-w-[1300px] mx-auto px-6 py-3 flex items-center gap-2 text-sm font-sans overflow-x-auto whitespace-nowrap" style={{ color: "rgba(0,0,0,0.50)" }}>
+        <Link to="/" className="hover:underline" style={{ color: "rgba(0,0,0,0.50)" }}>Home</Link>
         {items.map((item, index) => (
-          <div key={index} className="flex items-center gap-2">
-            <ChevronRight className="w-4 h-4 opacity-50" />
+          <span key={index} className="flex items-center gap-2">
+            <span aria-hidden="true">&gt;</span>
             {item.href ? (
-              <Link to={item.href} className="hover:text-primary transition-colors">{item.label}</Link>
+              <Link to={item.href} className="hover:underline" style={{ color: "rgba(0,0,0,0.50)" }}>{item.label}</Link>
             ) : (
-              <span className="text-foreground font-medium">{item.label}</span>
+              <span style={{ color: "rgba(0,0,0,0.70)" }}>{item.label}</span>
             )}
-          </div>
+          </span>
         ))}
       </div>
     </div>

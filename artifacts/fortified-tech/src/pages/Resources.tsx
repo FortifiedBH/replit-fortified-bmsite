@@ -1,5 +1,6 @@
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { BookOpen, HelpCircle, Users, ChevronRight } from "lucide-react";
@@ -43,28 +44,10 @@ export default function Resources() {
     <Layout>
       <Breadcrumbs items={[{ label: "Resources" }]} />
 
-      {/* Hero */}
-      <section className="py-20" style={{ background: NAVY }}>
-        <div className="max-w-[1300px] mx-auto px-4 text-center">
-          <FadeIn>
-            <span
-              className="inline-block font-sans text-xs mb-5 px-3 py-1"
-              style={{ background: VOLT, color: NAVY, borderRadius: "2px", fontWeight: 500 }}
-            >
-              Knowledge Center
-            </span>
-            <h1
-              className="font-display uppercase mb-5"
-              style={{ color: "#ffffff", fontSize: "clamp(2rem,4vw,52px)", lineHeight: 1.05 }}
-            >
-              Resources
-            </h1>
-            <p className="font-sans max-w-2xl mx-auto" style={{ color: "rgba(244,245,241,0.80)", fontSize: "18px", lineHeight: 1.6 }}>
-              Delivering confidence, security, and reliability where it matters most.
-            </p>
-          </FadeIn>
-        </div>
-      </section>
+      <PageHeader
+        title="Resources"
+        subtitle="Delivering confidence, security, and reliability where it matters most."
+      />
 
       {/* Resource cards */}
       <section className="py-20" style={{ background: STEEL }}>

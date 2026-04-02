@@ -1,5 +1,6 @@
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { Check, ChevronRight } from "lucide-react";
@@ -22,54 +23,10 @@ export default function AboutUs() {
     <Layout>
       <Breadcrumbs items={[{ label: "About Us" }]} />
 
-      <section
-        className="relative py-24"
-        style={{
-          background: NAVY,
-          minHeight: "380px",
-          display: "flex",
-          alignItems: "center",
-        }}
-      >
-        <div
-          aria-hidden
-          style={{
-            position: "absolute",
-            inset: 0,
-            backgroundImage: `url(${IMG_OFFICE})`,
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-            opacity: 0.20,
-          }}
-        />
-        <div
-          aria-hidden
-          style={{
-            position: "absolute",
-            inset: 0,
-            background: "linear-gradient(90deg, rgba(0,31,62,0.95) 40%, rgba(0,31,62,0.5) 100%)",
-          }}
-        />
-        <div className="max-w-[1300px] mx-auto px-4 relative z-10 text-center w-full">
-          <FadeIn>
-            <span
-              className="inline-block font-sans text-xs mb-5 px-3 py-1"
-              style={{ background: VOLT, color: NAVY, borderRadius: "2px", fontWeight: 500 }}
-            >
-              About Us
-            </span>
-            <h1
-              className="font-display uppercase mb-5"
-              style={{ color: "#ffffff", fontSize: "clamp(2.2rem,5vw,60px)", lineHeight: 1.05 }}
-            >
-              About Us
-            </h1>
-            <p className="font-sans max-w-2xl mx-auto" style={{ color: "rgba(244,245,241,0.85)", fontSize: "20px", lineHeight: 1.6 }}>
-              Three decades of unwavering commitment to technological excellence. We solve complex challenges with precision and clarity.
-            </p>
-          </FadeIn>
-        </div>
-      </section>
+      <PageHeader
+        title="About Us"
+        subtitle="Three decades of unwavering commitment to technological excellence. We solve complex challenges with precision and clarity."
+      />
 
       <section className="py-14" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">

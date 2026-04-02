@@ -1,5 +1,6 @@
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
@@ -39,35 +40,10 @@ export default function OurPartners() {
     <Layout>
       <Breadcrumbs items={[{ label: "Solutions" }, { label: "Our Partners" }]} />
 
-      {/* Hero */}
-      <section className="py-24" style={{ background: NAVY }}>
-        <div className="max-w-[1300px] mx-auto px-4 text-center">
-          <FadeIn>
-            <span
-              className="inline-block font-sans text-xs mb-5 px-3 py-1"
-              style={{ background: VOLT, color: NAVY, borderRadius: "2px", fontWeight: 500 }}
-            >
-              Technology Partners
-            </span>
-            <h1
-              className="font-display uppercase mb-6"
-              style={{ color: "#ffffff", fontSize: "clamp(2rem,4vw,52px)", lineHeight: 1.05 }}
-            >
-              Our Partners
-            </h1>
-            <p className="font-sans max-w-2xl mx-auto mb-10" style={{ color: "rgba(244,245,241,0.80)", fontSize: "18px", lineHeight: 1.6 }}>
-              Navigating security and connectivity technology can be complex. That's why we don't expect you to do it alone.
-            </p>
-            <a
-              href="#tech-partners"
-              className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
-              style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
-            >
-              Discover Now <ChevronRight className="w-4 h-4" />
-            </a>
-          </FadeIn>
-        </div>
-      </section>
+      <PageHeader
+        title="Our Partners"
+        subtitle="Navigating security and connectivity technology can be complex. That's why we don't expect you to do it alone."
+      />
 
       {/* Partner logos */}
       <section className="py-16" style={{ background: "#ffffff" }} id="tech-partners">

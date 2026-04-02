@@ -1,7 +1,7 @@
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
-import { Link } from "react-router-dom";
 import { useState, type SyntheticEvent } from "react";
 import { useSEO } from "@/hooks/useSEO";
 
@@ -53,35 +53,10 @@ export default function Gallery() {
     <Layout>
       <Breadcrumbs items={[{ label: "Gallery" }]} />
 
-      {/* Hero */}
-      <section className="py-20 relative" style={{ background: NAVY }}>
-        <div className="max-w-[1300px] mx-auto px-4 text-center relative z-10">
-          <FadeIn>
-            <span
-              className="inline-block font-sans text-xs mb-5 px-3 py-1"
-              style={{ background: VOLT, color: NAVY, borderRadius: "2px", fontWeight: 500 }}
-            >
-              Our Work
-            </span>
-            <h1
-              className="font-display uppercase mb-6"
-              style={{ color: "#ffffff", fontSize: "clamp(2rem,4vw,52px)", lineHeight: 1.1 }}
-            >
-              Project Gallery
-            </h1>
-            <p className="font-sans max-w-2xl mx-auto mb-10" style={{ color: "rgba(244,245,241,0.80)", fontSize: "18px", lineHeight: 1.6 }}>
-              A look at installations across industries — from corporate offices and industrial facilities to schools and non-profits.
-            </p>
-            <Link
-              to="/contact-us"
-              className="inline-flex items-center gap-2 px-6 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
-              style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
-            >
-              Start a Project
-            </Link>
-          </FadeIn>
-        </div>
-      </section>
+      <PageHeader
+        title="Project Gallery"
+        subtitle="A look at installations across industries — from corporate offices and industrial facilities to schools and non-profits."
+      />
 
       {/* Gallery Grid */}
       <section className="py-16" style={{ background: STEEL }}>

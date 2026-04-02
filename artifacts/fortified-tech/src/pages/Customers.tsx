@@ -1,5 +1,6 @@
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { Star, ChevronRight } from "lucide-react";
@@ -53,30 +54,10 @@ export default function Customers() {
     <Layout>
       <Breadcrumbs items={[{ label: "Customers" }]} />
 
-      <section className="py-24 relative" style={{ background: NAVY }}>
-        <div className="max-w-[1300px] mx-auto px-4 text-center relative z-10">
-          <FadeIn>
-            <span
-              className="inline-block font-sans text-xs mb-5 px-3 py-1"
-              style={{ background: VOLT, color: NAVY, borderRadius: "2px", fontWeight: 600 }}
-            >
-              Our Clients
-            </span>
-            <h1
-              className="font-display uppercase mb-6"
-              style={{ color: "#ffffff", fontSize: "clamp(2rem,4vw,52px)", lineHeight: 1.05 }}
-            >
-              What Our Customers Are Saying
-            </h1>
-            <p className="font-sans max-w-2xl mx-auto mb-4" style={{ color: "rgba(244,245,241,0.80)", fontSize: "18px", lineHeight: 1.6 }}>
-              Our clients span various industries, all benefiting from the tailored solutions and exceptional support offered by Fortified Technologies.
-            </p>
-            <p className="font-sans max-w-xl mx-auto" style={{ color: "rgba(244,245,241,0.60)", fontSize: "15px" }}>
-              Below are some testimonials and success stories highlighting our impact:
-            </p>
-          </FadeIn>
-        </div>
-      </section>
+      <PageHeader
+        title="What Our Customers Are Saying"
+        subtitle="Our clients span various industries, all benefiting from the tailored solutions and exceptional support offered by Fortified Technologies. Below are some testimonials and success stories highlighting our impact:"
+      />
 
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">

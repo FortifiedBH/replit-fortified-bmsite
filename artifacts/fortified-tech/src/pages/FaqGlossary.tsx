@@ -1,5 +1,6 @@
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { useSEO } from "@/hooks/useSEO";
@@ -34,28 +35,10 @@ export default function FaqGlossary() {
     <Layout>
       <Breadcrumbs items={[{ label: "Resources" }, { label: "FAQ & Glossary" }]} />
 
-      {/* Hero */}
-      <section className="py-20" style={{ background: NAVY }}>
-        <div className="max-w-[1300px] mx-auto px-4 text-center">
-          <FadeIn>
-            <span
-              className="inline-block font-sans text-xs mb-5 px-3 py-1"
-              style={{ background: VOLT, color: NAVY, borderRadius: "2px", fontWeight: 500 }}
-            >
-              Resources
-            </span>
-            <h1
-              className="font-display uppercase mb-5"
-              style={{ color: "#ffffff", fontSize: "clamp(2rem,4vw,52px)", lineHeight: 1.05 }}
-            >
-              FAQ & Glossary
-            </h1>
-            <p className="font-sans max-w-2xl mx-auto" style={{ color: "rgba(244,245,241,0.80)", fontSize: "18px", lineHeight: 1.6 }}>
-              Clear answers for technology professionals seeking precise information about security and connectivity solutions.
-            </p>
-          </FadeIn>
-        </div>
-      </section>
+      <PageHeader
+        title="FAQ & Glossary"
+        subtitle="Clear answers for technology professionals seeking precise information about security and connectivity solutions."
+      />
 
       {/* FAQ */}
       <section className="py-20" style={{ background: "#ffffff" }}>

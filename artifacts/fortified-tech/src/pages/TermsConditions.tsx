@@ -1,5 +1,6 @@
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageHeader } from "@/components/PageHeader";
 import { useSEO } from "@/hooks/useSEO";
 
 const NAVY = "#001F3E";
@@ -32,26 +33,10 @@ export default function TermsConditions() {
     <Layout>
       <Breadcrumbs items={[{ label: "Terms & Conditions" }]} />
 
-      {/* Hero */}
-      <section className="py-16" style={{ background: NAVY }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <span
-            className="inline-block font-sans text-xs mb-4 px-3 py-1"
-            style={{ background: "#E0F479", color: NAVY, borderRadius: "2px", fontWeight: 500 }}
-          >
-            Legal
-          </span>
-          <h1
-            className="font-display uppercase"
-            style={{ color: "#ffffff", fontSize: "clamp(2rem,4vw,48px)", lineHeight: 1.1 }}
-          >
-            Terms &amp; Conditions
-          </h1>
-          <p className="font-sans mt-4 max-w-xl" style={{ color: "rgba(244,245,241,0.75)", fontSize: "15px" }}>
-            Last updated: April 2, 2026
-          </p>
-        </div>
-      </section>
+      <PageHeader
+        title="Terms & Conditions"
+        subtitle="Last updated: April 2, 2026"
+      />
 
       {/* Content */}
       <section className="py-16" style={{ background: STEEL }}>
