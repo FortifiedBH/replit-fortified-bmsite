@@ -133,7 +133,7 @@ function Header() {
             </a>
             <Button size="sm" asChild>
               <a href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/" target="_blank" rel="noreferrer">
-                Book a Virtual Call
+                Book a Virtual Call &rarr;
               </a>
             </Button>
           </div>
