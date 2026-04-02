@@ -36,6 +36,7 @@ const NAV_LINKS = [
   },
   {
     name: "Resources",
+    href: "/resources",
     items: [
       { name: "About",          href: "/resources/about-us" },
       { name: "FAQ & Glossary", href: "/resources/faq-glossary" },
@@ -95,14 +96,25 @@ function Header() {
           <nav className="hidden lg:flex items-center">
             {NAV_LINKS.map((nav) => (
               <div key={nav.name} className="relative group">
-                <button
-                  style={{ color: isScrolled ? "#ffffff" : "#001F3E" }}
-                  className="flex items-center gap-1 font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 hover:opacity-70 transition-all"
-                  aria-expanded="false"
-                >
-                  {nav.name}
-                  <ChevronDown className="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180" aria-hidden="true" />
-                </button>
+                {(nav as { href?: string }).href ? (
+                  <Link
+                    to={(nav as { href?: string }).href!}
+                    style={{ color: isScrolled ? "#ffffff" : "#001F3E" }}
+                    className="flex items-center gap-1 font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 hover:opacity-70 transition-all"
+                  >
+                    {nav.name}
+                    <ChevronDown className="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180" aria-hidden="true" />
+                  </Link>
+                ) : (
+                  <button
+                    style={{ color: isScrolled ? "#ffffff" : "#001F3E" }}
+                    className="flex items-center gap-1 font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 hover:opacity-70 transition-all"
+                    aria-expanded="false"
+                  >
+                    {nav.name}
+                    <ChevronDown className="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180" aria-hidden="true" />
+                  </button>
+                )}
                 <div className="absolute top-full left-0 w-64 bg-white shadow-xl opacity-0 translate-y-2 invisible group-hover:opacity-100 group-hover:translate-y-0 group-hover:visible transition-all duration-200 rounded-b-sm z-30">
                   {nav.items.map(item => (
                     <Link
