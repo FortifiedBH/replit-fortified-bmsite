@@ -218,7 +218,8 @@ export default function IntercomSystems() {
               </ul>
             </FadeIn>
           </div>
-          <FadeIn className="mt-14 p-8 rounded-lg" style={{ background: STEEL }}>
+          <FadeIn className="mt-14">
+            <div className="p-8 rounded-lg" style={{ background: STEEL }}>
             <h3 className="font-display uppercase font-bold mb-3" style={{ color: NAVY, fontSize: "18px" }}>Your Trusted Intercom Integrators</h3>
             <p className="font-sans mb-6" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
               At Fortified Technologies we specialize in designing, integrating, and deploying intercom solutions for businesses across Canada. Our consultative approach ensures tailored solutions that meet your specific security and operational needs. Let us help you unlock the full potential of AI-powered intercom technology—enhancing security, efficiency, and business intelligence for your organization.
@@ -226,6 +227,7 @@ export default function IntercomSystems() {
             <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}>
               Build A Quote <ArrowRight className="w-4 h-4" />
             </Link>
+            </div>
           </FadeIn>
         </div>
       </section>

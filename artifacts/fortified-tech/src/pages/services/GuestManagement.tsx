@@ -169,7 +169,8 @@ export default function GuestManagement() {
       {/* Trusted + CTA block */}
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn className="p-8 rounded-lg" style={{ background: STEEL }}>
+          <FadeIn>
+            <div className="p-8 rounded-lg" style={{ background: STEEL }}>
             <h3 className="font-display uppercase font-bold mb-3" style={{ color: NAVY, fontSize: "18px" }}>Your Trusted Workplace Integration Experts</h3>
             <p className="font-sans mb-6" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
               At Fortified Technologies, we specialize in designing, installing, and optimizing workplace solutions, ensuring businesses can welcome guests effortlessly and manage deliveries seamlessly. Whether you need visitor check-in, security integration, or package tracking, we provide the expertise to create a more organized and secure workplace.
@@ -180,6 +181,7 @@ export default function GuestManagement() {
             <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}>
               Build A Quote <ArrowRight className="w-4 h-4" />
             </Link>
+            </div>
           </FadeIn>
         </div>
       </section>
