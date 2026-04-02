@@ -12,30 +12,35 @@ const STEEL = "#F4F5F1";
 const industries = [
   {
     name: "Corporate Offices",
+    slug: "corporate-offices",
     badge: "Industries",
     desc: "Improve workplace safety, simplify visitor flow, and strengthen connectivity so your teams stay productive and your standards stay consistent.",
     image: "https://fortified-tech.com/wp-content/uploads/2025/11/210128_Dome_GolfClub_AdobeStock_145249803_R1.jpg",
   },
   {
     name: "Healthcare Facilities",
+    slug: "healthcare-facilities",
     badge: "Industries",
     desc: "Maintain a secure, compliant environment using connected video, access control, and air quality monitoring that supports patient care and protects staff and visitors.",
     image: "https://fortified-tech.com/wp-content/uploads/2025/11/201201_Dome_MentalHealthInSitu02_R1.jpg",
   },
   {
     name: "Educational Institutions",
+    slug: "educational-institutions",
     badge: "Industries",
     desc: "Create a safer, more connected campus with smart security tools like site-wide surveillance, emergency communication, and reliable network infrastructure.",
     image: "https://fortified-tech.com/wp-content/uploads/2025/11/210216_Dome_Education02comp.jpg",
   },
   {
     name: "Retail & Commercial Spaces",
+    slug: "retail-commercial-spaces",
     badge: "Industries",
     desc: "Protect your spaces, understand traffic patterns, and improve operations with integrated security and workplace management that helps you respond faster and run smoother.",
     image: "https://fortified-tech.com/wp-content/uploads/2025/11/210205_CM41E_Restaurant-WH_A7301379-Edit_R2.jpg",
   },
   {
     name: "Nonprofits & Community Organizations",
+    slug: "nonprofits-community-organizations",
     badge: "Industries",
     desc: "Protect your people and spaces while using resources wisely. Affordable, scalable solutions help you stay secure without losing focus on your mission.",
     image: "https://fortified-tech.com/wp-content/uploads/2025/11/201201_Dome_MentalHealthInSitu01_R1.jpg",
@@ -56,6 +61,28 @@ export default function Industries() {
         breadcrumbs={[{ label: "Solutions" }, { label: "Industries" }]}
       />
 
+      <nav className="bg-white border-b border-gray-200 sticky top-0 z-30">
+        <div className="max-w-[1300px] mx-auto px-6">
+          <ul className="flex flex-wrap items-center gap-x-8 gap-y-0 py-4">
+            {industries.map((ind) => (
+              <li key={ind.slug}>
+                <a
+                  href={`#${ind.slug}`}
+                  className="font-sans text-sm font-medium transition-colors hover:opacity-60 whitespace-nowrap"
+                  style={{ color: NAVY }}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    document.getElementById(ind.slug)?.scrollIntoView({ behavior: "smooth", block: "start" });
+                  }}
+                >
+                  {ind.name}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </nav>
+
       <section className="py-16" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-6 flex flex-col gap-10">
           {industries.map((ind, i) => {
@@ -63,6 +90,7 @@ export default function Industries() {
             return (
               <FadeIn key={ind.name} delay={i * 0.06}>
                 <div
+                  id={ind.slug}
                   className={`grid lg:grid-cols-2 overflow-hidden${imageRight ? " lg:[direction:rtl]" : ""}`}
                   style={{
                     borderRadius: "8px",
