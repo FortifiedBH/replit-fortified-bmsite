@@ -131,7 +131,7 @@ export default function Home() {
                 <span style={{ color: "#ffffff" }}>Secure Your Business With<br /></span>
                 <span style={{ color: "#E0F479" }}>Seamless Technology Integration</span>
               </h1>
-              <p className="font-sans font-bold" style={{ color: "rgb(244,245,241)", fontSize: "18px", lineHeight: 1.6, marginBottom: "2rem", maxWidth: "560px" }}>
+              <p className="font-sans font-bold" style={{ color: "rgb(244,245,241)", fontSize: "16px", lineHeight: 1.6, marginBottom: "2rem", maxWidth: "560px" }}>
                 Deliver confidence, security, and reliability where it matters most for you.
               </p>
               <div className="flex flex-wrap gap-3">
