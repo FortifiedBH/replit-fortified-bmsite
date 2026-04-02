@@ -8,8 +8,8 @@ import { useSEO } from "@/hooks/useSEO";
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
-const HERO = "https://fortified-tech.com/wp-content/uploads/2025/12/221025_SV23_meeting_DSC04633_R1-scaled.jpg";
-const BRAND_ICON = "https://fortified-tech.com/wp-content/uploads/2025/11/fortified-technologies_favicon_brandicon_volt-1024x1024.png";
+const HERO = "/images/air-quality-hero.jpg";
+const BRAND_ICON = "/images/brand-icon.png";
 
 const FEATURES = [
   { bold: "Real-Time Environmental Tracking", text: "Continuously monitor CO2 levels, temperature, humidity, and airborne pollutants." },
@@ -200,7 +200,7 @@ export default function AirQualityMonitoring() {
       </section>
 
       {/* Navy CTA */}
-      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(https://fortified-tech.com/wp-content/uploads/2025/12/221025_SV23_meeting_DSC04633_R1-scaled.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}>
+      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(/images/air-quality-hero.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
             <h2 className="font-display uppercase mb-6" style={{ color: STEEL, fontSize: "clamp(1.8rem,3.5vw,46px)", lineHeight: 1.15 }}>

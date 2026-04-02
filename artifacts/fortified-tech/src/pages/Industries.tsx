@@ -15,35 +15,35 @@ const industries = [
     slug: "corporate-offices",
     badge: "Industries",
     desc: "Improve workplace safety, simplify visitor flow, and strengthen connectivity so your teams stay productive and your standards stay consistent.",
-    image: "https://fortified-tech.com/wp-content/uploads/2025/11/210128_Dome_GolfClub_AdobeStock_145249803_R1.jpg",
+    image: "/images/corporate-offices.jpg",
   },
   {
     name: "Healthcare Facilities",
     slug: "healthcare-facilities",
     badge: "Industries",
     desc: "Maintain a secure, compliant environment using connected video, access control, and air quality monitoring that supports patient care and protects staff and visitors.",
-    image: "https://fortified-tech.com/wp-content/uploads/2025/11/201201_Dome_MentalHealthInSitu02_R1.jpg",
+    image: "/images/mental-health-02.jpg",
   },
   {
     name: "Educational Institutions",
     slug: "educational-institutions",
     badge: "Industries",
     desc: "Create a safer, more connected campus with smart security tools like site-wide surveillance, emergency communication, and reliable network infrastructure.",
-    image: "https://fortified-tech.com/wp-content/uploads/2025/11/210216_Dome_Education02comp.jpg",
+    image: "/images/education.jpg",
   },
   {
     name: "Retail & Commercial Spaces",
     slug: "retail-commercial-spaces",
     badge: "Industries",
     desc: "Protect your spaces, understand traffic patterns, and improve operations with integrated security and workplace management that helps you respond faster and run smoother.",
-    image: "https://fortified-tech.com/wp-content/uploads/2025/11/210205_CM41E_Restaurant-WH_A7301379-Edit_R2.jpg",
+    image: "/images/retail-commercial.jpg",
   },
   {
     name: "Nonprofits & Community Organizations",
     slug: "nonprofits-community-organizations",
     badge: "Industries",
     desc: "Protect your people and spaces while using resources wisely. Affordable, scalable solutions help you stay secure without losing focus on your mission.",
-    image: "https://fortified-tech.com/wp-content/uploads/2025/11/201201_Dome_MentalHealthInSitu01_R1.jpg",
+    image: "/images/mental-health-01.jpg",
   },
 ];
 
@@ -148,7 +148,7 @@ export default function Industries() {
         </div>
       </section>
 
-      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(https://fortified-tech.com/wp-content/uploads/2025/11/250813_Interior_Lobby_Command_Devices_Print_Main0024.png)", backgroundSize: "cover", backgroundPosition: "center" }}>
+      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(/images/cta-bg.png)", backgroundSize: "cover", backgroundPosition: "center" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
             <h2

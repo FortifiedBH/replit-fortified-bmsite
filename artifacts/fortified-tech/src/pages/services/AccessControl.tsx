@@ -204,7 +204,7 @@ export default function AccessControl() {
 
             <FadeIn delay={0.15} className="self-stretch">
               <img
-                src="https://fortified-tech.com/wp-content/uploads/2025/11/smart-home-door-lock-system-min-scaled.webp"
+                src="/images/access-control-lock.webp"
                 alt="Smart home door lock system"
                 className="w-full h-full object-cover rounded-lg"
                 loading="lazy"

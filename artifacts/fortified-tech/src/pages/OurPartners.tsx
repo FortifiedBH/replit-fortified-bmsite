@@ -8,29 +8,29 @@ import { useSEO } from "@/hooks/useSEO";
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
-const BRAND_ICON = "https://fortified-tech.com/wp-content/uploads/2025/11/fortified-technologies_favicon_brandicon_volt-1024x1024.png";
+const BRAND_ICON = "/images/brand-icon.png";
 
 const PARTNER_LOGOS = [
-  "https://fortified-tech.com/wp-content/uploads/2025/12/12.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/1.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/8.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/7.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/6.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/14-1.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/13-1.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/12-1.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/11-1.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/10-1.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/9-1.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/8-1.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/7-1.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/6-1.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/5-1.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/4-1.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/3-2.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/2-1.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/1-1.png",
-  "https://fortified-tech.com/wp-content/uploads/2025/12/20.png",
+  "/images/partners/partner-01.png",
+  "/images/partners/partner-02.png",
+  "/images/partners/partner-03.png",
+  "/images/partners/partner-04.png",
+  "/images/partners/partner-05.png",
+  "/images/partners/partner-06.png",
+  "/images/partners/partner-07.png",
+  "/images/partners/partner-08.png",
+  "/images/partners/partner-09.png",
+  "/images/partners/partner-10.png",
+  "/images/partners/partner-11.png",
+  "/images/partners/partner-12.png",
+  "/images/partners/partner-13.png",
+  "/images/partners/partner-14.png",
+  "/images/partners/partner-15.png",
+  "/images/partners/partner-16.png",
+  "/images/partners/partner-17.png",
+  "/images/partners/partner-18.png",
+  "/images/partners/partner-19.png",
+  "/images/partners/partner-20.png",
 ];
 
 const BENEFITS = [
@@ -42,7 +42,7 @@ const BENEFITS = [
 
 const FEATURED_PARTNERS = [
   {
-    logo: "https://fortified-tech.com/wp-content/uploads/2025/12/Verkada-Logo-Horiz-Black-RGB-1-1024x309.png",
+    logo: "/images/partner-verkada.png",
     logoAlt: "Verkada",
     name: "Verkada Security Solutions",
     desc: "You gain access to Verkada's smart security platform, bringing video surveillance, access control, and workplace management together in one unified system. With everything connected, you get clearer visibility, faster response times, and simpler control across your entire environment. Fortified guides you through design, deployment, and ongoing support so the technology works the way you need it to.",
@@ -52,7 +52,7 @@ const FEATURED_PARTNERS = [
     ],
   },
   {
-    logo: "https://fortified-tech.com/wp-content/uploads/2025/12/d5b70f8b-41b3-4ae2-ae7e-fe6a72de8a55-1024x576.png",
+    logo: "/images/gallery-hero.png",
     logoAlt: "Ubiquiti",
     name: "Ubiquiti Networking",
     desc: "You gain high-performance networking designed to keep your systems connected, stable, and responsive. With Ubiquiti solutions, your network supports the performance demands of your security and business operations. Fortified designs and implements a network you can rely on, so downtime is minimized and connectivity is never an afterthought.",
@@ -62,7 +62,7 @@ const FEATURED_PARTNERS = [
     ],
   },
   {
-    logo: "https://fortified-tech.com/wp-content/uploads/2025/12/Panduit.png",
+    logo: "/images/partner-panduit.png",
     logoAlt: "Panduit",
     name: "Panduit Infrastructure",
     desc: "You build a dependable foundation for your security and IT systems with industry-leading cabling and physical infrastructure. Panduit solutions give your environment the stability it needs today while preparing you for what comes next.",
@@ -187,7 +187,7 @@ export default function OurPartners() {
       </section>
 
       {/* Navy CTA */}
-      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(https://fortified-tech.com/wp-content/uploads/2025/11/250813_Interior_Lobby_Command_Devices_Print_Main0024.png)", backgroundSize: "cover", backgroundPosition: "center" }}>
+      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(/images/cta-bg.png)", backgroundSize: "cover", backgroundPosition: "center" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
             <h2 className="font-display uppercase mb-5" style={{ color: STEEL, fontSize: "clamp(1.6rem,3.2vw,44px)", lineHeight: 1.15 }}>
