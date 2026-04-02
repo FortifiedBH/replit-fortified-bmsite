@@ -83,11 +83,9 @@ function Header() {
       <header
         style={{
           height: "70px",
-          backgroundColor: isScrolled ? "rgba(0,31,62,0.92)" : "transparent",
-          backdropFilter: isScrolled ? "blur(20px)" : "none",
-          WebkitBackdropFilter: isScrolled ? "blur(20px)" : "none",
-          borderBottom: isScrolled ? "1px solid rgba(255,255,255,0.08)" : "none",
-          transition: "background-color 0.3s ease, transform 0.3s ease, backdrop-filter 0.3s ease",
+          backgroundColor: "#ffffff",
+          borderBottom: "1px solid rgba(0,0,0,0.08)",
+          transition: "transform 0.3s ease",
           transform: isVisible ? "translateY(0)" : "translateY(-100%)",
         }}
         className="fixed top-0 w-full z-50"
@@ -95,7 +93,7 @@ function Header() {
         <div className="max-w-[1300px] mx-auto px-4 h-full flex items-center justify-between">
           <Link to="/" className="flex items-center">
             <img
-              src={LOGO_STEEL}
+              src={LOGO_NAVY}
               alt="Fortified Technologies"
               width={256}
               height={39}
@@ -109,14 +107,14 @@ function Header() {
                 {(nav as { href?: string }).href ? (
                   <Link
                     to={(nav as { href?: string }).href!}
-                    className="flex items-center gap-1 font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 text-white hover:opacity-70 transition-all"
+                    className="flex items-center gap-1 font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 text-[#001F3E] hover:opacity-70 transition-all"
                   >
                     {nav.name}
                     <ChevronDown className="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180" aria-hidden="true" />
                   </Link>
                 ) : (
                   <button
-                    className="flex items-center gap-1 font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 text-white hover:opacity-70 transition-all"
+                    className="flex items-center gap-1 font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 text-[#001F3E] hover:opacity-70 transition-all"
                     aria-expanded="false"
                   >
                     {nav.name}
@@ -138,7 +136,7 @@ function Header() {
             ))}
             <Link
               to="/contact-us"
-              className="font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 text-white hover:opacity-70 transition-all"
+              className="font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 text-[#001F3E] hover:opacity-70 transition-all"
             >
               Contact
             </Link>
@@ -147,7 +145,7 @@ function Header() {
           <div className="hidden lg:flex items-center gap-5">
             <a
               href="tel:18448524299"
-              className="flex items-center gap-2 font-sans font-medium text-xs tracking-widest uppercase text-white hover:opacity-70 transition-all"
+              className="flex items-center gap-2 font-sans font-medium text-xs tracking-widest uppercase text-[#001F3E] hover:opacity-70 transition-all"
             >
               <Phone className="w-3.5 h-3.5" aria-hidden="true" /> 1 (844) 852-4299
             </a>
@@ -159,7 +157,7 @@ function Header() {
           </div>
 
           <button
-            className="lg:hidden p-3 text-white"
+            className="lg:hidden p-3 text-[#001F3E]"
             onClick={() => setMobileOpen(true)}
             aria-label="Open navigation menu"
             data-testid="button-mobile-menu-open"
