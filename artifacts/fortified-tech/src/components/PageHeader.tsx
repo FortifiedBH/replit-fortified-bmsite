@@ -16,7 +16,7 @@ interface PageHeaderProps {
 
 export function PageHeader({ title, subtitle, breadcrumbs }: PageHeaderProps) {
   return (
-    <section style={{ background: STEEL, paddingTop: "100px" }}>
+    <section style={{ background: STEEL, paddingTop: "50px" }}>
       {breadcrumbs && (
         <div style={{ borderBottom: "1px solid rgba(0,0,0,0.10)" }}>
           <div
