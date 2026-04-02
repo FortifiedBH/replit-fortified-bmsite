@@ -91,7 +91,7 @@ function Header() {
           transform: hidden ? "translateY(-100%)" : "translateY(0)",
           transition: "background-color 0.3s ease, backdrop-filter 0.3s ease, border-color 0.3s ease, transform 0.35s ease",
         }}
-        className="fixed top-0 w-full z-50"
+        className="fixed top-0 w-full z-50 text-[#000000] opacity-[0.8]"
       >
         <div className="max-w-[1300px] mx-auto px-4 h-full flex items-center justify-between">
           <Link to="/" className="flex items-center">
@@ -163,7 +163,6 @@ function Header() {
           </button>
         </div>
       </header>
-
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
