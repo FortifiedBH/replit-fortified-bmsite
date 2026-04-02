@@ -84,10 +84,10 @@ function Header() {
       <header
         style={{
           height: "70px",
-          backgroundColor: isScrolled ? "#001F3EF2" : "transparent",
-          backdropFilter: isScrolled ? "blur(20px)" : "none",
-          WebkitBackdropFilter: isScrolled ? "blur(20px)" : "none",
-          borderBottom: isScrolled ? "1px solid rgba(255,255,255,0.10)" : "1px solid rgba(0,0,0,0.06)",
+          backgroundColor: isScrolled ? "#001F3EF2" : "rgba(0,31,62,0.45)",
+          backdropFilter: "blur(12px)",
+          WebkitBackdropFilter: "blur(12px)",
+          borderBottom: isScrolled ? "1px solid rgba(255,255,255,0.10)" : "1px solid rgba(255,255,255,0.08)",
           transform: hidden ? "translateY(-100%)" : "translateY(0)",
           transition: "background-color 0.3s ease, backdrop-filter 0.3s ease, border-color 0.3s ease, transform 0.35s ease",
         }}
