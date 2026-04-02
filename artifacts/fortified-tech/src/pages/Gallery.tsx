@@ -3,6 +3,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { useState, type SyntheticEvent } from "react";
+import { Link } from "react-router-dom";
 import { useSEO } from "@/hooks/useSEO";
 
 const NAVY = "rgb(0,31,62)";
