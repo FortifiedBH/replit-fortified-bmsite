@@ -47,6 +47,7 @@ const NAV_LINKS = [
 
 function Header() {
   const [hidden, setHidden] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const lastScrollY = useRef(0);
   const location = useLocation();
@@ -54,6 +55,7 @@ function Header() {
   useEffect(() => {
     const handleScroll = () => {
       const currentY = window.scrollY;
+      setIsScrolled(currentY > 80);
       if (currentY < 10) {
         setHidden(false);
       } else if (currentY > lastScrollY.current + 6) {
@@ -82,12 +84,12 @@ function Header() {
       <header
         style={{
           height: "70px",
-          backgroundColor: "transparent",
-          backdropFilter: "none",
-          WebkitBackdropFilter: "none",
-          borderBottom: "1px solid rgba(0,0,0,0.06)",
+          backgroundColor: isScrolled ? "#001F3EF2" : "transparent",
+          backdropFilter: isScrolled ? "blur(20px)" : "none",
+          WebkitBackdropFilter: isScrolled ? "blur(20px)" : "none",
+          borderBottom: isScrolled ? "1px solid rgba(255,255,255,0.10)" : "1px solid rgba(0,0,0,0.06)",
           transform: hidden ? "translateY(-100%)" : "translateY(0)",
-          transition: "transform 0.35s ease",
+          transition: "background-color 0.3s ease, backdrop-filter 0.3s ease, border-color 0.3s ease, transform 0.35s ease",
         }}
         className="fixed top-0 w-full z-50"
       >
