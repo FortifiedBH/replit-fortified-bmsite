@@ -1,27 +1,274 @@
-import { ServiceLayout } from "@/components/ServiceLayout";
+import { Layout } from "@/components/Layout";
+import { PageHeader } from "@/components/PageHeader";
+import { FadeIn } from "@/components/AnimatedSection";
+import { Link } from "react-router-dom";
+import { Check, ChevronRight, Youtube } from "lucide-react";
+import { useSEO } from "@/hooks/useSEO";
+
+const NAVY = "#001F3E";
+const VOLT = "#E0F479";
+const STEEL = "#F4F5F1";
+
+const PLATFORM_ITEMS = [
+  "Video Surveillance",
+  "Access Control",
+  "Alerts & Incidents",
+  "Alarms",
+  "Intercom",
+  "Environmental and Air Quality Monitoring",
+  "Workplace / Guest Management",
+];
+
+const WHY_CHOOSE = [
+  {
+    title: "You Stay in Command",
+    text: "You stay in control of your security environment by identifying issues early and responding before they escalate.",
+  },
+  {
+    title: "Improved Efficiency",
+    text: "Streamlines security management and reduces operational complexity while offering you anytime, anywhere access.",
+  },
+  {
+    title: "Enhanced Security",
+    text: "Real-time alerts, optional 3rd party monitoring, and advanced analytics help mitigate risks proactively.",
+  },
+  {
+    title: "Cost-Effective & Simple",
+    text: 'Reduces the need for multiple, disjointed systems connected through complicated APIs by offering an all-in-one solution.',
+  },
+  {
+    title: "Flexibility",
+    text: "Easily scale your security solution across an entire organization regardless of size or location.",
+  },
+];
+
+const PROCESS_STEPS = [
+  {
+    label: "Advanced Security, Delivered by Fortified",
+    text: "Fortified Technologies integrates industry-leading Command Platforms to give clients a truly unified approach to physical security and workplace systems. We source best-in-class technology from trusted partners, then specialize in consulting, configuring, and implementing it to align with your environment, goals, and compliance needs.",
+  },
+  {
+    label: "One Platform. Expertly Implemented. Fully Optimized.",
+    text: "Through the advanced security platforms, clients gain a single, cloud-based dashboard that brings together video security, access control, air quality monitoring, alarms, intercoms, and guest management, remotely accessible from any device. But it's Fortified that ensures it's installed correctly, fully operational, and optimized for your specific use case.",
+  },
+  {
+    label: "From Platform to Performance",
+    text: "Our role is to bridge the gap between powerful technology and real-world application. We help clients customize their workflows, apply role-based access, trigger automated responses to events, and set up actionable alerts. We don't just sell the platform — we ensure it delivers results, and that your team is fully trained and supported along the way.",
+  },
+];
+
+const FEATURES = [
+  { title: "Unified Dashboard", text: "Manage all security and workplace systems from a single interface, with easy site/subsite filtering for large or multi-location organizations." },
+  { title: "Real-Time Monitoring", text: "Instant access to live video feeds, system alerts, and analytics — keeping you informed and in control at all times." },
+  { title: "Cloud-Based Accessibility", text: "Securely access the platform from any device, anywhere — no VPN or on-premise server required." },
+  { title: "Scalability", text: "Easily integrate new devices and expand system capabilities as your business grows, without disrupting existing infrastructure." },
+  { title: "Smart Integrations", text: "Compatible with third-party tools and software to enhance operational efficiency and unify your entire security ecosystem." },
+  { title: "Automated Responses", text: "Set up rule-based automation — lock doors, trigger alerts, or notify teams the moment specific events are detected." },
+];
 
 export default function ProactiveSecurity() {
+  useSEO({
+    title: "Security as a Platform (SaaP) | Fortified Technologies",
+    description: "The future of security integrates your alarm, cameras and access control. All in one efficient and proactive response to deter threats and seamlessly take action.",
+    ogImage: "/images/proactive-security.png",
+  });
+
   return (
-    <ServiceLayout
-      title="Proactive Security"
-      heading="Security as a Platform (SaaP)"
-      tagline="The future of security integrates your alarm, with your cameras and access control. All in one efficient and proactive response to deter threats, and seamlessly take action."
-      heroImage="/images/proactive-security.png"
-      introHeading="The Future of Physical Security"
-      introText="Physical security has evolved rapidly. We see and promote the value in optimizing your security strategy so that all of your services are consolidated on one simple platform. The platform integrates: video surveillance, access control, alerts/incidents, alarms, intercoms, environmental monitoring, and workplace/guest management — all in a unified dashboard."
-      benefits={[
-        { title: "Improved Efficiency", text: "Streamlines security management and reduces operational complexity while offering anytime, anywhere access." },
-        { title: "Enhanced Security", text: "Real-time alerts with optional third-party monitoring and advanced analytics." },
-        { title: "Cost-Effective & Simple", text: "Reduces the need for multiple, disjointed systems connected through complicated APIs." },
-        { title: "Flexibility", text: "Easily scale your security solution across an entire organization regardless of size or location." },
-      ]}
-      solutions={[
-        { title: "Unified Dashboard", text: "Manage all security and workplace systems from a single interface." },
-        { title: "Real-Time Monitoring", text: "Instant access to live video feeds, system alerts, and analytics." },
-        { title: "Cloud-Based Accessibility", text: "Securely access the platform from any device, anywhere." },
-        { title: "Scalability", text: "Easily integrate new devices and expand system capabilities as your business grows." },
-        { title: "Smart Integrations", text: "Compatible with third-party tools and software to enhance operational efficiency." },
-      ]}
-    />
+    <Layout>
+      <PageHeader
+        title="Security as a Platform (SaaP)"
+        subtitle="The future of security integrates your alarm, with your cameras and access control. All in one efficient and proactive response to deter threats, and seamlessly take action."
+        breadcrumbs={[{ label: "Services", href: "/services" }, { label: "Proactive Security" }]}
+      />
+
+      {/* What We Do */}
+      <section className="py-20" style={{ background: "#ffffff" }}>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-16 items-start">
+            <FadeIn>
+              <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.45)" }}>
+                What We Do
+              </p>
+              <h2 className="font-display uppercase mb-6" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
+                The Future of Physical Security
+              </h2>
+              <p className="font-sans mb-6" style={{ color: "rgba(0,0,0,0.70)", fontSize: "16px", lineHeight: 1.75 }}>
+                Physical security has evolved rapidly over the last several years. Gone are the days of disparate camera, access, alarm and monitoring systems (and hiring someone to manage all of it). We see and promote the value in optimizing your security strategy so that all of your services are consolidated on one simple platform, that you can access from anywhere, anytime.
+              </p>
+              <p className="font-sans mb-5" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.7 }}>
+                Enter the future of security: A single pane of glass where you can access:
+              </p>
+              <ul className="flex flex-col gap-2 mb-8">
+                {PLATFORM_ITEMS.map((item, i) => (
+                  <li key={i} className="flex items-center gap-3 font-sans text-sm" style={{ color: "rgba(0,0,0,0.75)" }}>
+                    <span className="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center" style={{ background: VOLT }}>
+                      <Check className="w-3 h-3" style={{ color: NAVY }} />
+                    </span>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+              <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.65)", fontSize: "15px", lineHeight: 1.7 }}>
+                Delivering unmatched visibility and control across an entire organization, with easy to use site/subsite filtering making it simple to manage your entire system regardless of scale or location.
+              </p>
+              <Link
+                to="/contact-us"
+                className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80 rounded-[6px]"
+                style={{ background: VOLT, color: NAVY }}
+              >
+                Connect With Us Now <ChevronRight className="w-4 h-4" />
+              </Link>
+            </FadeIn>
+            <FadeIn delay={0.15}>
+              <img
+                src="/images/proactive-security.png"
+                alt="Security as a Platform dashboard"
+                className="w-full rounded-lg object-cover"
+                style={{ maxHeight: "520px" }}
+                loading="lazy"
+              />
+            </FadeIn>
+          </div>
+        </div>
+      </section>
+
+      {/* Why Choose Us */}
+      <section className="py-20" style={{ background: STEEL }}>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <FadeIn className="mb-12">
+            <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.45)" }}>
+              Why Choose Us
+            </p>
+            <h2 className="font-display uppercase" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,40px)", lineHeight: 1.1 }}>
+              The Fortified Advantage
+            </h2>
+          </FadeIn>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {WHY_CHOOSE.map((item, i) => (
+              <FadeIn key={i} delay={i * 0.06}>
+                <div className="p-6 h-full" style={{ background: "#ffffff", border: "1px solid rgba(0,0,0,0.07)", borderRadius: "6px" }}>
+                  <div className="w-8 h-8 flex items-center justify-center mb-4 rounded" style={{ background: VOLT }}>
+                    <Check className="w-4 h-4" style={{ color: NAVY }} />
+                  </div>
+                  <h4 className="font-display uppercase text-sm font-bold mb-2" style={{ color: NAVY }}>
+                    {item.title}
+                  </h4>
+                  <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.60)" }}>
+                    {item.text}
+                  </p>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Our Process */}
+      <section className="py-20" style={{ background: "#ffffff" }}>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <FadeIn className="mb-12">
+            <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.45)" }}>
+              Our Process
+            </p>
+            <h2 className="font-display uppercase" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,40px)", lineHeight: 1.1 }}>
+              Advanced Security, Delivered by Fortified
+            </h2>
+          </FadeIn>
+          <div className="flex flex-col gap-10">
+            {PROCESS_STEPS.map((step, i) => (
+              <FadeIn key={i} delay={i * 0.08}>
+                <div className="grid lg:grid-cols-[200px_1fr] gap-6 items-start" style={{ borderTop: "1px solid rgba(0,0,0,0.08)", paddingTop: "2.5rem" }}>
+                  <p className="font-display uppercase font-bold text-sm" style={{ color: NAVY }}>
+                    {step.label}
+                  </p>
+                  <p className="font-sans leading-relaxed" style={{ color: "rgba(0,0,0,0.65)", fontSize: "15px" }}>
+                    {step.text}
+                  </p>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+          <FadeIn>
+            <div className="mt-10" style={{ borderTop: "1px solid rgba(0,0,0,0.08)", paddingTop: "2rem" }}>
+              <a
+                href="https://www.youtube.com/@fortifiedtechnologies"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 font-sans font-medium text-sm px-5 py-3 rounded-[6px] transition-opacity hover:opacity-80"
+                style={{ background: NAVY, color: "#ffffff" }}
+              >
+                <Youtube className="w-4 h-4" /> View On YouTube
+              </a>
+            </div>
+          </FadeIn>
+        </div>
+      </section>
+
+      {/* Features */}
+      <section className="py-20" style={{ background: STEEL }}>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <FadeIn className="mb-12">
+            <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.45)" }}>
+              Features
+            </p>
+            <h2 className="font-display uppercase" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,40px)", lineHeight: 1.1 }}>
+              Powerful Features Designed for Comprehensive Protection
+            </h2>
+          </FadeIn>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-12">
+            {FEATURES.map((f, i) => (
+              <FadeIn key={i} delay={i * 0.06}>
+                <div className="p-6 h-full" style={{ background: "#ffffff", border: "1px solid rgba(0,0,0,0.07)", borderRadius: "6px" }}>
+                  <div
+                    className="font-display font-bold text-xs mb-4 w-7 h-7 flex items-center justify-center rounded"
+                    style={{ background: NAVY, color: VOLT }}
+                  >
+                    {i + 1}
+                  </div>
+                  <h4 className="font-display uppercase text-sm font-bold mb-2" style={{ color: NAVY }}>
+                    {f.title}
+                  </h4>
+                  <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.60)" }}>
+                    {f.text}
+                  </p>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="py-24" style={{ background: NAVY }}>
+        <div className="max-w-[1300px] mx-auto px-4 text-center">
+          <FadeIn>
+            <h2 className="font-display uppercase mb-6" style={{ color: STEEL, fontSize: "clamp(1.6rem,3.5vw,46px)", lineHeight: 1.15 }}>
+              Elevate Security.<br />Simplify Management.<br />Get Started Today.
+            </h2>
+            <p className="font-sans mb-10 max-w-xl mx-auto" style={{ color: "rgba(244,245,241,0.80)", fontSize: "18px", lineHeight: 1.6 }}>
+              Find out how Fortified Technologies can raise your business' security and connectivity.
+            </p>
+            <div className="flex flex-wrap justify-center gap-4">
+              <Link
+                to="/contact-us"
+                className="inline-flex items-center gap-2 px-6 py-3 font-sans font-medium text-sm rounded-[6px] transition-opacity hover:opacity-80"
+                style={{ background: VOLT, color: NAVY }}
+              >
+                Build A Quote <ChevronRight className="w-4 h-4" />
+              </Link>
+              <a
+                href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 font-sans font-medium text-sm rounded-[6px] transition-colors hover:bg-white/10"
+                style={{ border: "1px solid rgba(255,255,255,0.35)", color: "#ffffff" }}
+              >
+                Book a Virtual Call
+              </a>
+            </div>
+          </FadeIn>
+        </div>
+      </section>
+    </Layout>
   );
 }
