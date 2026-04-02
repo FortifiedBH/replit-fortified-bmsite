@@ -404,7 +404,10 @@ export default function Home() {
               <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.60)", fontSize: "14px" }}>
                 Discover the industries supported and how these solutions apply to you.
               </p>
-              <VoltBtn to="/services/proactive-security">Explore Our Services</VoltBtn>
+              <div className="flex flex-wrap gap-3">
+                <VoltBtn to="/services/proactive-security">Explore Our Services &rarr;</VoltBtn>
+                <NavyBtn to="/contact-us">Contact Us &rarr;</NavyBtn>
+              </div>
             </FadeIn>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {[
