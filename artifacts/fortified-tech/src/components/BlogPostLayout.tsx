@@ -3,7 +3,7 @@ import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { Calendar, User, Tag, ChevronRight } from "lucide-react";
+import { Calendar, User, Tag, ArrowRight } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 
 const NAVY = "rgb(0,31,62)";
@@ -124,7 +124,7 @@ export function BlogPostLayout({ title, category, date, author, imageUrl, imageT
               className="inline-flex items-center gap-2 px-6 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
               style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
             >
-              Get In Touch <ChevronRight className="w-4 h-4" />
+              Get In Touch <ArrowRight className="w-4 h-4" />
             </Link>
           </FadeIn>
         </div>

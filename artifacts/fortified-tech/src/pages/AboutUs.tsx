@@ -2,7 +2,7 @@ import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { Check, ChevronRight } from "lucide-react";
+import { Check, ArrowRight } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 
 const NAVY = "rgb(0,31,62)";
@@ -46,7 +46,7 @@ export default function AboutUs() {
               className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
               style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
             >
-              Explore Our Services <ChevronRight className="w-4 h-4" />
+              Explore Our Services <ArrowRight className="w-4 h-4" />
             </Link>
           </FadeIn>
         </div>
@@ -149,7 +149,7 @@ export default function AboutUs() {
               className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
               style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
             >
-              Explore Our Services <ChevronRight className="w-4 h-4" />
+              Explore Our Services <ArrowRight className="w-4 h-4" />
             </Link>
           </FadeIn>
         </div>
@@ -209,7 +209,7 @@ export default function AboutUs() {
               className="inline-flex items-center gap-2 px-6 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
               style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
             >
-              Get In Touch <ChevronRight className="w-4 h-4" />
+              Get In Touch <ArrowRight className="w-4 h-4" />
             </Link>
           </FadeIn>
         </div>

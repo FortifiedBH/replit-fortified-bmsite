@@ -1,7 +1,7 @@
 import { Layout } from "@/components/Layout";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ChevronRight, ArrowLeft, ArrowRight, Star, Check, Layers, Phone, Mail } from "lucide-react";
+import { ArrowLeft, ArrowRight, Star, Check, Layers, Phone, Mail } from "lucide-react";
 import { useState, type SyntheticEvent } from "react";
 import { useSEO } from "@/hooks/useSEO";
 
@@ -276,7 +276,7 @@ export default function Home() {
                       style={{ background: "rgb(0,31,62)", color: "#ffffff", borderRadius: "2px" }}
                     >
                       <span>Learn More</span>
-                      <ChevronRight className="w-4 h-4" />
+                      <ArrowRight className="w-4 h-4" />
                     </Link>
                   </div>
                 </div>

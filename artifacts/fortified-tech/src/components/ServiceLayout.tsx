@@ -2,7 +2,7 @@ import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ChevronRight, Check } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 import { useState, type SyntheticEvent } from "react";
 
@@ -71,7 +71,7 @@ export function ServiceLayout({
                 className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
                 style={{ background: NAVY, color: STEEL, borderRadius: "6px" }}
               >
-                Speak to an Expert <ChevronRight className="w-4 h-4" />
+                Speak to an Expert <ArrowRight className="w-4 h-4" />
               </Link>
             </FadeIn>
 
@@ -162,7 +162,7 @@ export function ServiceLayout({
                     className="mt-5 inline-flex items-center gap-1 font-sans text-xs font-medium transition-colors hover:opacity-80"
                     style={{ color: NAVY }}
                   >
-                    Discover Now <ChevronRight className="w-3.5 h-3.5" />
+                    Discover Now <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>
               </FadeIn>
@@ -192,7 +192,7 @@ export function ServiceLayout({
                 className="inline-flex items-center gap-2 px-6 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
                 style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
               >
-                Build A Quote <ChevronRight className="w-4 h-4" />
+                Build A Quote <ArrowRight className="w-4 h-4" />
               </Link>
               <a
                 href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/"

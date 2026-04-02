@@ -2,7 +2,7 @@ import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { BookOpen, HelpCircle, Users, ChevronRight } from "lucide-react";
+import { BookOpen, HelpCircle, Users, ArrowRight } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 
 const NAVY = "rgb(0,31,62)";
@@ -83,7 +83,7 @@ export default function Resources() {
                       className="inline-flex items-center justify-center gap-1 font-sans text-xs font-medium"
                       style={{ color: NAVY }}
                     >
-                      {r.cta} <ChevronRight className="w-3.5 h-3.5" />
+                      {r.cta} <ArrowRight className="w-3.5 h-3.5" />
                     </span>
                   </div>
                 </Link>

@@ -2,7 +2,7 @@ import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { Check, ChevronRight, Youtube } from "lucide-react";
+import { Check, ArrowRight, Youtube } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 
 const NAVY = "#001F3E";
@@ -116,7 +116,7 @@ export default function ProactiveSecurity() {
                 className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80 rounded-[6px]"
                 style={{ background: VOLT, color: NAVY }}
               >
-                Connect With Us Now <ChevronRight className="w-4 h-4" />
+                Connect With Us Now <ArrowRight className="w-4 h-4" />
               </Link>
             </FadeIn>
             <FadeIn delay={0.15}>
@@ -254,7 +254,7 @@ export default function ProactiveSecurity() {
                 className="inline-flex items-center gap-2 px-6 py-3 font-sans font-medium text-sm rounded-[6px] transition-opacity hover:opacity-80"
                 style={{ background: VOLT, color: NAVY }}
               >
-                Build A Quote <ChevronRight className="w-4 h-4" />
+                Build A Quote <ArrowRight className="w-4 h-4" />
               </Link>
               <a
                 href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/"

@@ -2,7 +2,7 @@ import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ChevronRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 
 const NAVY = "rgb(0,31,62)";
@@ -114,7 +114,7 @@ export default function OurPartners() {
                       className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
                       style={{ background: NAVY, color: STEEL, borderRadius: "6px" }}
                     >
-                      Contact Us <ChevronRight className="w-4 h-4" />
+                      Contact Us <ArrowRight className="w-4 h-4" />
                     </Link>
                   </div>
                 </div>

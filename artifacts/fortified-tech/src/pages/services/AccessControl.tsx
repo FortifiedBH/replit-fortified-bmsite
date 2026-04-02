@@ -2,7 +2,7 @@ import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ChevronRight, Check } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 
 const NAVY = "#001F3E";
@@ -154,7 +154,7 @@ export default function AccessControl() {
                   className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80 self-start"
                   style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
                 >
-                  Connect Us Now <ChevronRight className="w-4 h-4" />
+                  Connect Us Now <ArrowRight className="w-4 h-4" />
                 </Link>
               </FadeIn>
             </div>
@@ -275,7 +275,7 @@ export default function AccessControl() {
                     className="mt-5 inline-flex items-center gap-1 font-sans text-xs font-medium transition-opacity hover:opacity-70"
                     style={{ color: NAVY }}
                   >
-                    Discover Now <ChevronRight className="w-3.5 h-3.5" />
+                    Discover Now <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>
               </FadeIn>
@@ -288,14 +288,14 @@ export default function AccessControl() {
               className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
               style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
             >
-              Build A Quote <ChevronRight className="w-4 h-4" />
+              Build A Quote <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
               to="/contact-us"
               className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-colors"
               style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}
             >
-              Connect Us Now <ChevronRight className="w-4 h-4" />
+              Connect Us Now <ArrowRight className="w-4 h-4" />
             </Link>
           </FadeIn>
         </div>
@@ -393,14 +393,14 @@ export default function AccessControl() {
                   className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
                   style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
                 >
-                  Build A Quote <ChevronRight className="w-4 h-4" />
+                  Build A Quote <ArrowRight className="w-4 h-4" />
                 </Link>
                 <Link
                   to="/contact-us"
                   className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-colors"
                   style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}
                 >
-                  Connect Us Now <ChevronRight className="w-4 h-4" />
+                  Connect Us Now <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>
             </FadeIn>

@@ -2,7 +2,7 @@ import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ChevronRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 import { useState, type SyntheticEvent } from "react";
 
@@ -166,7 +166,7 @@ export function CategoryLayout({ activeCategory }: { activeCategory: string }) {
                         className="inline-flex items-center gap-1 font-sans text-xs font-medium transition-colors group-hover:text-[#E0F479]"
                         style={{ color: NAVY }}
                       >
-                        Read Article <ChevronRight className="w-3.5 h-3.5" />
+                        Read Article <ArrowRight className="w-3.5 h-3.5" />
                       </span>
                     </div>
                   </Link>
