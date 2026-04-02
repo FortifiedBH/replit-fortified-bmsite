@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useSEO } from "@/hooks/useSEO";
 import { Layout } from "@/components/Layout";
+import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
@@ -75,6 +76,12 @@ export default function UseCases() {
 
   return (
     <Layout>
+      <PageHeader
+        title="Real-World Applications of Security Expertise"
+        subtitle="Our solutions adapt to a variety of real-world scenarios, providing practical benefits and enhancing operational efficiency across multiple environments."
+        breadcrumbs={[{ label: "Solutions" }, { label: "Real-World Applications of Security Expertise" }]}
+      />
+
       <section className="py-20 bg-white">
         <div className="max-w-[1300px] mx-auto px-6">
           <div className="grid lg:grid-cols-[420px_1fr] gap-16 items-start">
