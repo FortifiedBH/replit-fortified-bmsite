@@ -159,20 +159,20 @@ export default function Home() {
         </div>
       </section>
       {/* ── SECTION 3: 3 FEATURE CARDS ─────────────────────────── */}
-      <section className="pb-12" style={{ background: "rgb(255,255,255)" }}>
+      <section className="pb-12" style={{ background: "rgb(244,245,241)" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { title: "Tailored Solutions for Complex Challenges", body: "Access 7+ integrated systems; from surveillance to air quality, all working together for you.",  cta: "Learn More",  to: "/resources/about-us",         img: IMG.leadership },
-              { title: "Simplified Management Platforms",           body: "Manage everything easily; through a single, intuitive platform.",                                   cta: "Explore Now", to: "/services/proactive-security", img: IMG.proactiveSecurity },
-              { title: "Unmatched Customer Support",                body: "Receive dedicated support with expert guidance focused on your success.",                            cta: "Contact Us",  to: "/contact-us",                 img: IMG.retail },
+              { title: "Tailored Solutions for Complex Challenges", body: "Access 7+ integrated systems; from surveillance to air quality, all working together for you.",  cta: "Learn More",  to: "/resources/about-us",         img: IMG.proactiveSecurity },
+              { title: "Simplified Management Platforms",           body: "Manage everything easily; through a single, intuitive platform.",                                   cta: "Explore Now", to: "/services/proactive-security", img: IMG.retail },
+              { title: "Unmatched Customer Support",                body: "Receive dedicated support with expert guidance focused on your success.",                            cta: "Contact Us",  to: "/contact-us",                 img: IMG.officeLifestyle },
             ].map((card, i) => (
               <FadeIn key={i} delay={i * 0.1}>
                 <Link
                   to={card.to}
                   className="group flex flex-col h-full transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
                   style={{
-                    background: "rgb(255,255,255)",
+                    background: "rgb(244,245,241)",
                     border: "1px solid rgba(0,0,0,0.10)",
                     borderRadius: "4px",
                     overflow: "hidden",
@@ -188,19 +188,19 @@ export default function Home() {
                   </div>
                   {/* Content */}
                   <div className="p-6 flex flex-col flex-1">
-                    <h3
-                      className="font-display uppercase mb-3 transition-colors duration-200 group-hover:text-[#001F3E]"
-                      style={{ color: "rgb(0,31,62)", fontSize: "20px", lineHeight: 1.2, fontWeight: 700 }}
+                    <p
+                      className="font-sans font-bold mb-3"
+                      style={{ color: "rgb(0,31,62)", fontSize: "18px", lineHeight: 1.25 }}
                     >
                       {card.title}
-                    </h3>
+                    </p>
                     <p className="font-sans text-sm mb-6 flex-1" style={{ color: "rgba(0,0,0,0.60)", lineHeight: 1.6 }}>
                       {card.body}
                     </p>
                     {/* Arrow button */}
                     <div
                       className="flex items-center justify-between px-4 py-3 transition-colors duration-200 group-hover:bg-[#001F3E] group-hover:border-[#001F3E]"
-                      style={{ border: "1px solid rgba(0,0,0,0.12)", borderRadius: "4px", background: "rgb(255,255,255)" }}
+                      style={{ border: "1px solid rgba(0,0,0,0.12)", borderRadius: "4px", background: "rgb(244,245,241)" }}
                     >
                       <span
                         className="font-sans text-sm transition-colors duration-200 group-hover:text-[#E0F479]"
@@ -208,10 +208,12 @@ export default function Home() {
                       >
                         {card.cta}
                       </span>
-                      <ChevronRight
-                        className="w-4 h-4 transition-all duration-200 group-hover:translate-x-1 group-hover:text-[#E0F479]"
+                      <span
+                        className="text-base leading-none transition-colors duration-200 group-hover:text-[#E0F479]"
                         style={{ color: "rgb(0,31,62)" }}
-                      />
+                      >
+                        →
+                      </span>
                     </div>
                   </div>
                 </Link>
