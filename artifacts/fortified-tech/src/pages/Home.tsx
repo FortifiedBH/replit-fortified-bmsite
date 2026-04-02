@@ -165,7 +165,7 @@ export default function Home() {
             {[
               { title: "Tailored Solutions for Complex Challenges", body: "Access 7+ integrated systems; from surveillance to air quality, all working together for you.",  cta: "Learn More",  to: "/resources/about-us",         img: IMG.proactiveSecurity },
               { title: "Simplified Management Platforms",           body: "Manage everything easily; through a single, intuitive platform.",                                   cta: "Explore Now", to: "/services/proactive-security", img: IMG.retail },
-              { title: "Unmatched Customer Support",                body: "Receive dedicated support with expert guidance focused on your success.",                            cta: "Contact Us",  to: "/contact-us",                 img: IMG.officeLifestyle },
+              { title: "Unmatched Customer Support",                body: "Receive dedicated support with expert guidance focused on your success.",                            cta: "Contact Us",  to: "/contact-us",                 img: "https://fortified-tech.com/wp-content/uploads/2025/11/230606_SydneyOffice_Still005_R1.jpg" },
             ].map((card, i) => (
               <FadeIn key={i} delay={i * 0.1}>
                 <Link
