@@ -45,24 +45,18 @@ const useCases = [
 const stories = [
   {
     tab: "Streamlining Corporate Security",
-    metric: "30%",
-    metricSub: "within 6 months",
-    metricLabel: "reduce security incidents",
-    desc: "A financial firm implemented our Video Security and Access Control systems, reducing security incidents by 30% within six months.",
+    desc: "A financial firm implemented our **Video Security** and **Access Control** systems, reducing security incidents by 30% within six months.",
+    image: "/images/office-lifestyle-2.jpg",
   },
   {
     tab: "Ensuring Safety in Schools",
-    metric: "Faster",
-    metricSub: "emergency response",
-    metricLabel: "improving safety protocols",
-    desc: "Our Intercom and Alarm Systems helped a school district achieve faster emergency response times, improving safety protocols and staff readiness.",
+    desc: "Our **Intercom** and **Alarm Systems** helped a school district achieve faster emergency response times, improving safety protocols and staff readiness.",
+    image: "/images/education.jpg",
   },
   {
     tab: "Logistics Operations",
-    metric: "Zero",
-    metricSub: "downtime",
-    metricLabel: "avoid internet outages",
-    desc: "A logistics company utilized our LTE Connectivity Solutions, ensuring zero downtime during critical operations despite internet outages.",
+    desc: "A logistics company utilized our **LTE Connectivity Solutions**, ensuring zero downtime during critical operations despite internet outages.",
+    image: "/images/warehouse.jpg",
   },
 ];
 
@@ -159,21 +153,35 @@ export default function UseCases() {
         </div>
       </section>
 
-      <section className="py-24" style={{ backgroundColor: STEEL }}>
-        <div className="max-w-[1300px] mx-auto px-6">
-          <FadeIn className="mb-3">
-            <h2 className="font-display uppercase mb-8" style={{ color: NAVY, fontSize: "clamp(1.4rem,2.4vw,32px)" }}>
-              Success Stories
-            </h2>
-            <div className="flex flex-wrap gap-2 border-b" style={{ borderColor: "rgba(0,0,0,0.12)" }}>
+      <section>
+        <div
+          className="w-full py-14 flex items-center justify-center"
+          style={{
+            backgroundImage: `linear-gradient(rgba(0,31,62,0.82), rgba(0,31,62,0.82)), url(/images/pattern-bg.png)`,
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+          }}
+        >
+          <h2
+            className="font-display uppercase tracking-widest text-center"
+            style={{ color: "#ffffff", fontSize: "clamp(1.6rem,3vw,40px)", letterSpacing: "0.12em" }}
+          >
+            Success Stories
+          </h2>
+        </div>
+
+        <div style={{ backgroundColor: STEEL }}>
+          <div className="max-w-[1300px] mx-auto px-6">
+            <div className="flex border-b pt-6" style={{ borderColor: "rgba(0,0,0,0.12)" }}>
               {stories.map((s, i) => (
                 <button
                   key={i}
                   onClick={() => setActiveStory(i)}
-                  className="font-display text-xs uppercase tracking-wider pb-3 px-1 border-b-2 transition-colors"
+                  className="font-sans text-sm pb-4 px-6 border-b-2 transition-all"
                   style={{
                     borderBottomColor: activeStory === i ? NAVY : "transparent",
                     color: activeStory === i ? NAVY : "rgba(0,0,0,0.45)",
+                    fontWeight: activeStory === i ? 700 : 400,
                     marginBottom: "-1px",
                   }}
                 >
@@ -181,32 +189,41 @@ export default function UseCases() {
                 </button>
               ))}
             </div>
-          </FadeIn>
 
-          <FadeIn key={activeStory} delay={0.05}>
-            <div className="grid md:grid-cols-2 gap-12 items-center pt-10">
-              <div className="flex flex-col items-start gap-4">
-                <img src={BRAND_ICON} alt="Fortified Technologies" className="h-14 w-14" />
-                <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.60)" }}>
-                  {stories[activeStory].desc}
-                </p>
-                <Button asChild>
-                  <Link to="/contact-us">Connect Us Now</Link>
-                </Button>
-              </div>
-              <div className="flex flex-col items-start gap-1">
-                <span className="font-display" style={{ color: NAVY, fontSize: "clamp(3rem,6vw,72px)", lineHeight: 1 }}>
-                  {stories[activeStory].metric}
-                </span>
-                <span className="font-sans text-sm mt-1" style={{ color: "rgba(0,0,0,0.50)" }}>
-                  {stories[activeStory].metricSub}
-                </span>
-                <div className="mt-4 px-4 py-2 font-sans font-semibold text-xs uppercase tracking-wider" style={{ backgroundColor: VOLT, color: NAVY, borderRadius: "4px" }}>
-                  {stories[activeStory].metricLabel}
+            <FadeIn key={activeStory} delay={0.05}>
+              <div className="grid lg:grid-cols-2 gap-16 items-center py-14">
+                <div>
+                  <p className="font-sans text-base leading-relaxed" style={{ color: "rgba(0,0,0,0.70)" }}>
+                    {stories[activeStory].desc.split(/\*\*(.+?)\*\*/).map((part, j) =>
+                      j % 2 === 1
+                        ? <strong key={j} style={{ color: NAVY }}>{part}</strong>
+                        : part
+                    )}
+                  </p>
+                </div>
+                <div className="relative">
+                  <img
+                    src={stories[activeStory].image}
+                    alt={stories[activeStory].tab}
+                    className="w-full object-cover rounded-sm"
+                    style={{ height: "340px" }}
+                  />
+                  <div
+                    className="absolute top-4 left-4 flex items-center justify-center rounded-full"
+                    style={{ width: "48px", height: "48px", backgroundColor: VOLT }}
+                  >
+                    <img src={BRAND_ICON} alt="Fortified" className="w-7 h-7 object-contain" />
+                  </div>
+                  <div
+                    className="absolute bottom-4 right-4 px-4 py-2 font-sans font-bold text-xs uppercase tracking-wider"
+                    style={{ backgroundColor: VOLT, color: NAVY, borderRadius: "3px" }}
+                  >
+                    Learn More →
+                  </div>
                 </div>
               </div>
-            </div>
-          </FadeIn>
+            </FadeIn>
+          </div>
         </div>
       </section>
 
