@@ -14,31 +14,31 @@ const industries = [
     name: "Corporate Offices",
     badge: "Industries",
     desc: "Improve workplace safety, simplify visitor flow, and strengthen connectivity so your teams stay productive and your standards stay consistent.",
-    image: "/images/office-lifestyle.jpg",
+    image: "https://fortified-tech.com/wp-content/uploads/2025/11/210128_Dome_GolfClub_AdobeStock_145249803_R1.jpg",
   },
   {
     name: "Healthcare Facilities",
     badge: "Industries",
     desc: "Maintain a secure, compliant environment using connected video, access control, and air quality monitoring that supports patient care and protects staff and visitors.",
-    image: "/images/engineers-working.jpg",
+    image: "https://fortified-tech.com/wp-content/uploads/2025/11/201201_Dome_MentalHealthInSitu02_R1.jpg",
   },
   {
     name: "Educational Institutions",
     badge: "Industries",
     desc: "Create a safer, more connected campus with smart security tools like site-wide surveillance, emergency communication, and reliable network infrastructure.",
-    image: "/images/cpted.jpg",
+    image: "https://fortified-tech.com/wp-content/uploads/2025/11/210216_Dome_Education02comp.jpg",
   },
   {
     name: "Retail & Commercial Spaces",
     badge: "Industries",
     desc: "Protect your spaces, understand traffic patterns, and improve operations with integrated security and workplace management that helps you respond faster and run smoother.",
-    image: "/images/gallery-1.jpg",
+    image: "https://fortified-tech.com/wp-content/uploads/2025/11/210205_CM41E_Restaurant-WH_A7301379-Edit_R2.jpg",
   },
   {
     name: "Nonprofits & Community Organizations",
     badge: "Industries",
     desc: "Protect your people and spaces while using resources wisely. Affordable, scalable solutions help you stay secure without losing focus on your mission.",
-    image: "/images/leadership.jpg",
+    image: "https://fortified-tech.com/wp-content/uploads/2025/11/201201_Dome_MentalHealthInSitu01_R1.jpg",
   },
 ];
 
