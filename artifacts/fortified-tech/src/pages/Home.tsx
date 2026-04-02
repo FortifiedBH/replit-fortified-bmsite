@@ -671,26 +671,26 @@ export default function Home() {
               {/* Contact info cards */}
               <div className="grid grid-cols-2 gap-3">
                 <a
-                  href="tel:13034138684"
+                  href="tel:18448524299"
                   className="relative flex flex-col items-center gap-2 py-5 px-4 rounded-lg transition-colors hover:bg-gray-50 group"
                   style={{ border: "1px solid rgba(0,31,62,0.12)" }}
                 >
                   <Phone className="w-5 h-5 mb-1" style={{ color: "#001F3E" }} />
                   <span className="font-sans font-bold text-xs" style={{ color: "#001F3E" }}>Call Us:</span>
-                  <span className="font-sans text-sm" style={{ color: "#374151" }}>(303) 413-8684</span>
+                  <span className="font-sans text-sm" style={{ color: "#374151" }}>1 (844) 852-4299</span>
                   <ArrowRight
                     className="absolute top-4 right-4 w-4 h-4 transition-transform group-hover:translate-x-0.5"
                     style={{ color: "#9CA3AF" }}
                   />
                 </a>
                 <a
-                  href="mailto:info@fortifiedtech.com"
+                  href="mailto:info@fortified-tech.com"
                   className="relative flex flex-col items-center gap-2 py-5 px-4 rounded-lg transition-colors hover:bg-gray-50 group"
                   style={{ border: "1px solid rgba(0,31,62,0.12)" }}
                 >
                   <Mail className="w-5 h-5 mb-1" style={{ color: "#001F3E" }} />
                   <span className="font-sans font-bold text-xs" style={{ color: "#001F3E" }}>Email Us:</span>
-                  <span className="font-sans text-sm break-all" style={{ color: "#374151" }}>info@fortifiedtech.com</span>
+                  <span className="font-sans text-sm break-all" style={{ color: "#374151" }}>info@fortified-tech.com</span>
                   <ArrowRight
                     className="absolute top-4 right-4 w-4 h-4 transition-transform group-hover:translate-x-0.5"
                     style={{ color: "#9CA3AF" }}
