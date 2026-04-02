@@ -291,7 +291,7 @@ export default function Home() {
               >
                 About Us
               </span>
-              <h2 className="font-display uppercase mb-6" style={{ color: "rgb(0,31,62)", fontSize: "56px", lineHeight: 1.05 }}>
+              <h2 className="font-display uppercase mb-6" style={{ color: "rgb(0,31,62)", fontSize: "48px", lineHeight: 1.05 }}>
                 The Fortified Difference
               </h2>
               <p className="font-sans mb-3" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
