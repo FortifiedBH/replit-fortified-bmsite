@@ -126,33 +126,21 @@ export default function Home() {
         <div aria-hidden style={{ position: "absolute", inset: 0, background: "linear-gradient(190deg, rgba(0,31,62,0.07) 15%, #001F3E 85%)", zIndex: 0, pointerEvents: "none" }} />
         <div className="relative z-10 max-w-[1300px] mx-auto px-4 w-full" style={{ marginBottom: "10vh" }}>
           <FadeIn>
-            <div
-              style={{
-                maxWidth: "66%",
-                minWidth: "340px",
-                backdropFilter: "blur(5px)",
-                WebkitBackdropFilter: "blur(5px)",
-                background: "rgba(0,31,62,0.25)",
-                borderRadius: "4px",
-                padding: "2.5rem 2.5rem 2.5rem 0",
-              }}
-            >
+            <div style={{ maxWidth: "66%", minWidth: "340px", padding: "2.5rem 2.5rem 2.5rem 0" }}>
               <h1
-                className="font-display uppercase leading-tight bg-[transparent] text-[#e0f479] border-t-[#e0f479] border-r-[#e0f479] border-b-[#e0f479] border-l-[#e0f479]"
-                style={{ color: "#ffffff", fontSize: "36.64px", marginBottom: "1.25rem" }}
+                className="font-display uppercase leading-tight"
+                style={{ fontSize: "clamp(28px,3.5vw,48px)", marginBottom: "1.25rem", lineHeight: 1.05 }}
               >
-                Secure Your Business with{" "}
-                <span style={{ color: "#E0F479" }}>Seamless</span>{" "}
-                <span style={{ color: "#E0F479" }}>Technology</span>{" "}
-                Integration
+                <span style={{ color: "#ffffff" }}>Secure Your Business With<br /></span>
+                <span style={{ color: "#E0F479" }}>Seamless Technology Integration</span>
               </h1>
-              <p className="font-sans" style={{ color: "rgb(244,245,241)", fontSize: "20px", lineHeight: 1.6, marginBottom: "2rem", maxWidth: "560px" }}>
+              <p className="font-sans font-bold" style={{ color: "rgb(244,245,241)", fontSize: "20px", lineHeight: 1.6, marginBottom: "2rem", maxWidth: "560px" }}>
                 Deliver confidence, security, and reliability where it matters most for you.
               </p>
               <div className="flex flex-wrap gap-3">
-                <VoltBtn to="/services/proactive-security">Explore Our Services</VoltBtn>
-                <VoltBtn to="/contact-us">Request A Quote</VoltBtn>
-                <VoltBtn href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/?ismsaljsauthenabled=true">Book a Virtual Call</VoltBtn>
+                <VoltBtn to="/services/proactive-security">Explore Our Services &rarr;</VoltBtn>
+                <VoltBtn to="/contact-us">Request A Quote &rarr;</VoltBtn>
+                <VoltBtn href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/?ismsaljsauthenabled=true">Book a Virtual Call &rarr;</VoltBtn>
               </div>
             </div>
           </FadeIn>
