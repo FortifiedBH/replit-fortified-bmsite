@@ -8,8 +8,8 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { Button } from "@/components/ui/button";
 import { Check } from "lucide-react";
 
-const BRAND_ICON = "https://fortified-tech.com/wp-content/uploads/2025/11/fortified-technologies_favicon_brandicon_volt-1024x1024.png";
-const CASE_IMAGE = "https://fortified-tech.com/wp-content/uploads/2025/11/201201_Dome_MentalHealthInSitu03_R1.jpg";
+const BRAND_ICON = "/images/brand-icon.png";
+const CASE_IMAGE = "/images/cpted.jpg";
 
 const useCases = [
   {

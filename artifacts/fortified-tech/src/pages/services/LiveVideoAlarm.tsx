@@ -6,7 +6,7 @@ export default function LiveVideoAlarm() {
       title="Live Video Alarm"
       heading="Live Video Alarm"
       tagline="Pair AI triggers with an immediate live agent response and loud speaker talk down to stop threats before an incident can occur."
-      heroImage="https://fortified-tech.com/wp-content/uploads/2025/11/250312_Office-Lifestyle-Photos_7R53501_R1.jpg"
+      heroImage="/images/live-video-alarm.jpg"
       introHeading="Proactive Deterrence. Real-Time Verification."
       introText="The company revolutionizes traditional alarm systems through the next generation of proactive deterrence. Solutions utilize advanced cameras with AI triggers to enable live agent verification via 24/7 monitoring centers, with emergency dispatch coordination."
       benefits={[

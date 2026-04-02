@@ -9,7 +9,7 @@ const NAVY = "rgb(0,31,62)";
 const VOLT = "#E0F479";
 const STEEL = "rgb(244,245,241)";
 
-const AVATAR = "https://fortified-tech.com/wp-content/uploads/2025/12/download-150x150.png";
+const AVATAR = "/images/avatar.png";
 
 const partners = [
   "Kensington Properties", "West Direct Express", "Birch Mountain", "Whitecap Resources",

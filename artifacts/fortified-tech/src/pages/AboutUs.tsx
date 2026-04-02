@@ -9,8 +9,8 @@ const NAVY = "rgb(0,31,62)";
 const VOLT = "#E0F479";
 const STEEL = "rgb(244,245,241)";
 
-const IMG_LEADERSHIP = "https://fortified-tech.com/wp-content/uploads/2025/11/230227_Leadership_VKD00119_R1.jpg";
-const IMG_OFFICE = "https://fortified-tech.com/wp-content/uploads/2025/11/250312_Office-Lifestyle-Photos_7R52463_R1.jpg";
+const IMG_LEADERSHIP = "/images/leadership.jpg";
+const IMG_OFFICE = "/images/office-lifestyle.jpg";
 
 export default function AboutUs() {
   useSEO({

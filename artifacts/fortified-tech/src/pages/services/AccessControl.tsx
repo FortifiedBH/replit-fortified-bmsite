@@ -6,7 +6,7 @@ export default function AccessControl() {
       title="Access Control"
       heading="Access Control"
       tagline="Secure and granularly manage door, gate, and muster point access. Flexible user management from anywhere within seconds."
-      heroImage="https://fortified-tech.com/wp-content/uploads/2025/11/240612_AD34-AppleWallet_0045_03472300_R2.jpg"
+      heroImage="/images/access-control.jpg"
       introHeading="The New Era of Integrated Security Solutions"
       introText="Fortified Technologies integrates advanced access control, delivering solutions from consultation to implementation. The company provides secure, scalable, intelligent access management with teams comprising both technicians and certified locksmiths to convert traditional lock-and-key systems."
       benefits={[

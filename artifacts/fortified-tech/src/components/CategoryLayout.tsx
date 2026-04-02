@@ -36,7 +36,7 @@ const allPosts = [
     date: "Nov 25, 2025",
     excerpt: "Exploring how modern organizations are transforming their security infrastructure with cloud-based platforms.",
     slug: "/the-future-of-cloud-based-security-systems",
-    img: "https://fortified-tech.com/wp-content/uploads/2025/11/230227_Leadership_VKD00119_R1.jpg",
+    img: "/images/leadership.jpg",
   },
   {
     title: "Network Integration Strategies for Distributed Organizations",
@@ -44,7 +44,7 @@ const allPosts = [
     date: "Nov 25, 2025",
     excerpt: "Practical approaches to building resilient and secure communication networks across multiple locations.",
     slug: "/network-integration-strategies-for-distributed-organizations",
-    img: "https://fortified-tech.com/wp-content/uploads/2025/11/250312_Office-Lifestyle-Photos_7R52463_R1.jpg",
+    img: "/images/office-lifestyle.jpg",
   },
   {
     title: "Smart Technology Solutions for Modern Businesses",
@@ -52,7 +52,7 @@ const allPosts = [
     date: "Nov 25, 2025",
     excerpt: "Innovative approaches to technology integration across multiple industries and business types.",
     slug: "/smart-technology-solutions-for-modern-businesses",
-    img: "https://fortified-tech.com/wp-content/uploads/2025/11/230831_Sylvie_Retail_Main.png",
+    img: "/images/retail.png",
   },
 ];
 

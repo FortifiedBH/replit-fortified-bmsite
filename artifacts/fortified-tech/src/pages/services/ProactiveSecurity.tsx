@@ -6,7 +6,7 @@ export default function ProactiveSecurity() {
       title="Proactive Security"
       heading="Security as a Platform (SaaP)"
       tagline="The future of security integrates your alarm, with your cameras and access control. All in one efficient and proactive response to deter threats, and seamlessly take action."
-      heroImage="https://fortified-tech.com/wp-content/uploads/2025/11/250813_Interior_Lobby_Command_Devices_Print_Main0024.png"
+      heroImage="/images/proactive-security.png"
       introHeading="The Future of Physical Security"
       introText="Physical security has evolved rapidly. We see and promote the value in optimizing your security strategy so that all of your services are consolidated on one simple platform. The platform integrates: video surveillance, access control, alerts/incidents, alarms, intercoms, environmental monitoring, and workplace/guest management — all in a unified dashboard."
       benefits={[

@@ -47,35 +47,35 @@ function WhiteBtn({ to, children, className = "" }: { to: string; children: Reac
 }
 
 const IMG = {
-  hero:              "https://fortified-tech.com/wp-content/uploads/2025/11/CY53-E_BBox_In_Situ_BG.png",
-  logo:              "https://fortified-tech.com/wp-content/uploads/2025/11/fortified-technologies_horizontal-icon_volt-navy-1024x154.png",
-  logoSteel:         "https://fortified-tech.com/wp-content/uploads/2025/11/fortified-technologies_horizontal-icon_volt-steel-300x46.png",
-  proactiveSecurity: "https://fortified-tech.com/wp-content/uploads/2025/11/250813_Interior_Lobby_Command_Devices_Print_Main0024.png",
-  accessControl:     "https://fortified-tech.com/wp-content/uploads/2025/11/240612_AD34-AppleWallet_0045_03472300_R2.jpg",
-  intercom:          "https://fortified-tech.com/wp-content/uploads/2025/11/240917_INTERCOM_COMMAND_CALL_UNLOCK0.png",
-  liveVideoAlarm:    "https://fortified-tech.com/wp-content/uploads/2025/11/250312_Office-Lifestyle-Photos_7R53501_R1.jpg",
-  connectivity:      "https://fortified-tech.com/wp-content/uploads/2025/11/250130_Alarms_LTE-Install_DM.jpg",
-  cabling:           "https://fortified-tech.com/wp-content/uploads/2025/11/250423_WAREHOUSE-ATL_7R54402_R1.jpg",
-  cpted:             "https://fortified-tech.com/wp-content/uploads/2025/11/201201_Dome_MentalHealthInSitu03_R1.jpg",
-  airQuality:        "https://fortified-tech.com/wp-content/uploads/2025/11/221025_SV23_meeting_DSC04633_R1-scaled.jpg",
-  guestManagement:   "https://fortified-tech.com/wp-content/uploads/2025/12/210128_Dome_GolfClub_AdobeStock_145249803_R1-min-scaled.jpg",
-  officeLifestyle:   "https://fortified-tech.com/wp-content/uploads/2025/11/250312_Office-Lifestyle-Photos_7R52463_R1.jpg",
-  leadership:        "https://fortified-tech.com/wp-content/uploads/2025/11/230227_Leadership_VKD00119_R1.jpg",
-  retail:            "https://fortified-tech.com/wp-content/uploads/2025/11/230831_Sylvie_Retail_Main.png",
-  avatar:            "https://fortified-tech.com/wp-content/uploads/2025/12/download-150x150.png",
-  brandIcon:         "https://fortified-tech.com/wp-content/uploads/2025/11/fortified-technologies_favicon_brandicon_volt-1024x1024.png",
+  hero:              "/images/hero.png",
+  logo:              "/images/logo-navy.png",
+  logoSteel:         "/images/logo-steel.png",
+  proactiveSecurity: "/images/proactive-security.png",
+  accessControl:     "/images/access-control.jpg",
+  intercom:          "/images/intercom.png",
+  liveVideoAlarm:    "/images/live-video-alarm.jpg",
+  connectivity:      "/images/connectivity.jpg",
+  cabling:           "/images/cabling.jpg",
+  cpted:             "/images/cpted.jpg",
+  airQuality:        "/images/air-quality.jpg",
+  guestManagement:   "/images/guest-management.jpg",
+  officeLifestyle:   "/images/office-lifestyle.jpg",
+  leadership:        "/images/leadership.jpg",
+  retail:            "/images/retail.png",
+  avatar:            "/images/avatar.png",
+  brandIcon:         "/images/brand-icon.png",
   gallery: [
-    "https://fortified-tech.com/wp-content/uploads/2025/12/down-net_http20251223-97-aa86tg.jpg",
-    "https://fortified-tech.com/wp-content/uploads/2025/12/down-net_http20251223-154-hcrr92.jpg",
-    "https://fortified-tech.com/wp-content/uploads/2025/12/down-net_http20251223-3334-rx85o8.jpg",
-    "https://fortified-tech.com/wp-content/uploads/2025/12/down-net_http20251223-18846-n5w2k2.jpg",
-    "https://fortified-tech.com/wp-content/uploads/2025/12/down-net_http20251223-62396-2a7qpo-scaled.jpg",
-    "https://fortified-tech.com/wp-content/uploads/2025/12/down-net_http20251223-64817-d3q57g.jpg",
-    "https://fortified-tech.com/wp-content/uploads/2025/12/down-net_http20251223-26853-ayuqpw-scaled.jpg",
-    "https://fortified-tech.com/wp-content/uploads/2025/12/down-net_http20251223-315-z6fcix-scaled.jpg",
-    "https://fortified-tech.com/wp-content/uploads/2025/12/down-net_http20251223-17024-twq3v7-scaled.jpg",
+    "/images/gallery-1.jpg",
+    "/images/gallery-2.jpg",
+    "/images/gallery-3.jpg",
+    "/images/gallery-4.jpg",
+    "/images/gallery-5.jpg",
+    "/images/gallery-6.jpg",
+    "/images/gallery-7.jpg",
+    "/images/gallery-8.jpg",
+    "/images/gallery-9.jpg",
   ],
-  clientLogos: Array.from({ length: 31 }, (_, i) => `https://fortified-tech.com/wp-content/uploads/2025/12/${i + 1}.png`),
+  clientLogos: Array.from({ length: 31 }, (_, i) => `/images/logos/${i + 1}.png`),
 };
 
 const services = [
@@ -160,9 +160,9 @@ export default function Home() {
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { title: "Tailored Solutions for Complex Challenges", body: "Access 7+ integrated systems; from surveillance to air quality, all working together for you.",  cta: "Learn More",  to: "/resources/about-us",         img: "https://fortified-tech.com/wp-content/uploads/2025/11/Engineers-Working-210715_EngWorking_A7305443_R1.jpg" },
+              { title: "Tailored Solutions for Complex Challenges", body: "Access 7+ integrated systems; from surveillance to air quality, all working together for you.",  cta: "Learn More",  to: "/resources/about-us",         img: "/images/engineers-working.jpg" },
               { title: "Simplified Management Platforms",           body: "Manage everything easily; through a single, intuitive platform.",                                   cta: "Explore Now", to: "/services/proactive-security", img: IMG.retail },
-              { title: "Unmatched Customer Support",                body: "Receive dedicated support with expert guidance focused on your success.",                            cta: "Contact Us",  to: "/contact-us",                 img: "https://fortified-tech.com/wp-content/uploads/2025/11/230606_SydneyOffice_Still005_R1.jpg" },
+              { title: "Unmatched Customer Support",                body: "Receive dedicated support with expert guidance focused on your success.",                            cta: "Contact Us",  to: "/contact-us",                 img: "/images/sydney-office.jpg" },
             ].map((card, i) => (
               <FadeIn key={i} delay={i * 0.1}>
                 <Link

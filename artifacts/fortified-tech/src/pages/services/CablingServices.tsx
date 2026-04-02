@@ -6,7 +6,7 @@ export default function CablingServices() {
       title="Cabling Services"
       heading="Cabling Services"
       tagline="Professional structured low-voltage and fiber cabling built for performance and growth."
-      heroImage="https://fortified-tech.com/wp-content/uploads/2025/11/250423_WAREHOUSE-ATL_7R54402_R1.jpg"
+      heroImage="/images/cabling.jpg"
       introHeading="Structured Infrastructure Foundation"
       introText="For 30 years, Fortified Technologies has specialized in providing exceptional cabling and infrastructure installation. Providing clean, professional, scalable installation with unmatched standards. Our cabling solutions are designed for both data and voice communication."
       benefits={[
