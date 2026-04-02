@@ -1,5 +1,4 @@
 import { Layout } from "@/components/Layout";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHeader } from "@/components/PageHeader";
 import { useSEO } from "@/hooks/useSEO";
 
@@ -31,11 +30,10 @@ export default function PrivacyPolicy() {
 
   return (
     <Layout>
-      <Breadcrumbs items={[{ label: "Privacy Policy" }]} />
-
       <PageHeader
         title="Privacy Policy"
         subtitle="Last updated: April 2, 2026"
+        breadcrumbs={[{ label: "Privacy Policy" }]}
       />
 
       {/* Content */}

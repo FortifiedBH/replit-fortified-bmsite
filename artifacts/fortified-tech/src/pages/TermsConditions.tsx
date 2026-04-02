@@ -1,5 +1,4 @@
 import { Layout } from "@/components/Layout";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHeader } from "@/components/PageHeader";
 import { useSEO } from "@/hooks/useSEO";
 
@@ -31,11 +30,10 @@ export default function TermsConditions() {
 
   return (
     <Layout>
-      <Breadcrumbs items={[{ label: "Terms & Conditions" }]} />
-
       <PageHeader
         title="Terms & Conditions"
         subtitle="Last updated: April 2, 2026"
+        breadcrumbs={[{ label: "Terms & Conditions" }]}
       />
 
       {/* Content */}

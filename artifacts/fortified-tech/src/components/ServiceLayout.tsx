@@ -1,5 +1,4 @@
 import { Layout } from "@/components/Layout";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
@@ -52,9 +51,7 @@ export function ServiceLayout({
 
   return (
     <Layout>
-      <Breadcrumbs items={[{ label: "Services" }, { label: title }]} />
-
-      <PageHeader title={heading} subtitle={tagline} />
+      <PageHeader title={heading} subtitle={tagline} breadcrumbs={[{ label: "Services" }, { label: title }]} />
 
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">

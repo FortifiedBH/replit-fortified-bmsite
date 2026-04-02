@@ -1,5 +1,4 @@
 import { Layout } from "@/components/Layout";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
@@ -52,11 +51,10 @@ export default function Customers() {
 
   return (
     <Layout>
-      <Breadcrumbs items={[{ label: "Customers" }]} />
-
       <PageHeader
         title="What Our Customers Are Saying"
         subtitle="Our clients span various industries, all benefiting from the tailored solutions and exceptional support offered by Fortified Technologies. Below are some testimonials and success stories highlighting our impact:"
+        breadcrumbs={[{ label: "Customers" }]}
       />
 
       <section className="py-20" style={{ background: "#ffffff" }}>

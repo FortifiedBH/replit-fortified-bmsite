@@ -1,5 +1,4 @@
 import { Layout } from "@/components/Layout";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
@@ -51,11 +50,10 @@ export default function Industries() {
 
   return (
     <Layout>
-      <Breadcrumbs items={[{ label: "Solutions" }, { label: "Industries" }]} />
-
       <PageHeader
         title="Industries We Serve"
         subtitle="Fortified Technologies provides tailored security and connectivity solutions for a wide range of industries. Our adaptable approach ensures that businesses of all sizes can benefit from advanced technology, robust security, and streamlined management through our Command Platform."
+        breadcrumbs={[{ label: "Solutions" }, { label: "Industries" }]}
       />
 
       <section className="py-16" style={{ background: STEEL }}>

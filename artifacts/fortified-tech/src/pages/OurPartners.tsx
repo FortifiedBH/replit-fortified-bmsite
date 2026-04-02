@@ -1,5 +1,4 @@
 import { Layout } from "@/components/Layout";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
@@ -38,11 +37,10 @@ export default function OurPartners() {
 
   return (
     <Layout>
-      <Breadcrumbs items={[{ label: "Solutions" }, { label: "Our Partners" }]} />
-
       <PageHeader
         title="Our Partners"
         subtitle="Navigating security and connectivity technology can be complex. That's why we don't expect you to do it alone."
+        breadcrumbs={[{ label: "Solutions" }, { label: "Our Partners" }]}
       />
 
       {/* Partner logos */}

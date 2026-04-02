@@ -1,5 +1,4 @@
 import { Layout } from "@/components/Layout";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
@@ -42,11 +41,10 @@ export default function Resources() {
 
   return (
     <Layout>
-      <Breadcrumbs items={[{ label: "Resources" }]} />
-
       <PageHeader
         title="Resources"
         subtitle="Delivering confidence, security, and reliability where it matters most."
+        breadcrumbs={[{ label: "Resources" }]}
       />
 
       {/* Resource cards */}

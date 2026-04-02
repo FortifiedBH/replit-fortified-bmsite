@@ -1,5 +1,4 @@
 import { Layout } from "@/components/Layout";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { useState, type SyntheticEvent } from "react";
@@ -52,11 +51,10 @@ export default function Gallery() {
 
   return (
     <Layout>
-      <Breadcrumbs items={[{ label: "Gallery" }]} />
-
       <PageHeader
         title="Project Gallery"
         subtitle="A look at installations across industries — from corporate offices and industrial facilities to schools and non-profits."
+        breadcrumbs={[{ label: "Gallery" }]}
       />
 
       {/* Gallery Grid */}

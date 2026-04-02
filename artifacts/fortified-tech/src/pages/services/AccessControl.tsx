@@ -1,5 +1,4 @@
 import { Layout } from "@/components/Layout";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
@@ -105,11 +104,10 @@ export default function AccessControl() {
 
   return (
     <Layout>
-      <Breadcrumbs items={[{ label: "Services" }, { label: "Access Control" }]} />
-
       <PageHeader
         title="Access Control"
         subtitle="Secure and granularly manage door, gate, and muster point access. Flexible user management from anywhere within seconds."
+        breadcrumbs={[{ label: "Services" }, { label: "Access Control" }]}
       />
 
       <section className="py-0" style={{ background: "#ffffff" }}>

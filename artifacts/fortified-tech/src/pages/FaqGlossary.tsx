@@ -1,5 +1,4 @@
 import { Layout } from "@/components/Layout";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -33,11 +32,10 @@ export default function FaqGlossary() {
 
   return (
     <Layout>
-      <Breadcrumbs items={[{ label: "Resources" }, { label: "FAQ & Glossary" }]} />
-
       <PageHeader
         title="FAQ & Glossary"
         subtitle="Clear answers for technology professionals seeking precise information about security and connectivity solutions."
+        breadcrumbs={[{ label: "Resources" }, { label: "FAQ & Glossary" }]}
       />
 
       {/* FAQ */}

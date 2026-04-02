@@ -1,5 +1,4 @@
 import { Layout } from "@/components/Layout";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
@@ -21,11 +20,10 @@ export default function AboutUs() {
 
   return (
     <Layout>
-      <Breadcrumbs items={[{ label: "About Us" }]} />
-
       <PageHeader
         title="About Us"
         subtitle="Three decades of unwavering commitment to technological excellence. We solve complex challenges with precision and clarity."
+        breadcrumbs={[{ label: "About Us" }]}
       />
 
       <section className="py-14" style={{ background: "#ffffff" }}>
