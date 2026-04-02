@@ -138,7 +138,7 @@ export default function Home() {
               }}
             >
               <h1
-                className="font-display uppercase leading-tight bg-[transparent] text-[#e0f479] border-t-[#ffffff] border-r-[#ffffff] border-b-[#ffffff] border-l-[#ffffff]"
+                className="font-display uppercase leading-tight bg-[transparent] text-[#e0f479] border-t-[#e0f479] border-r-[#e0f479] border-b-[#e0f479] border-l-[#e0f479]"
                 style={{ color: "#ffffff", fontSize: "36.64px", marginBottom: "1.25rem" }}
               >
                 Secure Your Business with{" "}
