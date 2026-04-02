@@ -459,13 +459,19 @@ export default function Home() {
       <section className="pt-20 pb-8" style={{ background: "rgb(255,255,255)" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn>
-            <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.75)" }}>Our Services</p>
-            <h2 className="font-display uppercase mb-4" style={{ color: "rgb(0,31,62)", fontSize: "clamp(1.8rem,3vw,46px)", lineHeight: 1.1 }}>
-              Trusted by Businesses, Proven by Results.
-            </h2>
-            <p className="font-sans" style={{ color: "rgba(0,0,0,0.75)", fontSize: "18px", maxWidth: "760px", lineHeight: 1.6 }}>
-              Our value is in bridging the gap between powerful technologies and real-world application. Discover comprehensive technology integration for modern businesses:
-            </p>
+            <div className="grid lg:grid-cols-2 gap-10 items-start">
+              <div>
+                <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.75)" }}>Our Services</p>
+                <h2 className="font-display uppercase" style={{ color: "rgb(0,31,62)", fontSize: "clamp(1.8rem,3vw,46px)", lineHeight: 1.1 }}>
+                  Trusted by Businesses, Proven by Results.
+                </h2>
+              </div>
+              <div className="flex items-center lg:pt-8">
+                <p className="font-sans" style={{ color: "rgba(0,0,0,0.75)", fontSize: "18px", lineHeight: 1.6 }}>
+                  Our value is in bridging the gap between powerful technologies and real-world application. Discover comprehensive technology integration for modern businesses:
+                </p>
+              </div>
+            </div>
           </FadeIn>
         </div>
       </section>
