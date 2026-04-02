@@ -17,7 +17,7 @@ function Img({ src, alt, className, lazy = true, ...rest }: React.ImgHTMLAttribu
 }
 
 function VoltBtn({ href, to, children, className = "" }: { href?: string; to?: string; children: React.ReactNode; className?: string }) {
-  const base = `inline-flex items-center justify-center px-5 py-3 rounded-[6px] font-[Outfit,sans-serif] font-[500] text-[14px] transition-colors cursor-pointer bg-[#E0F479] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F4F5F1] ${className}`;
+  const base = `inline-flex items-center justify-center px-5 py-3 rounded-[6px] font-[Outfit,sans-serif] font-[500] text-[14px] transition-colors cursor-pointer bg-[#C8F8A9] text-[#0F3D3A] hover:bg-[#0F3D3A] hover:text-[#F2F5F1] ${className}`;
   if (to) return <Link to={to} className={base}>{children}</Link>;
   return <a href={href} target="_blank" rel="noreferrer" className={base}>{children}</a>;
 }
@@ -125,10 +125,10 @@ export default function Home() {
           position: "relative",
         }}
       >
-        <div aria-hidden style={{ position: "absolute", inset: 0, background: "linear-gradient(190deg, rgba(0,31,62,0.07) 15%, #001F3E 85%)", backdropFilter: "blur(5px)", WebkitBackdropFilter: "blur(5px)", zIndex: 0, pointerEvents: "none" }} />
+        <div aria-hidden style={{ position: "absolute", inset: 0, background: "linear-gradient(190deg, rgba(0,31,62,0.07) 15%, #001F3E 85%)", zIndex: 0, pointerEvents: "none" }} />
         <div className="relative z-10 max-w-[1300px] mx-auto px-4 w-full" style={{ marginBottom: "10vh" }}>
           <FadeIn>
-            <div style={{ maxWidth: "66%", minWidth: "340px", padding: "2.5rem 2.5rem 2.5rem 0" }}>
+            <div style={{ maxWidth: "66%", minWidth: "340px", padding: "2.5rem 2.5rem 2.5rem 0", backdropFilter: "blur(5px)", WebkitBackdropFilter: "blur(5px)" }}>
               <h1
                 className="font-display uppercase leading-tight"
                 style={{ fontSize: "clamp(22px,2.8vw,38px)", marginBottom: "1.25rem", lineHeight: 1.05 }}

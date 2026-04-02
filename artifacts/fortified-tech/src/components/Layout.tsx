@@ -7,8 +7,8 @@ import { NewsletterBar } from "./NewsletterBar";
 import { cn } from "@/lib/utils";
 import { motion, AnimatePresence } from "framer-motion";
 
-const LOGO_NAVY  = "/images/logo-navy.png";
-const LOGO_STEEL = "/images/logo-steel.png";
+const LOGO_NAVY  = "https://fortified-tech.com/wp-content/uploads/2025/11/fortified-technologies_horizontal-icon_volt-navy-1024x154.png";
+const LOGO_STEEL = "https://fortified-tech.com/wp-content/uploads/2025/11/fortified-technologies_horizontal-icon_volt-steel-300x46.png";
 
 const NAV_LINKS = [
   {

@@ -3,13 +3,14 @@ import { Slot } from "@radix-ui/react-slot";
 import { cn } from "@/lib/utils";
 
 const variantStyles = {
-  primary: "bg-[#E0F479] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F4F5F1]",
-  accent:  "bg-[#001F3E] text-[#F4F5F1] hover:bg-[#E0F479] hover:text-[#001F3E]",
+  primary: "bg-[#C8F8A9] text-[#0F3D3A] hover:bg-[#0F3D3A] hover:text-[#F2F5F1]",
+  accent:  "bg-[#0F3D3A] text-[#F2F5F1] hover:bg-[#C8F8A9] hover:text-[#0F3D3A]",
   outline: "bg-[#F4F5F1] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F4F5F1]",
   ghost:   "bg-[#F4F5F1] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F4F5F1]",
-  default: "bg-[#E0F479] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F4F5F1]",
+  default: "bg-[#C8F8A9] text-[#0F3D3A] hover:bg-[#0F3D3A] hover:text-[#F2F5F1]",
   white:   "bg-[#F4F5F1] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F4F5F1]",
   mint:    "bg-[#C8F8A9] text-[#0F3D3A] hover:bg-[#0F3D3A] hover:text-[#F2F5F1]",
+  volt:    "bg-[#E0F479] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F4F5F1]",
 };
 
 const sizeStyles = {
