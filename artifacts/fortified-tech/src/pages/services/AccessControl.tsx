@@ -164,56 +164,53 @@ export default function AccessControl() {
 
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn className="mb-10">
-            <span
-              className="inline-block font-sans text-xs mb-4 px-3 py-1 border"
-              style={{ color: "rgba(0,31,62,0.60)", borderColor: "rgba(0,31,62,0.20)", borderRadius: "2px" }}
-            >
-              What We Do
-            </span>
-            <h2
-              className="font-display uppercase mb-4"
-              style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}
-            >
-              What is Advanced Access Control?
-            </h2>
-            <p className="font-sans max-w-3xl" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
-              Advanced Access Control simplifies facility access with easy-to-deploy devices and
-              cloud-based management, creating a system that is secure, scalable, and simple.
-              Here's why businesses trust Fortified for their access control needs:
-            </p>
-          </FadeIn>
+          <div className="grid lg:grid-cols-2 gap-16 items-start">
+            <FadeIn>
+              <span
+                className="inline-block font-sans text-xs mb-4 px-3 py-1 border"
+                style={{ color: "rgba(0,31,62,0.60)", borderColor: "rgba(0,31,62,0.20)", borderRadius: "2px" }}
+              >
+                What We Do
+              </span>
+              <h2
+                className="font-display uppercase mb-5"
+                style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}
+              >
+                What is Advanced Access Control?
+              </h2>
+              <p className="font-sans mb-6" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
+                Advanced Access Control simplifies facility access with easy-to-deploy devices and
+                cloud-based management, creating a system that is secure, scalable, and simple.
+                Here's why businesses trust Fortified for their access control needs:
+              </p>
+              <ul className="flex flex-col gap-3 mb-8">
+                {BENEFITS.map((b, i) => (
+                  <li key={i} className="flex gap-2 font-sans text-sm" style={{ color: "rgba(0,0,0,0.75)", lineHeight: 1.65 }}>
+                    <span className="mt-1.5 flex-shrink-0 w-1.5 h-1.5 rounded-full" style={{ background: NAVY }} />
+                    <span>
+                      <strong className="font-semibold" style={{ color: NAVY }}>{b.title}</strong>
+                      {" – "}
+                      {b.text}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <p className="font-sans" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
+                Each camera integrates seamlessly with the cloud-based platform, ensuring{" "}
+                <strong style={{ color: NAVY }}>real-time monitoring, AI-powered analytics, and secure data storage</strong>.
+                Enhanced software development layered over high-powered hardware make these solutions the most sought after solution in the market today.
+              </p>
+            </FadeIn>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {BENEFITS.map((b, i) => (
-              <FadeIn key={i} delay={i * 0.07}>
-                <div
-                  className="p-6 h-full"
-                  style={{
-                    background: STEEL,
-                    border: "1px solid rgba(0,0,0,0.07)",
-                    borderRadius: "4px",
-                  }}
-                >
-                  <div
-                    className="w-8 h-8 flex items-center justify-center mb-4"
-                    style={{ background: VOLT, borderRadius: "4px" }}
-                  >
-                    <Check className="w-4 h-4" style={{ color: NAVY }} />
-                  </div>
-                  <p
-                    className="font-sans text-sm leading-relaxed"
-                    style={{ color: "rgba(0,0,0,0.75)" }}
-                  >
-                    <strong className="font-semibold" style={{ color: NAVY }}>
-                      {b.title}
-                    </strong>
-                    {" – "}
-                    {b.text}
-                  </p>
-                </div>
-              </FadeIn>
-            ))}
+            <FadeIn delay={0.15}>
+              <img
+                src="/images/access-control.jpg"
+                alt="Smart door reader access control"
+                className="w-full rounded-lg object-cover"
+                style={{ maxHeight: "600px" }}
+                loading="lazy"
+              />
+            </FadeIn>
           </div>
         </div>
       </section>
