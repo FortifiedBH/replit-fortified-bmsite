@@ -46,7 +46,6 @@ const NAV_LINKS = [
 ];
 
 function Header() {
-  const [isScrolled, setIsScrolled] = useState(false);
   const [hidden, setHidden] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const lastScrollY = useRef(0);
@@ -55,7 +54,6 @@ function Header() {
   useEffect(() => {
     const handleScroll = () => {
       const currentY = window.scrollY;
-      setIsScrolled(currentY > 10);
       if (currentY < 10) {
         setHidden(false);
       } else if (currentY > lastScrollY.current + 6) {
@@ -84,12 +82,12 @@ function Header() {
       <header
         style={{
           height: "70px",
-          backgroundColor: isScrolled ? "#001F3ECC" : "transparent",
-          backdropFilter: isScrolled ? "blur(40px)" : "none",
-          WebkitBackdropFilter: isScrolled ? "blur(40px)" : "none",
-          borderBottom: isScrolled ? "1px solid rgba(255,255,255,0.15)" : "1px solid rgba(0,0,0,0.06)",
+          backgroundColor: "transparent",
+          backdropFilter: "none",
+          WebkitBackdropFilter: "none",
+          borderBottom: "1px solid rgba(0,0,0,0.06)",
           transform: hidden ? "translateY(-100%)" : "translateY(0)",
-          transition: "background-color 0.35s ease, border-color 0.35s ease, transform 0.35s ease",
+          transition: "transform 0.35s ease",
         }}
         className="fixed top-0 w-full z-50"
       >
@@ -108,7 +106,7 @@ function Header() {
             {NAV_LINKS.map((nav) => (
               <div key={nav.name} className="relative group">
                 <button
-                  style={{ color: isScrolled ? "rgba(255,255,255,0.90)" : "rgba(0,0,0,0.80)" }}
+                  style={{ color: "rgba(255,255,255,0.90)" }}
                   className="flex items-center gap-1 font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 hover:opacity-100 transition-all"
                   aria-expanded="false"
                 >
@@ -130,7 +128,7 @@ function Header() {
             ))}
             <Link
               to="/contact-us"
-              style={{ color: isScrolled ? "rgba(255,255,255,0.90)" : "rgba(0,0,0,0.80)" }}
+              style={{ color: "rgba(255,255,255,0.90)" }}
               className="font-sans font-medium text-xs tracking-widest uppercase px-3 py-6 hover:opacity-100 transition-all"
             >
               Contact
@@ -140,7 +138,7 @@ function Header() {
           <div className="hidden lg:flex items-center gap-5">
             <a
               href="tel:18448524299"
-              style={{ color: isScrolled ? "rgba(255,255,255,0.85)" : "rgba(0,0,0,0.70)" }}
+              style={{ color: "rgba(255,255,255,0.85)" }}
               className="flex items-center gap-2 font-sans font-medium text-xs tracking-widest uppercase hover:opacity-100 transition-all"
             >
               <Phone className="w-3.5 h-3.5" aria-hidden="true" /> 1 (844) 852-4299
@@ -153,7 +151,7 @@ function Header() {
           </div>
 
           <button
-            style={{ color: isScrolled ? "white" : "#001F3E" }}
+            style={{ color: "white" }}
             className="lg:hidden p-3"
             onClick={() => setMobileOpen(true)}
             aria-label="Open navigation menu"
