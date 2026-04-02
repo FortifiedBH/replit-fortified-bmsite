@@ -56,7 +56,7 @@ export function ServiceLayout({
       {/* ── HERO ─────────────────────────────────────────────────── */}
       <section
         style={{
-          minHeight: "520px",
+          minHeight: "calc(100vh - 70px)",
           background: NAVY,
           position: "relative",
           display: "flex",
@@ -82,6 +82,8 @@ export function ServiceLayout({
             position: "absolute",
             inset: 0,
             background: `linear-gradient(180deg, rgba(0,31,62,0.2) 0%, rgba(0,31,62,0.92) 80%)`,
+            backdropFilter: "blur(5px)",
+            WebkitBackdropFilter: "blur(5px)",
           }}
         />
         <div className="relative z-10 max-w-[1300px] mx-auto px-4 w-full" style={{ paddingBottom: "4rem" }}>

@@ -115,7 +115,7 @@ export default function Home() {
       {/* ── SECTION 1: HERO ─────────────────────────────────────── */}
       <section
         style={{
-          minHeight: "830px",
+          minHeight: "calc(100vh - 70px)",
           backgroundImage: `url(${IMG.hero})`,
           backgroundSize: "cover",
           backgroundPosition: "center top",
@@ -125,7 +125,7 @@ export default function Home() {
           position: "relative",
         }}
       >
-        <div aria-hidden style={{ position: "absolute", inset: 0, background: "linear-gradient(190deg, rgba(0,31,62,0.07) 15%, #001F3E 85%)", zIndex: 0, pointerEvents: "none" }} />
+        <div aria-hidden style={{ position: "absolute", inset: 0, background: "linear-gradient(190deg, rgba(0,31,62,0.07) 15%, #001F3E 85%)", backdropFilter: "blur(5px)", WebkitBackdropFilter: "blur(5px)", zIndex: 0, pointerEvents: "none" }} />
         <div className="relative z-10 max-w-[1300px] mx-auto px-4 w-full" style={{ marginBottom: "10vh" }}>
           <FadeIn>
             <div style={{ maxWidth: "66%", minWidth: "340px", padding: "2.5rem 2.5rem 2.5rem 0" }}>
