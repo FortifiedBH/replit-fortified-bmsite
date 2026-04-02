@@ -16,7 +16,7 @@ interface PageHeaderProps {
 
 export function PageHeader({ title, subtitle, breadcrumbs }: PageHeaderProps) {
   return (
-    <section style={{ background: STEEL }}>
+    <section style={{ background: STEEL, paddingTop: "100px" }}>
       {breadcrumbs && (
         <div style={{ borderBottom: "1px solid rgba(0,0,0,0.10)" }}>
           <div
@@ -41,7 +41,7 @@ export function PageHeader({ title, subtitle, breadcrumbs }: PageHeaderProps) {
           </div>
         </div>
       )}
-      <div className="max-w-[1300px] mx-auto px-6 pt-[148px] pb-12">
+      <div className="max-w-[1300px] mx-auto px-6 py-12">
         <h1
           className="font-display uppercase"
           style={{ color: NAVY, fontSize: "clamp(1.8rem,3.5vw,44px)", lineHeight: 1.1, maxWidth: 820 }}
