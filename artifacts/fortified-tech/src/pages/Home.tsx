@@ -1,7 +1,7 @@
 import { Layout } from "@/components/Layout";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ChevronRight, ArrowLeft, ArrowRight, Star, Check, Layers } from "lucide-react";
+import { ChevronRight, ArrowLeft, ArrowRight, Star, Check, Layers, Phone, Mail } from "lucide-react";
 import { useState, type SyntheticEvent } from "react";
 import { useSEO } from "@/hooks/useSEO";
 
@@ -650,14 +650,14 @@ export default function Home() {
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-6 items-stretch">
 
-            {/* Left — heading + photo with overlay CTA */}
+            {/* Left — heading + photo + contact cards */}
             <FadeIn className="flex flex-col gap-5">
               <h2 className="font-display uppercase leading-tight" style={{ color: "rgb(0,31,62)", fontSize: "clamp(1.8rem,3vw,42px)" }}>
                 Start Today With<br />Fortified Technologies
               </h2>
               <div
-                className="relative flex-1 overflow-hidden"
-                style={{ borderRadius: "8px", minHeight: "380px" }}
+                className="relative overflow-hidden"
+                style={{ borderRadius: "8px", minHeight: "300px" }}
               >
                 <Img
                   src={IMG.officeLifestyle}
@@ -679,28 +679,69 @@ export default function Home() {
                   <p className="font-sans mb-4" style={{ color: "rgba(255,255,255,0.75)", fontSize: "13px", lineHeight: 1.6 }}>
                     Fill out the form, and let's talk about how we can support your business with tailored solutions.
                   </p>
-                  <VoltBtn to="/contact-us">Get in Touch</VoltBtn>
+                  <VoltBtn to="/contact-us">Get in Touch &rarr;</VoltBtn>
                 </div>
+              </div>
+
+              {/* Contact info cards */}
+              <div className="grid grid-cols-2 gap-3">
+                <a
+                  href="tel:13034138684"
+                  className="relative flex flex-col items-center gap-2 py-5 px-4 rounded-lg transition-colors hover:bg-gray-50 group"
+                  style={{ border: "1px solid rgba(0,31,62,0.12)" }}
+                >
+                  <Phone className="w-5 h-5 mb-1" style={{ color: "#001F3E" }} />
+                  <span className="font-sans font-bold text-xs" style={{ color: "#001F3E" }}>Call Us:</span>
+                  <span className="font-sans text-sm" style={{ color: "#374151" }}>(303) 413-8684</span>
+                  <ArrowRight
+                    className="absolute top-4 right-4 w-4 h-4 transition-transform group-hover:translate-x-0.5"
+                    style={{ color: "#9CA3AF" }}
+                  />
+                </a>
+                <a
+                  href="mailto:info@fortifiedtech.com"
+                  className="relative flex flex-col items-center gap-2 py-5 px-4 rounded-lg transition-colors hover:bg-gray-50 group"
+                  style={{ border: "1px solid rgba(0,31,62,0.12)" }}
+                >
+                  <Mail className="w-5 h-5 mb-1" style={{ color: "#001F3E" }} />
+                  <span className="font-sans font-bold text-xs" style={{ color: "#001F3E" }}>Email Us:</span>
+                  <span className="font-sans text-sm break-all" style={{ color: "#374151" }}>info@fortifiedtech.com</span>
+                  <ArrowRight
+                    className="absolute top-4 right-4 w-4 h-4 transition-transform group-hover:translate-x-0.5"
+                    style={{ color: "#9CA3AF" }}
+                  />
+                </a>
               </div>
             </FadeIn>
 
             {/* Right — gallery panel */}
             <FadeIn delay={0.1} className="flex flex-col">
               <div className="flex flex-col overflow-hidden h-full" style={{ borderRadius: "8px", border: "1px solid rgba(0,0,0,0.10)" }}>
-              {/* Gallery header */}
-              <div className="flex items-center gap-3 px-5 py-4 shrink-0" style={{ background: "rgb(0,31,62)" }}>
-                <Img src={IMG.logoSteel} alt="Fortified Technologies" className="h-6 w-auto" />
-                <div style={{ width: "1px", height: "20px", background: "rgba(255,255,255,0.30)" }} />
-                <span className="font-sans font-semibold text-sm" style={{ color: "#ffffff" }}>Fortified Technologies Gallery</span>
-              </div>
-              {/* 3×3 photo grid */}
-              <div className="grid grid-cols-3 gap-px flex-1" style={{ background: "rgba(0,0,0,0.08)" }}>
-                {IMG.gallery.slice(0, 9).map((img, i) => (
-                  <div key={i} className="overflow-hidden" style={{ aspectRatio: "1" }}>
-                    <Img src={img} alt="" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-                  </div>
-                ))}
-              </div>
+                {/* Gallery header */}
+                <div className="flex items-center gap-3 px-5 py-4 shrink-0" style={{ background: "rgb(0,31,62)" }}>
+                  <Img src={IMG.logoSteel} alt="Fortified Technologies" className="h-6 w-auto" />
+                  <div style={{ width: "1px", height: "20px", background: "rgba(255,255,255,0.30)" }} />
+                  <span className="font-sans font-semibold text-sm" style={{ color: "#ffffff" }}>Fortified Technologies Gallery</span>
+                </div>
+                {/* 3×3 photo grid */}
+                <div className="grid grid-cols-3 gap-px flex-1" style={{ background: "rgba(0,0,0,0.08)" }}>
+                  {IMG.gallery.slice(0, 9).map((img, i) => (
+                    <div key={i} className="overflow-hidden" style={{ aspectRatio: "1" }}>
+                      <Img src={img} alt="" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                    </div>
+                  ))}
+                </div>
+                {/* Gallery footer buttons */}
+                <div className="flex items-center gap-3 px-5 py-4 shrink-0" style={{ background: "#ffffff", borderTop: "1px solid rgba(0,0,0,0.08)" }}>
+                  <VoltBtn to="/gallery">View All &rarr;</VoltBtn>
+                  <Link
+                    to="/blog"
+                    className="inline-flex items-center gap-2 px-5 py-3 rounded-[6px] font-[Outfit,sans-serif] font-[500] text-[14px] transition-colors hover:bg-[#001F3E] hover:text-white"
+                    style={{ border: "1px solid #001F3E", color: "#001F3E" }}
+                  >
+                    Our Resources &rarr;
+                  </Link>
+                </div>
               </div>
             </FadeIn>
 
