@@ -199,17 +199,17 @@ export default function Home() {
                     </p>
                     {/* Arrow button */}
                     <div
-                      className="flex items-center justify-between px-4 py-3 transition-colors duration-200 group-hover:bg-[#001F3E] group-hover:border-[#001F3E]"
+                      className="flex items-center justify-between px-4 py-3 transition-colors duration-200 group-hover:bg-[#E0F479] group-hover:border-[#E0F479] hover:!bg-[#001F3E] hover:!border-[#001F3E]"
                       style={{ border: "1px solid rgba(0,0,0,0.12)", borderRadius: "4px", background: "rgb(244,245,241)" }}
                     >
                       <span
-                        className="font-sans text-sm transition-colors duration-200 group-hover:text-[#E0F479]"
+                        className="font-sans text-sm transition-colors duration-200 hover:text-[#E0F479]"
                         style={{ color: "rgb(0,31,62)" }}
                       >
                         {card.cta}
                       </span>
                       <span
-                        className="text-base leading-none transition-colors duration-200 group-hover:text-[#E0F479]"
+                        className="text-base leading-none transition-colors duration-200 hover:text-[#E0F479]"
                         style={{ color: "rgb(0,31,62)" }}
                       >
                         →
