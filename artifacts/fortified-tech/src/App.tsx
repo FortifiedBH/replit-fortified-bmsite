@@ -7,6 +7,7 @@ import { captureUtms } from "@/lib/utm";
 
 import Home from "@/pages/Home";
 
+const Services               = lazy(() => import("@/pages/Services"));
 const Contact                = lazy(() => import("@/pages/Contact"));
 const ThankYou               = lazy(() => import("@/pages/ThankYou"));
 const Customers              = lazy(() => import("@/pages/Customers"));
@@ -96,6 +97,7 @@ function AppRoutes() {
       <Route path="/industries" element={<LazyRoute component={Industries} />} />
       <Route path="/resources" element={<LazyRoute component={Resources} />} />
 
+      <Route path="/services" element={<LazyRoute component={Services} />} />
       <Route path="/services/proactive-security" element={<LazyRoute component={ProactiveSecurity} />} />
       <Route path="/services/access-control" element={<LazyRoute component={AccessControl} />} />
       <Route path="/services/intercom-systems" element={<LazyRoute component={IntercomSystems} />} />
