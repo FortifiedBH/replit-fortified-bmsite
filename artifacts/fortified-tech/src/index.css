@@ -59,11 +59,11 @@
   --border: 70 11% 88%;
   --ring: 72 89% 72%;
 
-  /* Button tokens — live site values */
-  --btn-bg: #E0F479;
-  --btn-text: #001F3E;
-  --btn-hover-bg: #001F3E;
-  --btn-hover-text: #F4F5F1;
+  /* Button tokens — design system spec */
+  --btn-bg: #C8F8A9;
+  --btn-text: #0F3D3A;
+  --btn-hover-bg: #0F3D3A;
+  --btn-hover-text: #F2F5F1;
 
   /* Sticky header */
   --sticky-header-bg: #001F3ECC;

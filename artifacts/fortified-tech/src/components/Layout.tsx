@@ -1,7 +1,7 @@
 import { ReactNode } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Phone, Menu, X, ChevronDown, Youtube, Linkedin } from "lucide-react";
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect } from "react";
 import { Button } from "./ui/button";
 import { NewsletterBar } from "./NewsletterBar";
 import { cn } from "@/lib/utils";
@@ -46,24 +46,13 @@ const NAV_LINKS = [
 ];
 
 function Header() {
-  const [hidden, setHidden] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const lastScrollY = useRef(0);
   const location = useLocation();
 
   useEffect(() => {
     const handleScroll = () => {
-      const currentY = window.scrollY;
-      setIsScrolled(currentY > 10);
-      if (currentY < 10) {
-        setHidden(false);
-      } else if (currentY > lastScrollY.current + 6) {
-        setHidden(true);
-      } else if (currentY < lastScrollY.current - 6) {
-        setHidden(false);
-      }
-      lastScrollY.current = currentY;
+      setIsScrolled(window.scrollY > 10);
     };
     handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
@@ -84,23 +73,22 @@ function Header() {
       <header
         style={{
           height: "70px",
-          backgroundColor: isScrolled ? "rgba(0,31,62,0.85)" : "transparent",
+          backgroundColor: isScrolled ? "#001F3ECC" : "transparent",
           backdropFilter: isScrolled ? "blur(40px)" : "none",
           WebkitBackdropFilter: isScrolled ? "blur(40px)" : "none",
           borderBottom: isScrolled ? "1px solid rgba(255,255,255,0.08)" : "none",
-          transform: hidden ? "translateY(-100%)" : "translateY(0)",
-          transition: "transform 0.35s ease, background-color 0.3s ease, backdrop-filter 0.3s ease",
+          transition: "background-color 0.3s ease, backdrop-filter 0.3s ease",
         }}
         className="fixed top-0 w-full z-50"
       >
         <div className="max-w-[1300px] mx-auto px-4 h-full flex items-center justify-between">
           <Link to="/" className="flex items-center">
             <img
-              src={isScrolled ? LOGO_STEEL : LOGO_NAVY}
+              src={LOGO_NAVY}
               alt="Fortified Technologies"
               width={256}
               height={39}
-              className="h-8 w-auto transition-opacity duration-300"
+              className="h-8 w-auto"
             />
           </Link>
 
