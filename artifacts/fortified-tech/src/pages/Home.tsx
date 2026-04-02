@@ -411,20 +411,48 @@ export default function Home() {
             </FadeIn>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {[
-                { title: "Oil and Gas Sector",           desc: "Get support securing critical infrastructure, remote sites, and personnel with solutions designed for demanding environments." },
-                { title: "Education",                    desc: "Create safer campuses and learning environments with integrated security, access control, and monitoring." },
-                { title: "Real Estate Development",      desc: "Protect properties and manage access across growing developments with scalable systems that adapt as your projects expand." },
-                { title: "Non-Profit Organizations",     desc: "Operate safely and efficiently while staying within budget, using flexible security solutions." },
-                { title: "Distributed Organizations",    desc: "Maintain visibility and control across multiple locations through centralized systems." },
-                { title: "Other Industries",             desc: "Access security and connectivity solutions tailored to your unique operational needs, regardless of industry." },
+                { title: "Oil and Gas Sector",                          desc: "Get support securing critical infrastructure, remote sites, and personnel with solutions designed for demanding environments and continuous operations." },
+                { title: "Education",                                   desc: "Create safer campuses and learning environments with guidance on integrated security, access control, and monitoring for students, staff, and visitors." },
+                { title: "Real Estate Development",                     desc: "Protect properties and manage access across growing developments with scalable systems that adapt as your projects expand." },
+                { title: "Non-Profit Organizations",                    desc: "Operate safely and efficiently while staying within budget, using flexible security solutions that align with your mission." },
+                { title: "Geographically Distributed Organizations",    desc: "Maintain visibility and control across multiple locations through centralized systems that keep every site connected and secure." },
               ].map((ind, i) => (
                 <FadeIn key={i} delay={i * 0.07}>
-                  <div className="p-5 rounded-lg" style={{ background: "rgb(255,255,255)", border: "1px solid rgba(0,0,0,0.07)" }}>
-                    <h4 className="font-display uppercase text-xs tracking-wide mb-2" style={{ color: "rgb(0,31,62)" }}>{ind.title}</h4>
-                    <p className="font-sans text-xs leading-relaxed" style={{ color: "rgba(0,0,0,0.60)" }}>{ind.desc}</p>
+                  <div
+                    className="p-5 rounded-lg"
+                    style={{
+                      background: "rgb(255,255,255)",
+                      border: "1px solid rgba(0,0,0,0.07)",
+                      borderLeft: "4px solid rgb(0,31,62)",
+                    }}
+                  >
+                    <p className="font-sans font-bold mb-2" style={{ color: "rgb(0,31,62)", fontSize: "14px" }}>{ind.title}</p>
+                    <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.65)" }}>{ind.desc}</p>
                   </div>
                 </FadeIn>
               ))}
+              {/* Last card — volt accent */}
+              <FadeIn delay={0.35}>
+                <div
+                  className="p-5 rounded-lg flex flex-col"
+                  style={{ background: "#E0F479", border: "1px solid rgba(0,31,62,0.12)" }}
+                >
+                  <p className="font-sans font-bold mb-2" style={{ color: "rgb(0,31,62)", fontSize: "14px" }}>
+                    Fortified Technologies &amp; Other Industries
+                  </p>
+                  <p className="font-sans text-sm leading-relaxed mb-4 flex-1" style={{ color: "rgb(0,31,62)" }}>
+                    Access security and connectivity solutions tailored to your unique operational needs, regardless of industry or environment.
+                  </p>
+                  <Link
+                    to="/industries"
+                    className="group/ind flex items-center justify-between px-4 py-2.5 font-sans text-sm font-medium transition-colors duration-200 hover:bg-[#E0F479] hover:border-[#001F3E]"
+                    style={{ background: "rgb(0,31,62)", color: "#ffffff", borderRadius: "4px" }}
+                  >
+                    <span>Learn More</span>
+                    <span>&rarr;</span>
+                  </Link>
+                </div>
+              </FadeIn>
             </div>
           </div>
         </div>
