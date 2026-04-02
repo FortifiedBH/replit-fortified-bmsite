@@ -394,6 +394,12 @@ export default function Home() {
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             <FadeIn>
+              <span
+                className="inline-block font-sans text-xs mb-4 px-3 py-1.5 rounded"
+                style={{ border: "1px solid rgba(0,31,62,0.25)", color: "rgba(0,0,0,0.65)" }}
+              >
+                Industries Served
+              </span>
               <h2 className="font-display uppercase mb-4" style={{ color: "rgb(0,31,62)", fontSize: "clamp(1.8rem,3vw,46px)", lineHeight: 1.1 }}>
                 Serving Industries Across Canada
               </h2>
@@ -405,7 +411,13 @@ export default function Home() {
               </p>
               <div className="flex flex-wrap gap-3">
                 <VoltBtn to="/services/proactive-security">Explore Our Services &rarr;</VoltBtn>
-                <NavyBtn to="/contact-us">Contact Us &rarr;</NavyBtn>
+                <Link
+                  to="/contact-us"
+                  className="inline-flex items-center gap-2 font-sans font-medium text-sm px-5 py-3 rounded-[6px] transition-colors hover:bg-[#001F3E] hover:text-white"
+                  style={{ border: "1px solid rgba(0,31,62,0.35)", color: "#001F3E", background: "transparent" }}
+                >
+                  Connect With Us Now &rarr;
+                </Link>
               </div>
             </FadeIn>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
