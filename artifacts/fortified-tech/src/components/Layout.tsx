@@ -1,7 +1,7 @@
 import { ReactNode } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Phone, Menu, X, ChevronDown, Youtube, Linkedin } from "lucide-react";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Button } from "./ui/button";
 import { NewsletterBar } from "./NewsletterBar";
 import { cn } from "@/lib/utils";
@@ -47,11 +47,24 @@ const NAV_LINKS = [
 
 function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
+  const [hidden, setHidden] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const lastScrollY = useRef(0);
   const location = useLocation();
 
   useEffect(() => {
-    const handleScroll = () => setIsScrolled(window.scrollY > 10);
+    const handleScroll = () => {
+      const currentY = window.scrollY;
+      setIsScrolled(currentY > 10);
+      if (currentY < 10) {
+        setHidden(false);
+      } else if (currentY > lastScrollY.current + 6) {
+        setHidden(true);
+      } else if (currentY < lastScrollY.current - 6) {
+        setHidden(false);
+      }
+      lastScrollY.current = currentY;
+    };
     handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
@@ -75,7 +88,8 @@ function Header() {
           backdropFilter: isScrolled ? "blur(40px)" : "none",
           WebkitBackdropFilter: isScrolled ? "blur(40px)" : "none",
           borderBottom: isScrolled ? "1px solid rgba(255,255,255,0.15)" : "1px solid rgba(0,0,0,0.06)",
-          transition: "background-color 0.35s ease, border-color 0.35s ease",
+          transform: hidden ? "translateY(-100%)" : "translateY(0)",
+          transition: "background-color 0.35s ease, border-color 0.35s ease, transform 0.35s ease",
         }}
         className="fixed top-0 w-full z-50"
       >
