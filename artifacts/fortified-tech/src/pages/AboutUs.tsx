@@ -22,7 +22,6 @@ export default function AboutUs() {
     <Layout>
       <Breadcrumbs items={[{ label: "About Us" }]} />
 
-      {/* ── HERO ────────────────────────────────────────────────── */}
       <section
         className="relative py-24"
         style={{
@@ -72,7 +71,6 @@ export default function AboutUs() {
         </div>
       </section>
 
-      {/* ── CORE VALUES ─────────────────────────────────────────── */}
       <section className="py-14" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="flex flex-wrap justify-center gap-4 mb-8">
@@ -99,7 +97,6 @@ export default function AboutUs() {
         </div>
       </section>
 
-      {/* ── WHO WE ARE ──────────────────────────────────────────── */}
       <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -151,7 +148,6 @@ export default function AboutUs() {
         </div>
       </section>
 
-      {/* ── MISSION & VISION ────────────────────────────────────── */}
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="text-center mb-14">
@@ -204,7 +200,6 @@ export default function AboutUs() {
         </div>
       </section>
 
-      {/* ── VALUES CARDS ────────────────────────────────────────── */}
       <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="text-center mb-14">
@@ -242,7 +237,6 @@ export default function AboutUs() {
         </div>
       </section>
 
-      {/* ── BOTTOM CTA ──────────────────────────────────────────── */}
       <section className="py-24" style={{ background: NAVY }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>

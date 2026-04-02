@@ -46,7 +46,6 @@ export default function Industries() {
         <div className="max-w-[1300px] mx-auto px-6">
           <div className="grid lg:grid-cols-[380px_1fr] gap-16 items-start">
 
-            {/* Left: heading + text + buttons */}
             <FadeIn className="lg:sticky lg:top-28">
               <span
                 className="inline-block font-sans text-xs mb-5 px-3 py-1"
@@ -98,7 +97,6 @@ export default function Industries() {
               </div>
             </FadeIn>
 
-            {/* Right: 2-col card grid */}
             <div className="grid sm:grid-cols-2 gap-4">
               {industries.map((ind, i) => (
                 <FadeIn key={i} delay={i * 0.07}>

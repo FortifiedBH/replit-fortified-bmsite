@@ -112,7 +112,6 @@ export default function Home() {
 
   return (
     <Layout>
-      {/* ── SECTION 1: HERO ─────────────────────────────────────── */}
       <section
         style={{
           minHeight: "calc(100vh - 70px)",
@@ -148,7 +147,6 @@ export default function Home() {
           </FadeIn>
         </div>
       </section>
-      {/* ── SECTION 2: YOUR LOCAL SECURITY PARTNER (centered) ───── */}
       <section className="pt-12 pb-8" style={{ background: "rgb(255,255,255)" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <Img src={IMG.logo} alt="Fortified Technologies" className="h-10 w-auto mx-auto mb-4" lazy={false} />
@@ -160,7 +158,6 @@ export default function Home() {
           </p>
         </div>
       </section>
-      {/* ── SECTION 3: 3 FEATURE CARDS ─────────────────────────── */}
       <section className="pb-12" style={{ background: "rgb(255,255,255)" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -218,7 +215,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-      {/* ── SECTION 4: THE FORTIFIED DIFFERENCE + TRUSTED BY ─────── */}
       <section style={{ background: "rgb(244,245,241)" }}>
         <div className="max-w-[1300px] mx-auto px-4 py-20">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -348,7 +344,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-      {/* ── SECTION 5: WHY CHOOSE (NAVY) ─────────────────────────── */}
       <section className="py-20 relative overflow-hidden" style={{ background: "rgb(0,31,62)" }}>
         {/* Watermark pattern */}
         <div
@@ -395,7 +390,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-      {/* ── SECTION 6: SERVING INDUSTRIES ───────────────────────── */}
       <section className="py-20" style={{ background: "rgb(244,245,241)" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-start">
@@ -462,7 +456,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-      {/* ── SECTION 7: SERVICES INTRO HEADING ───────────────────── */}
       <section className="pt-20 pb-8" style={{ background: "rgb(255,255,255)" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn>
@@ -476,7 +469,6 @@ export default function Home() {
           </FadeIn>
         </div>
       </section>
-      {/* ── SECTION 8: SERVICES GRID (4 cols, 9 items) ──────────── */}
       <section className="pb-20" style={{ background: "rgb(255,255,255)" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
@@ -497,7 +489,6 @@ export default function Home() {
                       position: "relative",
                     }}
                   >
-                    {/* Very subtle bottom vignette */}
                     <div aria-hidden style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, rgba(0,0,0,0.28) 0%, transparent 45%)", borderRadius: "8px", zIndex: 0 }} />
                     {/* White pill label */}
                     <div className="relative z-10 px-3 pb-3">
@@ -530,7 +521,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-      {/* ── SECTION 9: TESTIMONIALS ───────────────────────────────── */}
       <section className="py-16" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn>
@@ -540,7 +530,6 @@ export default function Home() {
               {/* Card body — steel background */}
               <div className="p-8 md:p-12 flex flex-col md:flex-row gap-10" style={{ background: "#F4F5F1" }}>
 
-                {/* Left — avatar + name + role + arrows */}
                 <div className="flex flex-col items-start gap-3 md:w-44 shrink-0">
                   <div
                     className="w-16 h-16 rounded-full flex items-center justify-center"
@@ -581,7 +570,6 @@ export default function Home() {
                   </div>
                 </div>
 
-                {/* Right — quote content */}
                 <div className="flex-1 flex flex-col min-w-0">
                   <span
                     className="font-serif leading-none mb-3 select-none"
@@ -620,7 +608,6 @@ export default function Home() {
                   >
                     What Our Clients Say
                   </h5>
-                  {/* Right group: Google badge + CTA button */}
                   <div className="flex items-center gap-4">
                     <div className="flex items-center gap-2">
                       <div className="w-9 h-9 rounded-full flex items-center justify-center bg-white shrink-0">
@@ -645,12 +632,10 @@ export default function Home() {
           </FadeIn>
         </div>
       </section>
-      {/* ── SECTIONS 10 + 11: START TODAY + CONTACT + GALLERY ─────── */}
       <section className="py-20" style={{ background: "rgb(255,255,255)" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-6 items-stretch">
 
-            {/* Left — heading + photo + contact cards */}
             <FadeIn className="flex flex-col gap-5">
               <h2 className="font-display uppercase leading-tight" style={{ color: "rgb(0,31,62)", fontSize: "clamp(1.8rem,3vw,42px)" }}>
                 Start Today With<br />Fortified Technologies
@@ -714,7 +699,6 @@ export default function Home() {
               </div>
             </FadeIn>
 
-            {/* Right — gallery panel */}
             <FadeIn delay={0.1} className="flex flex-col">
               <div className="flex flex-col overflow-hidden h-full" style={{ borderRadius: "8px", border: "1px solid rgba(0,0,0,0.10)" }}>
                 {/* Gallery header */}
@@ -748,7 +732,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-      {/* ── SECTION 12: ELEVATE SECURITY CTA (IMAGE BG) ────────── */}
       <section
         className="relative py-20 overflow-hidden"
         style={{ minHeight: "320px" }}

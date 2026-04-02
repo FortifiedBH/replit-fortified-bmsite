@@ -106,7 +106,6 @@ export default function AccessControl() {
     <Layout>
       <Breadcrumbs items={[{ label: "Services" }, { label: "Access Control" }]} />
 
-      {/* ── PAGE HEADER (light steel strip) ─────────────────────── */}
       <section className="py-10" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn>
@@ -124,7 +123,6 @@ export default function AccessControl() {
         </div>
       </section>
 
-      {/* ── INTRO: IMAGE LEFT + TEXT RIGHT ──────────────────────── */}
       <section className="py-0" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto">
           <div className="grid lg:grid-cols-2 items-stretch">
@@ -177,7 +175,6 @@ export default function AccessControl() {
         </div>
       </section>
 
-      {/* ── WHAT IS ADVANCED ACCESS CONTROL? ────────────────────── */}
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="mb-10">
@@ -234,7 +231,6 @@ export default function AccessControl() {
         </div>
       </section>
 
-      {/* ── SOLUTIONS ────────────────────────────────────────────── */}
       <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="mb-4">
@@ -321,7 +317,6 @@ export default function AccessControl() {
         </div>
       </section>
 
-      {/* ── BEYOND SECURITY ──────────────────────────────────────── */}
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="mb-14">
@@ -379,7 +374,6 @@ export default function AccessControl() {
         </div>
       </section>
 
-      {/* ── VERKADA TRUST SECTION ────────────────────────────────── */}
       <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-16 items-start">

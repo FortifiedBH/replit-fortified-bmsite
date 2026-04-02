@@ -213,7 +213,6 @@ function Footer() {
       <div className="max-w-[1300px] mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 mb-12">
 
-          {/* Left column — brand + contact + social */}
           <div className="lg:col-span-1">
             <Link to="/" className="inline-block mb-5">
               <img src={LOGO_STEEL} alt="Fortified Technologies" className="h-8 w-auto" />

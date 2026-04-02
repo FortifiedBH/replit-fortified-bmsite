@@ -48,8 +48,8 @@ app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
-app.use("/api", apiLimiter, router);
 app.post("/api/contact", formLimiter);
 app.post("/api/newsletter", formLimiter);
+app.use("/api", apiLimiter, router);
 
 export default app;

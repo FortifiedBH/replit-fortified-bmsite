@@ -43,7 +43,6 @@ export default function Customers() {
     <Layout>
       <Breadcrumbs items={[{ label: "Customers" }]} />
 
-      {/* ── HERO ─────────────────────────────────────────────── */}
       <section className="py-24 relative" style={{ background: NAVY }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center relative z-10">
           <FadeIn>
@@ -66,7 +65,6 @@ export default function Customers() {
         </div>
       </section>
 
-      {/* ── PARTNERS GRID ────────────────────────────────────── */}
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="text-center mb-14">
@@ -97,7 +95,6 @@ export default function Customers() {
         </div>
       </section>
 
-      {/* ── TESTIMONIALS ─────────────────────────────────────── */}
       <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="text-center mb-10">
@@ -151,7 +148,6 @@ export default function Customers() {
         </div>
       </section>
 
-      {/* ── BOTTOM CTA ───────────────────────────────────────── */}
       <section className="py-24" style={{ background: NAVY }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>

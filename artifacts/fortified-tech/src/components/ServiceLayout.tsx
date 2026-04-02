@@ -53,7 +53,6 @@ export function ServiceLayout({
     <Layout>
       <Breadcrumbs items={[{ label: "Services" }, { label: title }]} />
 
-      {/* ── HERO ─────────────────────────────────────────────────── */}
       <section
         style={{
           minHeight: "calc(100vh - 70px)",
@@ -118,7 +117,6 @@ export function ServiceLayout({
         </div>
       </section>
 
-      {/* ── INTRO + BENEFITS ─────────────────────────────────────── */}
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-16 items-start">
@@ -176,7 +174,6 @@ export function ServiceLayout({
         </div>
       </section>
 
-      {/* ── SOLUTIONS GRID ───────────────────────────────────────── */}
       <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="mb-14 text-center">
@@ -238,7 +235,6 @@ export function ServiceLayout({
         </div>
       </section>
 
-      {/* ── BOTTOM CTA ───────────────────────────────────────────── */}
       <section className="py-24" style={{ background: NAVY }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>

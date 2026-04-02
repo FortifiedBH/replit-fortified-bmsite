@@ -44,7 +44,6 @@ export function NewsletterBar() {
       >
         <FadeIn className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
 
-          {/* Left — heading + body */}
           <div className="shrink-0 max-w-sm">
             <p
               className="font-display uppercase font-bold mb-2"
@@ -57,7 +56,6 @@ export function NewsletterBar() {
             </p>
           </div>
 
-          {/* Right — form */}
           <div className="flex-1 max-w-xl">
             <form onSubmit={handleSubmit(onSubmit)} className="flex gap-0">
               <input
