@@ -146,7 +146,7 @@ export default function LiveVideoAlarm() {
         description="Fortified offers a range of wired and wireless alarm devices to help your business protect its premises as well as its most valuable assets. Advanced alarms allow you to proactively de-escalate a situation before damage is done, helping to preserve the integrity of your site in a way traditional alarm solutions can't."
         solutions={SOLUTIONS}
         secondaryCta={{ label: "Connect Now", href: "/contact-us" }}
-        cardLayout="grid"
+        cardLayout="stack"
       />
 
       {/* ── Beyond Security ──────────────────────────────────────── */}
