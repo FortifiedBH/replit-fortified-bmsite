@@ -126,7 +126,7 @@ export default function Home() {
             <div style={{ maxWidth: "66%", minWidth: "340px", padding: "2.5rem 2.5rem 2.5rem 0" }}>
               <h1
                 className="font-display uppercase leading-tight"
-                style={{ fontSize: "clamp(28px,3.5vw,48px)", marginBottom: "1.25rem", lineHeight: 1.05 }}
+                style={{ fontSize: "clamp(22px,2.8vw,38px)", marginBottom: "1.25rem", lineHeight: 1.05 }}
               >
                 <span style={{ color: "#ffffff" }}>Secure Your Business With<br /></span>
                 <span style={{ color: "#E0F479" }}>Seamless Technology Integration</span>
