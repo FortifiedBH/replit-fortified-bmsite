@@ -1,4 +1,5 @@
 import { Layout } from "@/components/Layout";
+import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { SolutionsSection } from "@/components/SolutionsSection";
 import { Link } from "react-router-dom";
@@ -39,38 +40,11 @@ export default function LiveVideoAlarm() {
 
   return (
     <Layout>
-      {/* ── Split Hero ───────────────────────────────────────────── */}
-      <section style={{ background: STEEL, paddingTop: "50px" }}>
-        {/* Breadcrumbs */}
-        <div style={{ borderBottom: "1px solid rgba(0,0,0,0.10)" }}>
-          <div className="max-w-[1300px] mx-auto px-6 py-3 flex items-center gap-2 text-sm font-sans overflow-x-auto whitespace-nowrap" style={{ color: "rgba(0,0,0,0.50)" }}>
-            <Link to="/" className="hover:underline" style={{ color: "rgba(0,0,0,0.50)" }}>Home</Link>
-            <span>&gt;</span>
-            <Link to="/services" className="hover:underline" style={{ color: "rgba(0,0,0,0.50)" }}>Services</Link>
-            <span>&gt;</span>
-            <span style={{ color: "rgba(0,0,0,0.70)" }}>Live Video Alarm</span>
-          </div>
-        </div>
-        {/* Split: text left, image right */}
-        <div className="max-w-[1300px] mx-auto px-6 grid lg:grid-cols-2 gap-0 items-stretch" style={{ minHeight: "320px" }}>
-          <div className="flex flex-col justify-center py-12 pr-10">
-            <h1 className="font-display uppercase mb-4" style={{ color: NAVY, fontSize: "clamp(1.8rem,3.5vw,44px)", lineHeight: 1.1 }}>
-              Live Video Alarm
-            </h1>
-            <p className="font-sans" style={{ color: "rgba(0,0,0,0.55)", fontSize: "16px", lineHeight: 1.65, maxWidth: 560 }}>
-              Pair AI triggers such as line crossing and loitering with an immediate live agent response and loud speaker talk down to stop threats before and incident can occur.
-            </p>
-          </div>
-          <div className="hidden lg:block relative overflow-hidden" style={{ minHeight: "320px" }}>
-            <img
-              src={HERO}
-              alt="Live Video Alarm"
-              className="absolute inset-0 w-full h-full object-cover"
-              loading="eager"
-            />
-          </div>
-        </div>
-      </section>
+      <PageHeader
+        title="Live Video Alarm"
+        subtitle="Pair AI triggers such as line crossing and loitering with an immediate live agent response and loud speaker talk down to stop threats before and incident can occur."
+        breadcrumbs={[{ label: "Services", href: "/services" }, { label: "Live Video Alarm" }]}
+      />
 
       {/* ── What We Do ───────────────────────────────────────────── */}
       <section className="py-0" style={{ background: "#ffffff" }}>
