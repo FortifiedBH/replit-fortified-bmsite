@@ -20,7 +20,8 @@
       "path-to-regexp": ">=8.4.0",
       "picomatch@2": ">=2.3.2",
       "picomatch@4": ">=4.0.4",
-      "yaml": ">=2.8.3"
+      "yaml": ">=2.8.3",
+      "esbuild": ">=0.25.0"
     }
   }
 }
