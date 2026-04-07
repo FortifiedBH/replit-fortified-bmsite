@@ -172,11 +172,6 @@ export default function OurPartners() {
                       </div>
                     ))}
                   </div>
-                  <div>
-                    <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}>
-                      Contact Us <ArrowRight className="w-4 h-4" />
-                    </Link>
-                  </div>
                 </div>
               </div>
             </FadeIn>
