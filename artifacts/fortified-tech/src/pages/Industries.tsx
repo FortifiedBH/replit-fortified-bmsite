@@ -113,7 +113,7 @@ export default function Industries() {
 
                   <div className="flex flex-col justify-center lg:[direction:ltr]">
                     <span
-                      className="inline-block font-sans text-[11px] mb-4 px-2.5 py-1"
+                      className="inline-flex w-fit self-start font-sans text-[11px] mb-4 px-2.5 py-1"
                       style={{ background: "#F1F1F1", color: "rgba(0,31,62,0.68)", borderRadius: "3px" }}
                     >
                       Industries
