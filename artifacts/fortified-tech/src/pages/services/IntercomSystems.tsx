@@ -1,5 +1,6 @@
 import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
+import { ServiceIntroSection } from "@/components/ServiceIntroSection";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check } from "lucide-react";
@@ -9,7 +10,6 @@ const NAVY = "#001F3E";
 const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
 const HERO = "/images/intercom-hero.png";
-const BRAND_ICON = "/images/brand-icon.png";
 
 const FEATURES = [
   { bold: "Effortless Cloud-Based Call Management", text: "Answer calls, manage entry, and monitor access remotely from any device." },
@@ -44,7 +44,15 @@ export default function IntercomSystems() {
         heroImage={HERO}
       />
 
-      {/* What We Do — Intro */}
+      <ServiceIntroSection
+        heading="Cloud-Managed Entry Communication, Built for Modern Operations"
+        body="At Fortified Technologies we specialize in integrating advanced intercom solutions, delivering a seamless experience from consultation to implementation. We provide businesses with secure, scalable, and intelligent communication systems, ensuring effortless entry management, enhanced security, and streamlined operations."
+        image={HERO}
+        imageAlt="Intercom system"
+        ctaText="Connect Us Now"
+      />
+
+      {/* Why Intercom? */}
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-16 items-start">
@@ -52,28 +60,15 @@ export default function IntercomSystems() {
               <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
                 What We Do
               </span>
-              <h2 className="font-display uppercase mb-6" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
-                Cloud-Managed Entry Communication, Built for Modern Operations
-              </h2>
-              <p className="font-sans mb-6" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
-                At Fortified Technologies we specialize in integrating advanced intercom solutions, delivering a seamless experience from consultation to implementation. We provide businesses with secure, scalable, and intelligent communication systems, ensuring effortless entry management, enhanced security, and streamlined operations.
-              </p>
-              <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}>
-                Connect Us Now <ArrowRight className="w-4 h-4" />
-              </Link>
-            </FadeIn>
-
-            <FadeIn delay={0.15}>
-              <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
-                What We Do
-              </span>
-              <h3 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.3rem,2vw,26px)", lineHeight: 1.15 }}>
+              <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.4rem,2.2vw,30px)", lineHeight: 1.15 }}>
                 Why Intercom?
-              </h3>
-              <p className="font-sans mb-5" style={{ color: "rgba(0,0,0,0.68)", fontSize: "14px", lineHeight: 1.75 }}>
+              </h2>
+              <p className="font-sans" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
                 Cloud-managed video intercom systems combine high-definition video, clear audio, and smart access control, creating a secure and efficient entry experience. Each intercom includes a premium AI camera, door access controller, and two-way communication all in one device.
               </p>
-              <ul className="flex flex-col gap-3 mb-6">
+            </FadeIn>
+            <FadeIn delay={0.12}>
+              <ul className="flex flex-col gap-4">
                 {FEATURES.map((f, i) => (
                   <li key={i} className="flex gap-3 items-start">
                     <span className="mt-1 flex-shrink-0 w-4 h-4 flex items-center justify-center rounded-sm" style={{ background: VOLT }}>
@@ -85,7 +80,6 @@ export default function IntercomSystems() {
                   </li>
                 ))}
               </ul>
-              <img src={BRAND_ICON} alt="Fortified Technologies" className="w-16 h-16 object-contain" loading="lazy" />
             </FadeIn>
           </div>
         </div>

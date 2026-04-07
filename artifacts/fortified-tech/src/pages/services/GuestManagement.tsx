@@ -1,5 +1,6 @@
 import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
+import { ServiceIntroSection } from "@/components/ServiceIntroSection";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check } from "lucide-react";
@@ -9,7 +10,6 @@ const NAVY = "#001F3E";
 const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
 const HERO = "/images/corporate-offices-scaled.jpg";
-const BRAND_ICON = "/images/brand-icon.png";
 
 const FEATURES = [
   { bold: "Touchless Check-In", text: "Guests check in via QR codes or mobile devices, reducing congestion and manual entry." },
@@ -35,7 +35,15 @@ export default function GuestManagement() {
         heroImage={HERO}
       />
 
-      {/* What We Do — Intro */}
+      <ServiceIntroSection
+        heading="Intelligent Workplace Experiences, Designed for Security and Efficiency"
+        body="At Fortified Technologies, we help businesses create a secure, efficient, and modern visitor experience with intelligent guest management system. From touchless check-ins to automated security screenings, simplify the process of welcoming visitors while maintaining a safe and organized workplace."
+        image="/images/guest-management.jpg"
+        imageAlt="Guest management system"
+        ctaText="Connect Us Now"
+      />
+
+      {/* A Smarter Way to Manage Visitors */}
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-16 items-start">
@@ -43,28 +51,15 @@ export default function GuestManagement() {
               <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
                 What We Do
               </span>
-              <h2 className="font-display uppercase mb-6" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
-                Intelligent Workplace Experiences, Designed for Security and Efficiency
-              </h2>
-              <p className="font-sans mb-6" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
-                At Fortified Technologies, we help businesses create a secure, efficient, and modern visitor experience with intelligent guest management system. From touchless check-ins to automated security screenings, simplify the process of welcoming visitors while maintaining a safe and organized workplace.
-              </p>
-              <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}>
-                Connect Us Now <ArrowRight className="w-4 h-4" />
-              </Link>
-            </FadeIn>
-
-            <FadeIn delay={0.15}>
-              <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
-                What We Do
-              </span>
-              <h3 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.3rem,2vw,26px)", lineHeight: 1.15 }}>
+              <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.4rem,2.2vw,30px)", lineHeight: 1.15 }}>
                 A Smarter Way to Manage Visitors
-              </h3>
-              <p className="font-sans mb-5" style={{ color: "rgba(0,0,0,0.68)", fontSize: "14px", lineHeight: 1.75 }}>
+              </h2>
+              <p className="font-sans" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
                 Integrate visitor check-in, security, and access control into a single cloud-based platform, making it effortless to track and manage visitors. With real-time notifications and automated workflows, businesses can focus on hospitality while maintaining security and compliance.
               </p>
-              <ul className="flex flex-col gap-3 mb-6">
+            </FadeIn>
+            <FadeIn delay={0.12}>
+              <ul className="flex flex-col gap-4">
                 {FEATURES.map((f, i) => (
                   <li key={i} className="flex gap-3 items-start">
                     <span className="mt-1 flex-shrink-0 w-4 h-4 flex items-center justify-center rounded-sm" style={{ background: VOLT }}>
@@ -76,7 +71,6 @@ export default function GuestManagement() {
                   </li>
                 ))}
               </ul>
-              <img src={BRAND_ICON} alt="Fortified Technologies" className="w-16 h-16 object-contain" loading="lazy" />
             </FadeIn>
           </div>
         </div>

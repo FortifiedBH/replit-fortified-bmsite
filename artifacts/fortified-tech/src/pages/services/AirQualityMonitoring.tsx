@@ -1,5 +1,6 @@
 import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
+import { ServiceIntroSection } from "@/components/ServiceIntroSection";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check } from "lucide-react";
@@ -9,7 +10,6 @@ const NAVY = "#001F3E";
 const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
 const HERO = "/images/air-quality-hero.jpg";
-const BRAND_ICON = "/images/brand-icon.png";
 
 const FEATURES = [
   { bold: "Real-Time Environmental Tracking", text: "Continuously monitor CO2 levels, temperature, humidity, and airborne pollutants." },
@@ -42,7 +42,15 @@ export default function AirQualityMonitoring() {
         heroImage={HERO}
       />
 
-      {/* What We Do — Intro */}
+      <ServiceIntroSection
+        heading="Intelligent Environmental Monitoring for Healthier Indoor Spaces"
+        body="At Fortified Technologies, we help organizations create healthier, safer environments with intelligent air quality sensors. Our consultative approach ensures organizations can monitor air quality in real time, detect potential hazards, and take proactive steps to maintain safe indoor spaces."
+        image={HERO}
+        imageAlt="Air quality monitoring sensor"
+        ctaText="Connect Us Now"
+      />
+
+      {/* What is Air Quality Monitoring? */}
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-16 items-start">
@@ -50,28 +58,15 @@ export default function AirQualityMonitoring() {
               <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
                 What We Do
               </span>
-              <h2 className="font-display uppercase mb-6" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
-                Intelligent Environmental Monitoring for Healthier Indoor Spaces
-              </h2>
-              <p className="font-sans mb-6" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
-                At Fortified Technologies, we help organizations create healthier, safer environments with intelligent air quality sensors. Our consultative approach ensures organizations can monitor air quality in real time, detect potential hazards, and take proactive steps to maintain safe indoor spaces.
-              </p>
-              <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}>
-                Connect Us Now <ArrowRight className="w-4 h-4" />
-              </Link>
-            </FadeIn>
-
-            <FadeIn delay={0.15}>
-              <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
-                What We Do
-              </span>
-              <h3 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.3rem,2vw,26px)", lineHeight: 1.15 }}>
+              <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.4rem,2.2vw,30px)", lineHeight: 1.15 }}>
                 What is Air Quality Monitoring?
-              </h3>
-              <p className="font-sans mb-5" style={{ color: "rgba(0,0,0,0.68)", fontSize: "14px", lineHeight: 1.75 }}>
+              </h2>
+              <p className="font-sans" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
                 Cloud-connected air quality sensors provide continuous environmental insights, helping organizations ensure clean air, proper ventilation, and compliance with safety standards. Designed for seamless integration with existing security systems, sensors make air quality monitoring effortless and insightful.
               </p>
-              <ul className="flex flex-col gap-3 mb-6">
+            </FadeIn>
+            <FadeIn delay={0.12}>
+              <ul className="flex flex-col gap-4">
                 {FEATURES.map((f, i) => (
                   <li key={i} className="flex gap-3 items-start">
                     <span className="mt-1 flex-shrink-0 w-4 h-4 flex items-center justify-center rounded-sm" style={{ background: VOLT }}>
@@ -83,7 +78,6 @@ export default function AirQualityMonitoring() {
                   </li>
                 ))}
               </ul>
-              <img src={BRAND_ICON} alt="Fortified Technologies" className="w-16 h-16 object-contain" loading="lazy" />
             </FadeIn>
           </div>
         </div>
