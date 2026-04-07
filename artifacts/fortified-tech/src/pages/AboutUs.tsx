@@ -26,32 +26,6 @@ export default function AboutUs() {
         breadcrumbs={[{ label: "About Us" }]}
       />
 
-      <section className="py-14" style={{ background: "#ffffff" }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn className="flex flex-wrap justify-center gap-4 mb-8">
-            {["Integrity", "Innovation & Quality", "Customer Focus"].map((value, i) => (
-              <div
-                key={i}
-                className="flex items-center gap-2 px-6 py-3 font-sans text-sm"
-                style={{ border: `1px solid rgba(0,31,62,0.20)`, color: NAVY, borderRadius: "4px" }}
-              >
-                <Check className="w-4 h-4" style={{ color: VOLT, background: NAVY, borderRadius: "2px", padding: "2px", flexShrink: 0 }} />
-                {value}
-              </div>
-            ))}
-          </FadeIn>
-          <FadeIn className="text-center">
-            <Link
-              to="/services/proactive-security"
-              className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
-              style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
-            >
-              Explore Our Services <ArrowRight className="w-4 h-4" />
-            </Link>
-          </FadeIn>
-        </div>
-      </section>
-
       <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
