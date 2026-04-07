@@ -138,105 +138,97 @@ export default function Customers() {
 
       <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn>
-            <div style={{ border: "1px solid rgba(0,0,0,0.09)", borderRadius: "6px", overflow: "hidden" }}>
-
-              {/* Navy header bar */}
-              <div className="flex items-center justify-between px-6 py-4" style={{ background: NAVY }}>
-                <span className="font-display uppercase font-bold text-sm" style={{ color: "#ffffff", letterSpacing: "0.04em" }}>
-                  What Our Clients Say
-                </span>
-                <div className="flex items-center gap-2.5">
-                  <GoogleIcon />
-                  <div>
-                    <p className="font-sans font-bold text-sm leading-none" style={{ color: "#ffffff" }}>5.0</p>
-                    <p className="font-sans text-xs mt-0.5" style={{ color: "rgba(255,255,255,0.65)" }}>Google Reviews</p>
-                  </div>
+          <FadeIn className="mb-6">
+            <div className="flex items-center justify-between px-4 py-3" style={{ background: NAVY, borderRadius: "2px" }}>
+              <span className="font-display uppercase text-[11px] font-bold" style={{ color: "#ffffff", letterSpacing: "0.04em" }}>
+                What Our Clients Say
+              </span>
+              <div className="flex items-center gap-2">
+                <GoogleIcon />
+                <div className="text-right">
+                  <p className="font-sans font-bold text-sm leading-none" style={{ color: "#ffffff" }}>5.0</p>
+                  <p className="font-sans text-[11px] mt-0.5" style={{ color: "rgba(255,255,255,0.75)" }}>Google Reviews</p>
                 </div>
               </div>
-
-              {/* Featured testimonial */}
-              <div className="grid lg:grid-cols-[220px_1fr] gap-0" style={{ background: "#f8f9f6" }}>
-                {/* Left: avatar, name, role, arrows */}
-                <div className="flex flex-col justify-between p-8 lg:p-10" style={{ borderRight: "1px solid rgba(0,0,0,0.08)" }}>
-                  <div>
-                    <PersonAvatar size={56} />
-                    <p className="font-sans font-bold text-sm mt-3" style={{ color: NAVY }}>{featured.name}</p>
-                    <span
-                      className="inline-block mt-1 px-2 py-0.5 font-sans text-xs"
-                      style={{ border: "1px solid rgba(0,0,0,0.15)", borderRadius: "2px", color: "rgba(0,0,0,0.55)" }}
-                    >
-                      {featured.comp || featured.role}
-                    </span>
-                  </div>
-                  <div className="flex gap-2 mt-8">
-                    <button
-                      onClick={() => setActiveIdx((activeIdx - 1 + testimonials.length) % testimonials.length)}
-                      className="w-8 h-8 flex items-center justify-center transition-colors"
-                      style={{ border: "1px solid rgba(0,0,0,0.2)", borderRadius: "2px", background: "#ffffff", color: NAVY }}
-                      aria-label="Previous review"
-                    >
-                      <ChevronLeft className="w-4 h-4" />
-                    </button>
-                    <button
-                      onClick={() => setActiveIdx((activeIdx + 1) % testimonials.length)}
-                      className="w-8 h-8 flex items-center justify-center transition-colors"
-                      style={{ border: "1px solid rgba(0,0,0,0.2)", borderRadius: "2px", background: "#ffffff", color: NAVY }}
-                      aria-label="Next review"
-                    >
-                      <ChevronRight className="w-4 h-4" />
-                    </button>
-                  </div>
-                </div>
-
-                {/* Right: quote + rating */}
-                <div className="p-8 lg:p-10 flex flex-col justify-between">
-                  <div>
-                    <div className="font-serif leading-none mb-4" style={{ color: NAVY, fontSize: "52px" }}>&ldquo;</div>
-                    <p className="font-sans leading-relaxed" style={{ color: "rgba(0,0,0,0.75)", fontSize: "16px", lineHeight: 1.75 }}>
-                      {featured.text}
-                    </p>
-                  </div>
-                  <div className="flex items-center gap-4 mt-8 pt-5" style={{ borderTop: "1px solid rgba(0,0,0,0.1)" }}>
-                    <span className="font-display font-bold" style={{ color: NAVY, fontSize: "22px" }}>5.0/5.0</span>
-                    <span className="font-sans text-sm" style={{ color: "rgba(0,0,0,0.55)", maxWidth: "180px", lineHeight: 1.4 }}>
-                      Excellent, professional products &amp; service
-                    </span>
-                    <div className="ml-auto font-serif leading-none" style={{ color: NAVY, fontSize: "36px" }}>&rdquo;</div>
-                  </div>
-                </div>
-              </div>
-
-              {/* 3-column grid cards */}
-              <div className="grid lg:grid-cols-3" style={{ borderTop: "1px solid rgba(0,0,0,0.08)" }}>
-                {gridTestimonials.map((t, i) => (
-                  <div
-                    key={i}
-                    className="p-7 flex flex-col"
-                    style={{
-                      background: "#ffffff",
-                      borderRight: i < 2 ? "1px solid rgba(0,0,0,0.08)" : "none",
-                    }}
-                  >
-                    <div className="font-serif leading-none mb-5" style={{ color: NAVY, fontSize: "40px" }}>&ldquo;</div>
-                    <p className="font-sans text-sm leading-relaxed flex-1 mb-6" style={{ color: "rgba(0,0,0,0.68)", lineHeight: 1.75 }}>
-                      {t.text}
-                    </p>
-                    <div className="flex items-center gap-3 pt-4" style={{ borderTop: "1px solid rgba(0,0,0,0.08)" }}>
-                      <PersonAvatar size={40} />
-                      <div>
-                        <p className="font-sans font-bold text-sm" style={{ color: NAVY }}>{t.name}</p>
-                        <p className="font-sans text-xs mt-0.5" style={{ color: "rgba(0,0,0,0.45)" }}>
-                          {t.comp ? `Customer, ${t.comp}` : t.role}
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-
             </div>
           </FadeIn>
+
+          <FadeIn>
+            <div className="grid lg:grid-cols-[340px_1fr] gap-0" style={{ background: "#f8f9f6", borderRadius: "2px", overflow: "hidden" }}>
+              <div className="flex flex-col justify-between p-8 lg:p-10" style={{ borderRight: "1px solid rgba(0,0,0,0.08)" }}>
+                <div>
+                  <PersonAvatar size={56} />
+                  <p className="font-sans font-bold text-sm mt-3" style={{ color: NAVY }}>{featured.name}</p>
+                  <span className="inline-block mt-1 px-2 py-0.5 font-sans text-xs" style={{ border: "1px solid rgba(0,0,0,0.15)", borderRadius: "2px", color: "rgba(0,0,0,0.55)" }}>
+                    {featured.comp || featured.role}
+                  </span>
+                </div>
+                <div className="flex gap-2 mt-8">
+                  <button
+                    onClick={() => setActiveIdx((activeIdx - 1 + testimonials.length) % testimonials.length)}
+                    className="w-8 h-8 flex items-center justify-center transition-colors"
+                    style={{ border: "1px solid rgba(0,0,0,0.2)", borderRadius: "2px", background: "#ffffff", color: NAVY }}
+                    aria-label="Previous review"
+                  >
+                    <ChevronLeft className="w-4 h-4" />
+                  </button>
+                  <button
+                    onClick={() => setActiveIdx((activeIdx + 1) % testimonials.length)}
+                    className="w-8 h-8 flex items-center justify-center transition-colors"
+                    style={{ border: "1px solid rgba(0,0,0,0.2)", borderRadius: "2px", background: "#ffffff", color: NAVY }}
+                    aria-label="Next review"
+                  >
+                    <ChevronRight className="w-4 h-4" />
+                  </button>
+                </div>
+              </div>
+
+              <div className="p-8 lg:p-10 flex flex-col justify-between">
+                <div>
+                  <div className="font-serif leading-none mb-4" style={{ color: NAVY, fontSize: "52px" }}>&ldquo;</div>
+                  <p className="font-sans leading-relaxed" style={{ color: "rgba(0,0,0,0.75)", fontSize: "16px", lineHeight: 1.75 }}>
+                    {featured.text}
+                  </p>
+                </div>
+                <div className="flex items-center gap-4 mt-8 pt-5" style={{ borderTop: "1px solid rgba(0,0,0,0.1)" }}>
+                  <span className="font-display font-bold" style={{ color: NAVY, fontSize: "22px" }}>5.0/5.0</span>
+                  <span className="font-sans text-sm" style={{ color: "rgba(0,0,0,0.55)", maxWidth: "180px", lineHeight: 1.4 }}>
+                    Excellent, professional products &amp; service
+                  </span>
+                  <div className="ml-auto font-serif leading-none" style={{ color: NAVY, fontSize: "36px" }}>&rdquo;</div>
+                </div>
+              </div>
+            </div>
+          </FadeIn>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
+            {[
+              { text: testimonials[0].text, name: testimonials[0].name, role: testimonials[0].role, comp: testimonials[0].comp },
+              { text: testimonials[3].text, name: testimonials[3].name, role: testimonials[3].role, comp: testimonials[3].comp },
+              { text: testimonials[5].text, name: testimonials[5].name, role: testimonials[5].role, comp: testimonials[5].comp },
+              { text: testimonials[6].text, name: testimonials[6].name, role: testimonials[6].role, comp: testimonials[6].comp },
+              { text: testimonials[7].text, name: testimonials[7].name, role: testimonials[7].role, comp: testimonials[7].comp },
+              { text: testimonials[8].text, name: testimonials[8].name, role: testimonials[8].role, comp: testimonials[8].comp },
+            ].map((t, i) => (
+              <FadeIn key={i} delay={i * 0.05}>
+                <div className="h-full p-6 flex flex-col" style={{ background: "#ffffff", border: "1px solid rgba(0,0,0,0.08)", borderRadius: "2px", minHeight: "280px" }}>
+                  <div className="font-serif leading-none mb-5" style={{ color: NAVY, fontSize: "40px" }}>&ldquo;</div>
+                  <p className="font-sans text-sm leading-relaxed flex-1" style={{ color: "rgba(0,0,0,0.68)", lineHeight: 1.75 }}>
+                    {t.text}
+                  </p>
+                  <div className="flex items-center gap-3 pt-5 mt-5" style={{ borderTop: "1px solid rgba(0,0,0,0.08)" }}>
+                    <PersonAvatar size={40} />
+                    <div>
+                      <p className="font-sans font-bold text-sm" style={{ color: NAVY }}>{t.name}</p>
+                      <p className="font-sans text-xs mt-0.5" style={{ color: "rgba(0,0,0,0.45)" }}>
+                        {t.comp ? `Customer, ${t.comp}` : t.role}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
         </div>
       </section>
 
