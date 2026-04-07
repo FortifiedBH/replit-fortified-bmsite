@@ -133,7 +133,7 @@ export default function UseCases() {
                 {useCases.map((c, i) => (
                   <AccordionItem key={i} value={`case-${i}`} className="px-6 first:pt-4 last:pb-2" style={{ borderColor: "rgba(0,0,0,0.12)" }}>
                     <AccordionTrigger
-                      className="font-sans normal-case tracking-normal font-semibold text-[15px] text-left hover:no-underline py-5"
+                      className="font-sans normal-case tracking-normal font-bold text-[15px] text-left hover:no-underline py-5"
                       style={{ color: NAVY }}
                     >
                       {c.title}
