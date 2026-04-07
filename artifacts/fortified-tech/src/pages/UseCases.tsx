@@ -223,6 +223,12 @@ export default function UseCases() {
                   </Link>
                 </div>
                 <div className="relative overflow-hidden rounded-sm">
+                  <div
+                    className="absolute top-4 left-4 z-10 flex items-center justify-center rounded-full"
+                    style={{ width: "44px", height: "44px", backgroundColor: VOLT }}
+                  >
+                    <img src="/images/brand-icon.png" alt="Fortified" className="w-6 h-6 object-contain" />
+                  </div>
                   <img
                     src={stories[activeStory].image}
                     alt={stories[activeStory].tab}
