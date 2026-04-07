@@ -3,7 +3,6 @@ import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
-import { useState } from "react";
 import { useSEO } from "@/hooks/useSEO";
 
 const NAVY = "#001F3E";
@@ -49,9 +48,6 @@ const industries = [
 ];
 
 export default function Industries() {
-  const [activeIndex, setActiveIndex] = useState(0);
-  const activeIndustry = industries[activeIndex];
-
   useSEO({
     title: "Industries We Serve | Fortified Technologies",
     description: "Fortified Technologies delivers expert security and connectivity solutions across corporate offices, healthcare, education, retail, and nonprofits.",
@@ -67,25 +63,16 @@ export default function Industries() {
 
       <nav className="bg-white border-b border-gray-200 sticky top-0 z-30">
         <div className="max-w-[1300px] mx-auto px-6">
-          <ul className="flex flex-wrap items-center gap-x-2 gap-y-2 py-4">
-            {industries.map((ind, i) => (
+          <ul className="flex flex-wrap items-center gap-x-8 gap-y-0 py-4">
+            {industries.map((ind) => (
               <li key={ind.slug}>
-                <button
-                  type="button"
-                  onClick={() => setActiveIndex(i)}
-                  className="font-sans text-sm font-medium whitespace-nowrap transition-colors duration-200"
-                  style={{
-                    color: activeIndex === i ? NAVY : "rgba(0,31,62,0.75)",
-                    background: activeIndex === i ? "#F4F5F1" : "transparent",
-                    border: "1px solid transparent",
-                    borderColor: activeIndex === i ? "rgba(0,31,62,0.08)" : "transparent",
-                    boxShadow: activeIndex === i ? "0 1px 4px rgba(0,0,0,0.08)" : "none",
-                    borderRadius: "4px",
-                    padding: "0.55rem 0.9rem",
-                  }}
+                <a
+                  href={`#${ind.slug}`}
+                  className="font-sans text-sm font-medium transition-colors hover:opacity-60 whitespace-nowrap"
+                  style={{ color: NAVY }}
                 >
                   {ind.name}
-                </button>
+                </a>
               </li>
             ))}
           </ul>
@@ -94,46 +81,55 @@ export default function Industries() {
 
       <section className="py-16" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-6 flex flex-col gap-10">
-          <FadeIn key={activeIndustry.slug}>
-            <div
-              className="grid lg:grid-cols-2 items-center gap-14 overflow-hidden"
-              style={{
-                borderRadius: "8px",
-              }}
-            >
-              <div
-                className="relative min-h-[320px] lg:min-h-[420px]"
-                style={{
-                  backgroundImage: `url(${activeIndustry.image})`,
-                  backgroundSize: "cover",
-                  backgroundPosition: "center",
-                  borderRadius: "6px",
-                }}
-              />
+          {industries.map((ind, i) => {
+            const imageRight = i % 2 !== 0;
+            return (
+              <FadeIn key={ind.slug} delay={i * 0.06}>
+                <div
+                  id={ind.slug}
+                  className={`grid lg:grid-cols-2 items-center gap-14 overflow-hidden${imageRight ? " lg:[direction:rtl]" : ""}`}
+                  style={{
+                    borderRadius: "8px",
+                  }}
+                >
+                  <div
+                    className="relative min-h-[320px] lg:min-h-[420px] lg:[direction:ltr]"
+                    style={{
+                      backgroundImage: `url(${ind.image})`,
+                      backgroundSize: "cover",
+                      backgroundPosition: "center",
+                      borderRadius: "6px",
+                    }}
+                  >
+                    <div className="absolute top-5 left-5">
+                      <span
+                        className="font-sans text-[11px] px-2.5 py-1"
+                        style={{ background: "#F1F1F1", color: "rgba(0,31,62,0.68)", borderRadius: "3px" }}
+                      >
+                        Industries
+                      </span>
+                    </div>
+                  </div>
 
-              <div className="flex flex-col justify-center">
-                <span
-                  className="inline-block font-sans text-[11px] mb-4 px-2.5 py-1"
-                  style={{ background: "#F1F1F1", color: "rgba(0,31,62,0.68)", borderRadius: "3px" }}
-                >
-                  Industries
-                </span>
-                <h2 className="font-display uppercase mb-5 leading-tight" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.6vw,36px)" }}>
-                  {activeIndustry.name}
-                </h2>
-                <p className="font-sans leading-relaxed mb-7 max-w-[420px]" style={{ color: "rgba(0,0,0,0.62)", fontSize: "16px", lineHeight: 1.55 }}>
-                  {activeIndustry.desc}
-                </p>
-                <Link
-                  to={`/industries#${activeIndustry.slug}`}
-                  className="inline-flex items-center gap-2 self-start font-sans font-semibold text-sm px-5 py-2.5 transition-opacity hover:opacity-80"
-                  style={{ background: VOLT, color: NAVY, borderRadius: "4px" }}
-                >
-                  Learn More <ArrowRight className="w-4 h-4" />
-                </Link>
-              </div>
-            </div>
-          </FadeIn>
+                  <div className="flex flex-col justify-center lg:[direction:ltr]">
+                    <h2 className="font-display uppercase mb-5 leading-tight" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.6vw,36px)" }}>
+                      {ind.name}
+                    </h2>
+                    <p className="font-sans leading-relaxed mb-7 max-w-[420px]" style={{ color: "rgba(0,0,0,0.62)", fontSize: "16px", lineHeight: 1.55 }}>
+                      {ind.desc}
+                    </p>
+                    <Link
+                      to={`/industries#${ind.slug}`}
+                      className="inline-flex items-center gap-2 self-start font-sans font-semibold text-sm px-5 py-2.5 transition-opacity hover:opacity-80"
+                      style={{ background: VOLT, color: NAVY, borderRadius: "4px" }}
+                    >
+                      Learn More <ArrowRight className="w-4 h-4" />
+                    </Link>
+                  </div>
+                </div>
+              </FadeIn>
+            );
+          })}
         </div>
       </section>
 
