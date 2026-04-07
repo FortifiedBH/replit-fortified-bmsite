@@ -197,7 +197,7 @@ export default function UseCases() {
 
             <FadeIn key={activeStory} delay={0.05}>
               <div className="grid lg:grid-cols-2 gap-16 items-center py-14">
-                <div>
+                <div className="flex flex-col justify-between h-full">
                   <p className="font-sans text-base leading-relaxed" style={{ color: "rgba(0,0,0,0.70)" }}>
                     {stories[activeStory].desc.split(/\*\*(.+?)\*\*/).map((part, j) =>
                       j % 2 === 1
@@ -205,6 +205,13 @@ export default function UseCases() {
                         : part
                     )}
                   </p>
+                  <Link
+                    to="/contact-us"
+                    className="inline-flex items-center gap-2 self-start mt-10 px-6 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
+                    style={{ background: VOLT, color: NAVY, borderRadius: "4px" }}
+                  >
+                    Connect Us Now <ArrowRight className="w-4 h-4" />
+                  </Link>
                 </div>
                 <div className="relative">
                   <img
