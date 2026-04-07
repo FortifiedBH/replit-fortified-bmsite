@@ -117,20 +117,45 @@ export default function FaqGlossary() {
             <h2 className="font-display uppercase mb-10" style={{ color: NAVY, fontSize: "clamp(1.4rem,2.5vw,32px)", lineHeight: 1.1 }}>
               Technology Glossary
             </h2>
-            <div className="space-y-4">
-              {glossary.map((item, i) => (
-                <div key={i} className="py-5 px-6" style={{ borderLeft: `3px solid ${VOLT}`, background: STEEL, borderRadius: "0 4px 4px 0" }}>
-                  <h3 className="font-display uppercase text-sm mb-2" style={{ color: NAVY, fontWeight: 700 }}>
-                    {String(i + 1).padStart(2, "0")}. {item.term}
-                  </h3>
-                  <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.65)" }}>{item.def}</p>
-                  {item.why && (
-                    <p className="font-sans text-xs mt-2" style={{ color: "rgba(0,31,62,0.65)", fontStyle: "italic" }}>
-                      Why it matters: {item.why}
-                    </p>
-                  )}
+            <div className="grid lg:grid-cols-[1fr_260px] gap-10 items-start">
+              {/* Entries */}
+              <div className="space-y-4">
+                {glossary.map((item, i) => (
+                  <div key={i} id={`glossary-${i}`} className="py-5 px-6" style={{ borderLeft: `3px solid ${VOLT}`, background: STEEL, borderRadius: "0 4px 4px 0" }}>
+                    <h3 className="font-sans font-bold text-sm mb-2" style={{ color: NAVY }}>
+                      {item.term}:
+                    </h3>
+                    <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.65)" }}>{item.def}</p>
+                    {item.why && (
+                      <p className="font-sans text-xs mt-2" style={{ color: "rgba(0,31,62,0.65)", fontStyle: "italic" }}>
+                        Why it matters: {item.why}
+                      </p>
+                    )}
+                  </div>
+                ))}
+              </div>
+
+              {/* Sticky index sidebar */}
+              <div className="sticky top-24">
+                <div className="rounded-sm overflow-hidden" style={{ border: "1px solid rgba(0,31,62,0.12)" }}>
+                  <div className="px-5 py-4" style={{ backgroundColor: NAVY }}>
+                    <p className="font-display uppercase font-bold text-sm tracking-widest" style={{ color: VOLT }}>Glossary</p>
+                  </div>
+                  <ol className="py-3 px-5 space-y-1" style={{ backgroundColor: "#ffffff" }}>
+                    {glossary.map((item, i) => (
+                      <li key={i}>
+                        <a
+                          href={`#glossary-${i}`}
+                          className="font-sans text-xs leading-relaxed transition-colors hover:text-[#001F3E]"
+                          style={{ color: "rgba(0,0,0,0.55)" }}
+                        >
+                          {i + 1}.&nbsp; {item.term}:
+                        </a>
+                      </li>
+                    ))}
+                  </ol>
                 </div>
-              ))}
+              </div>
             </div>
           </FadeIn>
         </div>
