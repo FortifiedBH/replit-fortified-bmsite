@@ -1,22 +1,16 @@
 import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
+import { ServiceIntroSection } from "@/components/ServiceIntroSection";
+import { SolutionsSection } from "@/components/SolutionsSection";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
 const HERO = "/images/warehouse.jpg";
-const BRAND_ICON = "/images/brand-icon.png";
-
-const WHY_CARDS = [
-  { title: "Reliability", text: "High-quality cabling minimizes downtime and connectivity issues." },
-  { title: "Scalability", text: "Easily adapt to new technologies and increased bandwidth needs." },
-  { title: "Cost Efficiency", text: "Durable installations reduce the need for frequent replacements." },
-  { title: "Professional Installation", text: "Experienced technicians provide clean and compliant setups." },
-];
 
 const PROCESS_STEPS = [
   {
@@ -53,50 +47,13 @@ export default function CablingServices() {
         heroImage={HERO}
       />
 
-      {/* What We Do */}
-      <section className="py-20" style={{ background: "#ffffff" }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-16 items-start">
-            <FadeIn>
-              <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
-                What We Do
-              </span>
-              <h2 className="font-display uppercase mb-6" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
-                Structured Infrastructure Built for Performance and Growth
-              </h2>
-              <p className="font-sans mb-4" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
-                For 30 years, Fortified Technologies has specialized in providing exceptional cabling and infrastructure installation. Providing clean, professional, scalable installation with unmatched standards.
-              </p>
-              <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
-                Our cabling solutions are designed for both data and voice communication, ensuring your infrastructure is ready for future growth and technology advancements.
-              </p>
-              <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}>
-                Connect Us Now <ArrowRight className="w-4 h-4" />
-              </Link>
-            </FadeIn>
-
-            <FadeIn delay={0.15}>
-              <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
-                Why Choose Us
-              </span>
-              <h3 className="font-display uppercase mb-6" style={{ color: NAVY, fontSize: "clamp(1.3rem,2vw,26px)", lineHeight: 1.15 }}>
-                A Strong Foundation for Reliable Connectivity
-              </h3>
-              <div className="grid sm:grid-cols-2 gap-4">
-                {WHY_CARDS.map((c, i) => (
-                  <div key={i} className="p-5" style={{ background: STEEL, border: "1px solid rgba(0,0,0,0.07)", borderRadius: "6px" }}>
-                    <div className="w-8 h-8 flex items-center justify-center mb-3" style={{ background: VOLT, borderRadius: "4px" }}>
-                      <Check className="w-4 h-4" style={{ color: NAVY }} />
-                    </div>
-                    <h4 className="font-display uppercase font-bold text-sm mb-1.5" style={{ color: NAVY }}>{c.title}</h4>
-                    <p className="font-sans text-xs leading-relaxed" style={{ color: "rgba(0,0,0,0.60)" }}>{c.text}</p>
-                  </div>
-                ))}
-              </div>
-            </FadeIn>
-          </div>
-        </div>
-      </section>
+      <ServiceIntroSection
+        heading="Structured Infrastructure Built for Performance and Growth"
+        body="For 30 years, Fortified Technologies has specialized in providing exceptional cabling and infrastructure installation — clean, professional, scalable, and built to unmatched standards. Our cabling solutions are designed for both data and voice communication, ensuring your infrastructure is ready for future growth and technology advancements."
+        image={HERO}
+        imageAlt="Professional cabling installation"
+        ctaText="Connect Us Now"
+      />
 
       {/* Our Process */}
       <section className="py-20" style={{ background: STEEL }}>
@@ -121,50 +78,20 @@ export default function CablingServices() {
                 ))}
               </div>
             </FadeIn>
-            <FadeIn delay={0.15} className="flex items-center justify-center">
-              <img src={BRAND_ICON} alt="Fortified Technologies" className="w-32 h-32 object-contain" loading="lazy" />
+            <FadeIn delay={0.15}>
+              <img src={HERO} alt="Cabling infrastructure" className="w-full h-auto object-cover rounded-lg" loading="lazy" />
             </FadeIn>
           </div>
         </div>
       </section>
 
-      {/* Solutions */}
-      <section className="py-20" style={{ background: "#ffffff" }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn className="mb-4">
-            <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
-              Solutions
-            </span>
-            <h2 className="font-display uppercase mb-6" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
-              Comprehensive Cabling Expertise
-            </h2>
-          </FadeIn>
-          <FadeIn className="mb-10 flex flex-wrap gap-3">
-            <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-2.5 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}>
-              Build A Quote <ArrowRight className="w-4 h-4" />
-            </Link>
-            <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-2.5 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}>
-              Connect Us Now <ArrowRight className="w-4 h-4" />
-            </Link>
-          </FadeIn>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {SOLUTIONS.map((s, i) => (
-              <FadeIn key={i} delay={i * 0.07}>
-                <div className="p-6 flex flex-col h-full" style={{ background: STEEL, border: "1px solid rgba(0,0,0,0.07)", borderRadius: "6px" }}>
-                  <div className="w-7 h-7 flex items-center justify-center mb-4 font-display font-bold text-xs" style={{ background: NAVY, color: VOLT, borderRadius: "3px" }}>
-                    {i + 1}
-                  </div>
-                  <h4 className="font-display uppercase font-bold text-sm mb-2" style={{ color: NAVY }}>{s.title}</h4>
-                  <p className="font-sans text-xs leading-relaxed flex-1" style={{ color: "rgba(0,0,0,0.62)" }}>{s.text}</p>
-                  <Link to="/contact-us" className="mt-4 inline-flex items-center gap-1 font-sans text-xs font-medium transition-opacity hover:opacity-70" style={{ color: NAVY }}>
-                    Discover Now <ArrowRight className="w-3.5 h-3.5" />
-                  </Link>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <SolutionsSection
+        heading="Comprehensive Cabling Expertise"
+        description="From structured data runs to full fiber builds, our cabling services cover every aspect of your infrastructure — delivered on time, on standard, and built to last."
+        solutions={SOLUTIONS}
+        primaryCta={{ label: "Build A Quote", href: "/contact-us" }}
+        secondaryCta={{ label: "Connect Us Now", href: "/contact-us" }}
+      />
 
       {/* Navy CTA */}
       <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/warehouse.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}>

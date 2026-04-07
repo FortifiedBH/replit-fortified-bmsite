@@ -4,21 +4,13 @@ import { ServiceIntroSection } from "@/components/ServiceIntroSection";
 import { SolutionsSection } from "@/components/SolutionsSection";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
 const HERO = "/images/mental-health-03.jpg";
-const BRAND_ICON = "/images/brand-icon.png";
-
-const WHY_CARDS = [
-  { title: "Proactive Security Measures", text: "Prevent incidents before they occur." },
-  { title: "Enhanced Property Safety", text: "Improve the safety and appeal of your facilities." },
-  { title: "Regulatory Compliance", text: "Ensure compliance with safety and security standards." },
-  { title: "Expert Guidance", text: "Benefit from our extensive experience in security design." },
-];
 
 const PROCESS_STEPS = [
   {
@@ -86,24 +78,10 @@ export default function SecurityAssessment() {
                 ))}
               </div>
             </FadeIn>
-            <FadeIn delay={0.15} className="flex items-center justify-center">
-              <img src={BRAND_ICON} alt="Fortified Technologies" className="w-32 h-32 object-contain" loading="lazy" />
+            <FadeIn delay={0.15}>
+              <img src={HERO} alt="Security assessment site" className="w-full h-auto object-cover rounded-lg" loading="lazy" />
             </FadeIn>
           </div>
-        </div>
-      </section>
-
-      {/* Solutions */}
-      <section className="py-20" style={{ background: "#ffffff" }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn className="mb-4">
-            <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
-              Solutions
-            </span>
-            <h2 className="font-display uppercase mb-6" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
-              What You Receive From a CPTED Assessment
-            </h2>
-          </FadeIn>
         </div>
       </section>
 
