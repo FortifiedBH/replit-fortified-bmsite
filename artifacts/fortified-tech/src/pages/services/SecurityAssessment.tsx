@@ -1,5 +1,6 @@
 import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
+import { ServiceIntroSection } from "@/components/ServiceIntroSection";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check } from "lucide-react";
@@ -53,50 +54,13 @@ export default function SecurityAssessment() {
         heroImage={HERO}
       />
 
-      {/* What We Do */}
-      <section className="py-20" style={{ background: "#ffffff" }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-16 items-start">
-            <FadeIn>
-              <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
-                What We Do
-              </span>
-              <h2 className="font-display uppercase mb-6" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
-                Crime Prevention Through Environmental Design
-              </h2>
-              <p className="font-sans mb-4" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
-                Our Security Assessment Services incorporate CPTED principles to help businesses design safer environments.
-              </p>
-              <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
-                Through strategic planning and design, we enhance security by addressing potential vulnerabilities and implementing effective prevention strategies.
-              </p>
-              <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}>
-                Connect Us Now <ArrowRight className="w-4 h-4" />
-              </Link>
-            </FadeIn>
-
-            <FadeIn delay={0.15}>
-              <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
-                Why Choose Us
-              </span>
-              <h3 className="font-display uppercase mb-6" style={{ color: NAVY, fontSize: "clamp(1.3rem,2vw,26px)", lineHeight: 1.15 }}>
-                A Strong Foundation for Reliable Connectivity
-              </h3>
-              <div className="grid sm:grid-cols-2 gap-4">
-                {WHY_CARDS.map((c, i) => (
-                  <div key={i} className="p-5" style={{ background: STEEL, border: "1px solid rgba(0,0,0,0.07)", borderRadius: "6px" }}>
-                    <div className="w-8 h-8 flex items-center justify-center mb-3" style={{ background: VOLT, borderRadius: "4px" }}>
-                      <Check className="w-4 h-4" style={{ color: NAVY }} />
-                    </div>
-                    <h4 className="font-display uppercase font-bold text-sm mb-1.5" style={{ color: NAVY }}>{c.title}</h4>
-                    <p className="font-sans text-xs leading-relaxed" style={{ color: "rgba(0,0,0,0.60)" }}>{c.text}</p>
-                  </div>
-                ))}
-              </div>
-            </FadeIn>
-          </div>
-        </div>
-      </section>
+      <ServiceIntroSection
+        heading="Crime Prevention Through Environmental Design"
+        body="Our Security Assessment Services incorporate CPTED principles to help businesses design safer environments. Through strategic planning and design, we enhance security by addressing potential vulnerabilities and implementing effective prevention strategies."
+        image={HERO}
+        imageAlt="Security assessment"
+        ctaText="Connect Us Now"
+      />
 
       {/* Our Process */}
       <section className="py-20" style={{ background: STEEL }}>
