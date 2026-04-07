@@ -126,21 +126,43 @@ export default function OurPartners() {
         </div>
       </section>
 
-      {/* Partner logo grid */}
-      <section className="py-16" style={{ background: STEEL }}>
+      {/* Partner logo carousel */}
+      <section className="py-16" style={{ background: STEEL, overflow: "hidden" }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn className="mb-10">
-            <h2 className="font-display uppercase text-center" style={{ color: NAVY, fontSize: "clamp(1.4rem,2.2vw,30px)", lineHeight: 1.1 }}>
+          <FadeIn className="mb-10 text-center">
+            <h2 className="font-display uppercase" style={{ color: NAVY, fontSize: "clamp(1.4rem,2.2vw,30px)", lineHeight: 1.1 }}>
               Some Of Our Partners
             </h2>
           </FadeIn>
-          <div className="grid grid-cols-4 sm:grid-cols-5 lg:grid-cols-10 gap-4">
-            {PARTNER_LOGOS.map((src, i) => (
-              <FadeIn key={i} delay={i * 0.02}>
-                <div className="flex items-center justify-center p-3 aspect-square" style={{ background: "#ffffff", border: "1px solid rgba(0,0,0,0.07)", borderRadius: "6px" }}>
-                  <img src={src} alt={`Partner ${i + 1}`} className="w-full h-full object-contain" loading="lazy" onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }} />
-                </div>
-              </FadeIn>
+        </div>
+        <style>{`
+          @keyframes marquee {
+            from { transform: translateX(0); }
+            to   { transform: translateX(-50%); }
+          }
+          .logo-track {
+            display: flex;
+            width: max-content;
+            animation: marquee 40s linear infinite;
+          }
+          .logo-track:hover { animation-play-state: paused; }
+        `}</style>
+        <div style={{ width: "100%", overflow: "hidden" }}>
+          <div className="logo-track">
+            {[...PARTNER_LOGOS, ...PARTNER_LOGOS].map((src, i) => (
+              <div
+                key={i}
+                className="flex items-center justify-center flex-shrink-0"
+                style={{ width: "260px", height: "130px", padding: "0 36px" }}
+              >
+                <img
+                  src={src}
+                  alt={`Partner ${(i % PARTNER_LOGOS.length) + 1}`}
+                  style={{ maxWidth: "100%", maxHeight: "90px", objectFit: "contain", filter: "grayscale(1)", opacity: 0.7, transition: "filter 0.3s, opacity 0.3s" }}
+                  onMouseEnter={e => { (e.currentTarget as HTMLImageElement).style.filter = "grayscale(0)"; (e.currentTarget as HTMLImageElement).style.opacity = "1"; }}
+                  onMouseLeave={e => { (e.currentTarget as HTMLImageElement).style.filter = "grayscale(1)"; (e.currentTarget as HTMLImageElement).style.opacity = "0.7"; }}
+                />
+              </div>
             ))}
           </div>
         </div>
