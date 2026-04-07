@@ -106,54 +106,105 @@ export function CategoryLayout({ activeCategory }: { activeCategory: string }) {
       <section className="py-16" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           {filtered.length > 0 ? (
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {filtered.map((post, i) => (
-                <FadeIn key={i} delay={i * 0.1}>
-                  <Link
-                    to={post.slug}
-                    className="group flex flex-col h-full transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
-                    style={{
-                      background: "#ffffff",
-                      border: "1px solid rgba(0,0,0,0.09)",
-                      borderRadius: "4px",
-                      overflow: "hidden",
-                    }}
-                  >
-                    {/* Thumbnail */}
-                    <div className="overflow-hidden" style={{ height: "220px" }}>
-                      <PostImg src={post.img} alt={post.title} />
+            <>
+              {/* Featured first post */}
+              <FadeIn>
+                <Link
+                  to={filtered[0].slug}
+                  className="group flex flex-col lg:flex-row mb-10 overflow-hidden"
+                  style={{ borderRadius: "6px", minHeight: "400px" }}
+                >
+                  {/* Image */}
+                  <div className="relative lg:w-[58%] overflow-hidden" style={{ minHeight: "300px" }}>
+                    <div
+                      className="absolute top-4 left-4 z-10 flex items-center justify-center rounded-full"
+                      style={{ width: "44px", height: "44px", backgroundColor: VOLT }}
+                    >
+                      <img src="/images/brand-icon.png" alt="Fortified" className="w-6 h-6 object-contain" />
                     </div>
-                    {/* Content */}
-                    <div className="p-6 flex flex-col flex-1">
-                      <div className="flex items-center justify-between mb-4">
-                        <span
-                          className="font-sans text-xs font-medium px-2 py-1"
-                          style={{ background: VOLT, color: NAVY, borderRadius: "2px" }}
-                        >
-                          {post.cat}
-                        </span>
-                        <span className="font-sans text-xs" style={{ color: "rgba(0,0,0,0.45)" }}>{post.date}</span>
-                      </div>
-                      <h3
-                        className="font-display uppercase text-sm mb-3 flex-1 leading-snug transition-colors group-hover:text-[#001F3E]"
-                        style={{ color: NAVY, fontWeight: 700 }}
-                      >
-                        {post.title}
-                      </h3>
-                      <p className="font-sans text-xs leading-relaxed mb-5" style={{ color: "rgba(0,0,0,0.55)" }}>
-                        {post.excerpt}
-                      </p>
+                    <PostImg src={filtered[0].img} alt={filtered[0].title} />
+                  </div>
+                  {/* Panel */}
+                  <div className="lg:w-[42%] flex flex-col justify-between p-10" style={{ backgroundColor: NAVY }}>
+                    <div>
                       <span
-                        className="inline-flex items-center gap-1 font-sans text-xs font-medium transition-colors group-hover:text-[#E0F479]"
-                        style={{ color: NAVY }}
+                        className="inline-block font-sans text-xs font-semibold px-3 py-1 mb-6"
+                        style={{ background: VOLT, color: NAVY, borderRadius: "3px" }}
                       >
-                        Read Article <ArrowRight className="w-3.5 h-3.5" />
+                        {filtered[0].cat}
+                      </span>
+                      <h2
+                        className="font-display uppercase mb-4 leading-tight"
+                        style={{ color: "#ffffff", fontSize: "clamp(1.4rem,2.2vw,2rem)" }}
+                      >
+                        {filtered[0].title}
+                      </h2>
+                      <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
+                        {filtered[0].excerpt}
+                      </p>
+                    </div>
+                    <div className="mt-8">
+                      <span
+                        className="inline-flex items-center gap-2 font-sans font-semibold text-sm px-5 py-3 transition-opacity group-hover:opacity-80"
+                        style={{ background: VOLT, color: NAVY, borderRadius: "4px" }}
+                      >
+                        Read Now <ArrowRight className="w-4 h-4" />
                       </span>
                     </div>
-                  </Link>
-                </FadeIn>
-              ))}
-            </div>
+                  </div>
+                </Link>
+              </FadeIn>
+
+              {/* Remaining posts grid */}
+              {filtered.length > 1 && (
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                  {filtered.slice(1).map((post, i) => (
+                    <FadeIn key={i} delay={i * 0.1}>
+                      <Link
+                        to={post.slug}
+                        className="group flex flex-col h-full transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+                        style={{
+                          background: "#ffffff",
+                          border: "1px solid rgba(0,0,0,0.09)",
+                          borderRadius: "4px",
+                          overflow: "hidden",
+                        }}
+                      >
+                        <div className="overflow-hidden" style={{ height: "220px" }}>
+                          <PostImg src={post.img} alt={post.title} />
+                        </div>
+                        <div className="p-6 flex flex-col flex-1">
+                          <div className="flex items-center justify-between mb-4">
+                            <span
+                              className="font-sans text-xs font-medium px-2 py-1"
+                              style={{ background: VOLT, color: NAVY, borderRadius: "2px" }}
+                            >
+                              {post.cat}
+                            </span>
+                            <span className="font-sans text-xs" style={{ color: "rgba(0,0,0,0.45)" }}>{post.date}</span>
+                          </div>
+                          <h3
+                            className="font-display uppercase text-sm mb-3 flex-1 leading-snug"
+                            style={{ color: NAVY, fontWeight: 700 }}
+                          >
+                            {post.title}
+                          </h3>
+                          <p className="font-sans text-xs leading-relaxed mb-5" style={{ color: "rgba(0,0,0,0.55)" }}>
+                            {post.excerpt}
+                          </p>
+                          <span
+                            className="inline-flex items-center gap-1 font-sans text-xs font-medium transition-colors group-hover:text-[#E0F479]"
+                            style={{ color: NAVY }}
+                          >
+                            Read Article <ArrowRight className="w-3.5 h-3.5" />
+                          </span>
+                        </div>
+                      </Link>
+                    </FadeIn>
+                  ))}
+                </div>
+              )}
+            </>
           ) : (
             <FadeIn>
               <div
