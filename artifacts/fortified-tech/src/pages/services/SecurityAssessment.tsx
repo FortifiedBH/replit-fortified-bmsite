@@ -125,23 +125,20 @@ export default function SecurityAssessment() {
       />
 
       {/* Navy CTA */}
-      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/mental-health-03.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}>
+      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(/images/engineers-working-cpted.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
-            <h2 className="font-display uppercase mb-6" style={{ fontSize: "clamp(1.8rem,3.5vw,46px)", lineHeight: 1.15 }}>
-              <span style={{ color: "#ffffff" }}>Start Your Journey<br />With Us </span>
+            <h2 className="font-display uppercase mb-6" style={{ fontSize: "clamp(1.8rem,3.5vw,46px)", lineHeight: 1.05 }}>
+              <span style={{ color: "#ffffff" }}>Raise Security.<br />Simplify Management.<br /></span>
               <span style={{ color: VOLT }}>Today</span>
             </h2>
-            <p className="font-sans mb-10 max-w-xl mx-auto" style={{ color: "rgba(255,255,255,0.85)", fontSize: "17px", lineHeight: 1.7 }}>
+            <p className="font-sans mb-10 max-w-xl mx-auto font-bold" style={{ color: "rgba(255,255,255,0.92)", fontSize: "18px", lineHeight: 1.55 }}>
               Find out how Fortified Technologies can raise your business' security and connectivity.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link to="/contact-us" className="inline-flex items-center gap-2 px-6 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}>
-                Build A Quote <ArrowRight className="w-4 h-4" />
+                Get In Touch <ArrowRight className="w-4 h-4" />
               </Link>
-              <a href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 px-6 py-3 font-sans font-medium text-sm" style={{ border: "1px solid rgba(255,255,255,0.35)", color: "#ffffff", borderRadius: "6px" }}>
-                Book a Virtual Call
-              </a>
             </div>
           </FadeIn>
         </div>
