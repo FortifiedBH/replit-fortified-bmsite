@@ -9,15 +9,10 @@ const NAVY = "#001F3E";
 const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
 
-const partners = [
-  "Kensington Properties", "West Direct Express", "Birch Mountain", "Whitecap Resources",
-  "FMC", "McDaniel", "CoolIt Systems", "Denvr Dataworks", "Wolseley", "Partners Development",
-  "Melcor", "Aspen Properties", "Borger", "UofC Properties Group", "Foothills County",
-  "Town of Canmore", "Ursataur Capital", "St. Mary's University", "Trinity Christian",
-  "Glenmore Christian Academy", "Providence", "Calgary Dream Centre", "Spruce Meadows",
-  "Diocese of Calgary", "St. Anthony's Church", "Rocky View Schools", "Strathcona Tweedsmuir",
-  "Tanbridge Academy", "Master's Academy",
-];
+const partnerLogos = Array.from({ length: 20 }, (_, i) => ({
+  src: `/images/partners/partner-${String(i + 1).padStart(2, "0")}.png`,
+  alt: `Partner ${i + 1}`,
+}));
 
 type Testimonial = { name: string; role: string; comp?: string; text: string };
 
@@ -57,7 +52,7 @@ export default function Customers() {
         breadcrumbs={[{ label: "Customers" }]}
       />
 
-      <section className="py-20" style={{ background: "#ffffff" }}>
+      <section className="py-20" style={{ background: "#ffffff", overflow: "hidden" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="text-center mb-14">
             <h2
@@ -67,21 +62,37 @@ export default function Customers() {
               Partners Who Power Our Technology Ecosystem
             </h2>
           </FadeIn>
-          <div className="flex flex-wrap justify-center gap-3">
-            {partners.map((partner, i) => (
-              <FadeIn key={i} delay={i * 0.015}>
-                <div
-                  className="font-sans text-sm px-5 py-2.5"
-                  style={{
-                    background: STEEL,
-                    border: "1px solid rgba(0,31,62,0.12)",
-                    borderRadius: "4px",
-                    color: NAVY,
-                  }}
-                >
-                  {partner}
-                </div>
-              </FadeIn>
+        </div>
+
+        {/* Infinite scroll carousel */}
+        <style>{`
+          @keyframes marquee {
+            from { transform: translateX(0); }
+            to   { transform: translateX(-50%); }
+          }
+          .logo-track {
+            display: flex;
+            width: max-content;
+            animation: marquee 32s linear infinite;
+          }
+          .logo-track:hover { animation-play-state: paused; }
+        `}</style>
+        <div style={{ width: "100%", overflow: "hidden" }}>
+          <div className="logo-track">
+            {[...partnerLogos, ...partnerLogos].map((logo, i) => (
+              <div
+                key={i}
+                className="flex items-center justify-center flex-shrink-0"
+                style={{ width: "180px", height: "90px", padding: "0 28px" }}
+              >
+                <img
+                  src={logo.src}
+                  alt={logo.alt}
+                  style={{ maxWidth: "100%", maxHeight: "56px", objectFit: "contain", filter: "grayscale(1)", opacity: 0.7, transition: "filter 0.3s, opacity 0.3s" }}
+                  onMouseEnter={e => { (e.currentTarget as HTMLImageElement).style.filter = "grayscale(0)"; (e.currentTarget as HTMLImageElement).style.opacity = "1"; }}
+                  onMouseLeave={e => { (e.currentTarget as HTMLImageElement).style.filter = "grayscale(1)"; (e.currentTarget as HTMLImageElement).style.opacity = "0.7"; }}
+                />
+              </div>
             ))}
           </div>
         </div>
