@@ -10,7 +10,7 @@ import { useSEO } from "@/hooks/useSEO";
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
-const HERO = "/images/mental-health-03.jpg";
+const HERO = "/images/security-assessment-hero.jpg";
 
 const PROCESS_STEPS = [
   {
