@@ -100,16 +100,7 @@ export default function Industries() {
                       backgroundPosition: "center",
                       borderRadius: "6px",
                     }}
-                  >
-                    <div className="absolute top-5 left-5">
-                      <span
-                        className="font-sans text-[11px] px-2.5 py-1"
-                        style={{ background: "#F1F1F1", color: "rgba(0,31,62,0.68)", borderRadius: "3px" }}
-                      >
-                        Industries
-                      </span>
-                    </div>
-                  </div>
+                  />
 
                   <div className="flex flex-col justify-center lg:[direction:ltr]">
                     <span
