@@ -181,7 +181,7 @@ export default function AboutUs() {
               { title: "Integrity in Action", text: "Building trust through honest and transparent communication.", img: "/images/corporate-offices.jpg" },
               { title: "Innovation Drives Us", text: "Embracing new technologies and approaches to deliver the best solutions.", img: "/images/engineers-working.jpg" },
               { title: "Customer Focus", text: "Putting clients at the center of everything we do.", img: "/images/office-lifestyle-2.jpg" },
-              { title: "Uncompromising Standards", text: "Upholding the highest standards in every project.", img: "/images/engineers-working-cpted.jpg" },
+              { title: "Uncompromising Standards", text: "Upholding the highest standards in every project.", img: "https://fortified-tech.com/wp-content/uploads/2025/11/Engineers-Working-210715_EngWorking_A7305436_R2-768x512.jpg" },
             ].map((v, i) => (
               <FadeIn key={i} delay={i * 0.1}>
                 <div
