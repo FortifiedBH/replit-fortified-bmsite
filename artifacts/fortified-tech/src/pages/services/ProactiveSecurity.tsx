@@ -200,8 +200,8 @@ export default function ProactiveSecurity() {
 
             <FadeIn delay={0.15} className="self-stretch">
               <img
-                src="/images/engineers-working.jpg"
-                alt="Fortified Technologies security installation"
+                src="/images/cabling.jpg"
+                alt="Fortified Technologies security camera installation"
                 className="w-full h-full rounded-lg object-cover"
                 loading="lazy"
               />
