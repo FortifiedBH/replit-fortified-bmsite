@@ -23,6 +23,13 @@ const PROCESS_STEPS = [
   },
 ];
 
+const WHY_CARDS = [
+  { title: "Proactive Security Measures", text: "Prevent incidents before they occur." },
+  { title: "Enhanced Property Safety", text: "Improve the safety and appeal of your facilities." },
+  { title: "Regulatory Compliance", text: "Ensure compliance with safety and security standards." },
+  { title: "Expert Guidance", text: "Benefit from our extensive experience in security design." },
+];
+
 const SOLUTIONS = [
   { title: "Comprehensive Site Evaluations", text: "Identify risks and security gaps." },
   { title: "Customized Recommendations", text: "Tailored strategies based on specific business needs." },
@@ -81,6 +88,30 @@ export default function SecurityAssessment() {
             <FadeIn delay={0.15}>
               <img src={HERO} alt="Security assessment site" className="w-full h-auto object-cover rounded-lg" loading="lazy" />
             </FadeIn>
+          </div>
+        </div>
+      </section>
+
+      {/* Why Choose Us */}
+      <section className="py-20" style={{ background: "#ffffff" }}>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <FadeIn className="text-center mb-12">
+            <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
+              Why Choose Us
+            </span>
+            <h2 className="font-display uppercase" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,40px)", lineHeight: 1.1 }}>
+              A Strong Foundation for<br />Reliable Security
+            </h2>
+          </FadeIn>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {WHY_CARDS.map((card, i) => (
+              <FadeIn key={i} delay={i * 0.08}>
+                <div className="p-6 h-full" style={{ background: STEEL, border: "1px solid rgba(0,0,0,0.07)", borderLeft: `4px solid ${NAVY}`, borderRadius: "6px" }}>
+                  <p className="font-sans font-bold mb-3" style={{ color: NAVY, fontSize: "15px", lineHeight: 1.3 }}>{card.title}</p>
+                  <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.62)" }}>{card.text}</p>
+                </div>
+              </FadeIn>
+            ))}
           </div>
         </div>
       </section>
