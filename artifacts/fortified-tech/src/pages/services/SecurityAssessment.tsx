@@ -1,6 +1,7 @@
 import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
 import { ServiceIntroSection } from "@/components/ServiceIntroSection";
+import { SolutionsSection } from "@/components/SolutionsSection";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check } from "lucide-react";
@@ -103,29 +104,16 @@ export default function SecurityAssessment() {
               What You Receive From a CPTED Assessment
             </h2>
           </FadeIn>
-          <FadeIn className="mb-10">
-            <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-2.5 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}>
-              Learn More <ArrowRight className="w-4 h-4" />
-            </Link>
-          </FadeIn>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {SOLUTIONS.map((s, i) => (
-              <FadeIn key={i} delay={i * 0.07}>
-                <div className="p-6 flex flex-col h-full" style={{ background: STEEL, border: "1px solid rgba(0,0,0,0.07)", borderRadius: "6px" }}>
-                  <div className="w-7 h-7 flex items-center justify-center mb-4 font-display font-bold text-xs" style={{ background: NAVY, color: VOLT, borderRadius: "3px" }}>
-                    {i + 1}
-                  </div>
-                  <h4 className="font-display uppercase font-bold text-sm mb-2" style={{ color: NAVY }}>{s.title}</h4>
-                  <p className="font-sans text-xs leading-relaxed flex-1" style={{ color: "rgba(0,0,0,0.62)" }}>{s.text}</p>
-                  <Link to="/contact-us" className="mt-4 inline-flex items-center gap-1 font-sans text-xs font-medium transition-opacity hover:opacity-70" style={{ color: NAVY }}>
-                    Discover Now <ArrowRight className="w-3.5 h-3.5" />
-                  </Link>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
         </div>
       </section>
+
+      <SolutionsSection
+        heading="What You Receive From a CPTED Assessment"
+        description="Our Security Assessment Services provide a clear path to safer, smarter spaces. Each assessment delivers actionable recommendations designed to reduce risk, improve compliance, and strengthen long-term security outcomes."
+        solutions={SOLUTIONS}
+        primaryCta={{ label: "Learn More", href: "/contact-us" }}
+        secondaryCta={{ label: "Connect Us Now", href: "/contact-us" }}
+      />
 
       {/* Navy CTA */}
       <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/mental-health-03.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}>
