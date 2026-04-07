@@ -1,5 +1,5 @@
 import { Layout } from "@/components/Layout";
-import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
@@ -70,30 +70,11 @@ export function CategoryLayout({ activeCategory }: { activeCategory: string }) {
 
   return (
     <Layout>
-      <Breadcrumbs items={[{ label: "Articles and Blog", href: "/blog" }, { label: activeCategory }]} />
-
-      {/* Hero */}
-      <section className="py-16" style={{ background: NAVY }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn>
-            <span
-              className="inline-block font-sans text-xs mb-5 px-3 py-1"
-              style={{ background: VOLT, color: NAVY, borderRadius: "2px", fontWeight: 500 }}
-            >
-              Insights & Resources
-            </span>
-            <h1
-              className="font-display uppercase mb-4"
-              style={{ color: "#ffffff", fontSize: "clamp(2rem,4vw,52px)", lineHeight: 1.05 }}
-            >
-              {activeCategory === "All" ? "Articles & Insights" : `${activeCategory} Insights`}
-            </h1>
-            <p className="font-sans" style={{ color: "rgba(244,245,241,0.75)", fontSize: "18px", lineHeight: 1.6, maxWidth: "560px" }}>
-              Expert tips, industry news, and practical advice on enhancing security and connectivity for your business.
-            </p>
-          </FadeIn>
-        </div>
-      </section>
+      <PageHeader
+        title={activeCategory === "All" ? "Stay Informed With Insights From Fortified Technologies." : `${activeCategory} Insights`}
+        subtitle="Our Articles and Blog section offers valuable resources, including expert tips, industry news, and practical advice on enhancing security and connectivity for your business."
+        breadcrumbs={[{ label: "Articles and Blog", href: "/blog" }, ...(activeCategory !== "All" ? [{ label: activeCategory }] : [])]}
+      />
 
       {/* Category filters */}
       <section style={{ background: STEEL, borderBottom: "1px solid rgba(0,0,0,0.08)" }}>
