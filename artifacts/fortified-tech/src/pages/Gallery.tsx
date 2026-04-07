@@ -40,6 +40,11 @@ const galleryImages = [
   "/images/cpted.jpg",
   "/images/retail.png",
   "/images/leadership.jpg",
+  "/images/engineers-working.jpg",
+  "/images/corporate-offices.jpg",
+  "/images/lte-install.jpg",
+  "/images/office-lifestyle.jpg",
+  "/images/warehouse.jpg",
 ];
 
 export default function Gallery() {
