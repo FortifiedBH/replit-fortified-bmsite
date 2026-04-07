@@ -62,7 +62,7 @@ const stories = [
   {
     tab: "Streamlining Corporate Security",
     desc: "A logistics company utilized our **LTE Connectivity Solutions**, ensuring zero downtime during critical operations despite internet outages.",
-    image: "/images/logistics-connectivity.jpg",
+    image: "/images/lte-install.jpg",
     stat: "ZERO",
     statSub: "downtime",
     statLabel: "avoid internet outages",
