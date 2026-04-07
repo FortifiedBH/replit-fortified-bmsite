@@ -3,7 +3,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { useNewsletter } from "@/hooks/use-newsletter";
-import { CheckCircle, Loader2, AlertCircle, ArrowRight } from "lucide-react";
+import { CheckCircle, Loader2, AlertCircle, ArrowRight, Mail } from "lucide-react";
 import { FadeIn } from "./AnimatedSection";
 
 const NAVY = "rgb(0,31,62)";
@@ -47,7 +47,7 @@ export function NewsletterBar() {
           <div className="shrink-0 max-w-sm">
             <p
               className="font-display uppercase font-bold mb-2"
-              style={{ color: "#E0F479", fontSize: "clamp(1.1rem,2vw,22px)", letterSpacing: "0.04em" }}
+              style={{ color: "#ffffff", fontSize: "clamp(1.1rem,2vw,22px)", letterSpacing: "0.04em" }}
             >
               Stay Informed
             </p>
@@ -58,17 +58,25 @@ export function NewsletterBar() {
 
           <div className="flex-1 max-w-xl">
             <form onSubmit={handleSubmit(onSubmit)} className="flex gap-0">
-              <input
-                {...register("email")}
-                placeholder="Email"
-                className="flex-1 px-4 h-12 text-sm font-sans focus:outline-none"
-                style={{
-                  background: "rgba(255,255,255,0.92)",
-                  color: NAVY,
-                  border: "none",
-                  borderRadius: "6px 0 0 6px",
-                }}
-              />
+              <div className="relative flex-1">
+                <input
+                  {...register("email")}
+                  placeholder="Email"
+                  className="w-full pl-4 pr-12 h-12 text-sm font-sans focus:outline-none"
+                  style={{
+                    background: "rgba(255,255,255,0.92)",
+                    color: NAVY,
+                    border: "none",
+                    borderRadius: "6px 0 0 6px",
+                  }}
+                />
+                <div
+                  className="absolute right-3 top-1/2 -translate-y-1/2 flex items-center justify-center w-6 h-6"
+                  style={{ background: "#C0392B", borderRadius: "4px" }}
+                >
+                  <Mail className="w-3.5 h-3.5" style={{ color: "#ffffff" }} />
+                </div>
+              </div>
               <button
                 type="submit"
                 disabled={isPending || success}
