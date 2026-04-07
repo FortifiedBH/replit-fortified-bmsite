@@ -12,14 +12,22 @@ const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
 const HERO = "/images/connectivity-hero.jpg";
 
-const PROCESS_STEPS = [
+const WHY_CARDS = [
   {
-    title: "Centralized Network Visibility & Remote Management",
-    text: "These solutions integrate with the Command Platform, giving IT teams the ability to monitor network performance, manage devices remotely, and troubleshoot issues in real-time. A standout feature of our connectivity services is our LTE backup solutions, which provide automatic failover during internet outages.",
+    title: "Business Continuity",
+    text: "Avoid downtime with reliable connectivity solutions.",
   },
   {
-    title: "Secure, Scalable Network Architecture by Design",
-    text: "This safeguards business continuity, allowing critical operations to continue uninterrupted, which is especially valuable for retail stores, call centers, and businesses with e-commerce platforms. Additionally, our network design and installation services offer businesses tailored solutions based on specific operational needs, including secure remote access, scalable network architecture, and robust cybersecurity measures.",
+    title: "Increased Productivity",
+    text: "Ensure employees can access critical systems at all times.",
+  },
+  {
+    title: "Secure Communication",
+    text: "Protect data with advanced network security features.",
+  },
+  {
+    title: "Easy Management",
+    text: "Centralized control over network devices and performance.",
   },
 ];
 
@@ -55,32 +63,28 @@ export default function ConnectivitySolutions() {
         ctaText="Connect Us Now"
       />
 
-      {/* Our Process */}
-      <section className="py-20" style={{ background: STEEL }}>
+      {/* Why Choose Us */}
+      <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-16 items-start">
-            <FadeIn>
+          <FadeIn>
+            <div className="text-center mb-12">
               <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
-                Our Process
+                Why Choose Us
               </span>
-              <h2 className="font-display uppercase mb-6" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
-                Built for Performance, Visibility, and Scale
+              <h2 className="font-display uppercase" style={{ color: NAVY, fontSize: "clamp(1.8rem,3vw,42px)", lineHeight: 1.1 }}>
+                Reliable Networks That<br />Power Productivity
               </h2>
-              <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
-                Our Connectivity Solutions ensure that businesses remain operationally resilient and connected, even in challenging circumstances. We offer enterprise-grade network equipment, including high-performance routers, switches, and Wi-Fi systems, designed to handle the high bandwidth demands of modern workplaces.
-              </p>
-              <div className="flex flex-col gap-6">
-                {PROCESS_STEPS.map((step, i) => (
-                  <div key={i} className="pl-5" style={{ borderLeft: "3px solid rgba(0,31,62,0.15)" }}>
-                    <p className="font-sans font-bold mb-2" style={{ color: NAVY, fontSize: "15px" }}>{step.title}</p>
-                    <p className="font-sans" style={{ color: "rgba(0,0,0,0.65)", fontSize: "14px", lineHeight: 1.75 }}>{step.text}</p>
-                  </div>
-                ))}
-              </div>
-            </FadeIn>
-            <FadeIn delay={0.15}>
-              <img src={HERO} alt="Network connectivity" className="w-full h-auto object-cover rounded-lg" loading="lazy" />
-            </FadeIn>
+            </div>
+          </FadeIn>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {WHY_CARDS.map((card, i) => (
+              <FadeIn key={i} delay={i * 0.08}>
+                <div className="h-full p-6" style={{ background: STEEL, borderRadius: "6px", borderLeft: "3px solid rgba(0,31,62,0.18)" }}>
+                  <p className="font-sans font-bold mb-3" style={{ color: NAVY, fontSize: "15px" }}>{card.title}</p>
+                  <p className="font-sans" style={{ color: "rgba(0,0,0,0.65)", fontSize: "14px", lineHeight: 1.75 }}>{card.text}</p>
+                </div>
+              </FadeIn>
+            ))}
           </div>
         </div>
       </section>
