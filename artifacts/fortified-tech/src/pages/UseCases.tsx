@@ -230,21 +230,19 @@ export default function UseCases() {
                     className="absolute bottom-4 right-4 rounded-sm p-5"
                     style={{ backgroundColor: VOLT, maxWidth: "230px" }}
                   >
-                    <p className="font-sans font-bold text-sm mb-3" style={{ color: NAVY }}>
-                      Our Core Values
+                    <p className="font-sans font-bold text-[17px] mb-1" style={{ color: NAVY }}>
+                      ZERO
                     </p>
-                    <ul className="space-y-2 mb-4">
-                      {["Integrity", "Innovation & Quality", "Customer Focus"].map((v) => (
-                        <li key={v} className="flex items-center gap-2 font-sans text-[15px]" style={{ color: NAVY }}>
-                          <Check className="w-4 h-4 shrink-0" style={{ color: NAVY }} />
-                          {v}
-                        </li>
-                      ))}
-                    </ul>
+                    <p className="font-sans text-sm mb-12" style={{ color: NAVY }}>
+                      downtime
+                    </p>
+                    <p className="font-sans font-bold text-sm" style={{ color: NAVY }}>
+                      avoid internet outages
+                    </p>
                     <Link
                       to="/resources/about-us"
                       className="inline-flex items-center gap-2 font-sans font-semibold text-sm px-4 py-3 rounded transition-opacity hover:opacity-80"
-                      style={{ backgroundColor: NAVY, color: "#ffffff", minWidth: "180px" }}
+                      style={{ backgroundColor: NAVY, color: "#ffffff", minWidth: "180px", marginTop: "12px" }}
                     >
                       Learn More →
                     </Link>
