@@ -9,6 +9,7 @@ const STEEL = "#F4F5F1";
 export interface SolutionItem {
   title: string;
   text: string;
+  image?: string;
   discoverHref?: string;
 }
 
@@ -85,23 +86,37 @@ export function SolutionsSection({
               {solutions.map((s, i) => (
                 <FadeIn key={i} delay={i * 0.06}>
                   <div
-                    className="p-7 flex flex-col"
-                    style={{ background: "#ffffff", border: "1px solid rgba(0,0,0,0.08)", borderRadius: "4px" }}
+                    className="flex flex-col"
+                    style={{ background: "#ffffff", border: "1px solid rgba(0,0,0,0.08)", borderRadius: "4px", overflow: "hidden" }}
                   >
-                    <h4 className="font-display text-sm mb-3" style={{ color: NAVY, fontWeight: 700 }}>
-                      {s.title}
-                    </h4>
-                    <p className="font-sans text-sm leading-relaxed mb-5" style={{ color: "rgba(0,0,0,0.65)", lineHeight: 1.7 }}>
-                      {s.text}
-                    </p>
-                    <div style={{ borderTop: "1px solid rgba(0,0,0,0.07)", paddingTop: "16px" }}>
-                      <Link
-                        to={s.discoverHref ?? "/contact-us"}
-                        className="inline-flex items-center justify-between w-full font-sans text-xs font-medium transition-opacity hover:opacity-70"
-                        style={{ color: NAVY }}
-                      >
-                        Discover Now <ArrowRight className="w-3.5 h-3.5" />
-                      </Link>
+                    <div className={s.image ? "flex" : "p-7 flex flex-col"}>
+                      {s.image && (
+                        <div className="flex-shrink-0 w-[180px] sm:w-[200px]" style={{ minHeight: "140px" }}>
+                          <img
+                            src={s.image}
+                            alt={s.title}
+                            className="w-full h-full object-cover"
+                            loading="lazy"
+                          />
+                        </div>
+                      )}
+                      <div className={`flex flex-col flex-1 ${s.image ? "p-6" : ""}`}>
+                        <h4 className="font-display text-sm mb-3" style={{ color: NAVY, fontWeight: 700 }}>
+                          {s.title}
+                        </h4>
+                        <p className="font-sans text-sm leading-relaxed mb-5" style={{ color: "rgba(0,0,0,0.65)", lineHeight: 1.7 }}>
+                          {s.text}
+                        </p>
+                        <div className="mt-auto" style={{ borderTop: "1px solid rgba(0,0,0,0.07)", paddingTop: "16px" }}>
+                          <Link
+                            to={s.discoverHref ?? "/contact-us"}
+                            className="inline-flex items-center justify-between w-full font-sans text-xs font-medium transition-opacity hover:opacity-70"
+                            style={{ color: NAVY }}
+                          >
+                            Discover Now <ArrowRight className="w-3.5 h-3.5" />
+                          </Link>
+                        </div>
+                      </div>
                     </div>
                   </div>
                 </FadeIn>

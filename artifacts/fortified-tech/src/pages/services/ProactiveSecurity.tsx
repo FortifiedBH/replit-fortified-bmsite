@@ -1,6 +1,7 @@
 import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
+import { SolutionsSection } from "@/components/SolutionsSection";
 import { Link } from "react-router-dom";
 import { Check, ArrowRight, Youtube } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
@@ -57,14 +58,6 @@ const PROCESS_STEPS = [
   },
 ];
 
-const FEATURES = [
-  { title: "Unified Dashboard", text: "Manage all security and workplace systems from a single interface, with easy site/subsite filtering for large or multi-location organizations." },
-  { title: "Real-Time Monitoring", text: "Instant access to live video feeds, system alerts, and analytics — keeping you informed and in control at all times." },
-  { title: "Cloud-Based Accessibility", text: "Securely access the platform from any device, anywhere — no VPN or on-premise server required." },
-  { title: "Scalability", text: "Easily integrate new devices and expand system capabilities as your business grows, without disrupting existing infrastructure." },
-  { title: "Smart Integrations", text: "Compatible with third-party tools and software to enhance operational efficiency and unify your entire security ecosystem." },
-  { title: "Automated Responses", text: "Set up rule-based automation — lock doors, trigger alerts, or notify teams the moment specific events are detected." },
-];
 
 export default function ProactiveSecurity() {
   useSEO({
@@ -230,38 +223,53 @@ export default function ProactiveSecurity() {
       </section>
 
       {/* Features */}
-      <section className="py-20" style={{ background: STEEL }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn className="mb-12">
-            <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.45)" }}>
-              Features
-            </p>
-            <h2 className="font-display uppercase" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,40px)", lineHeight: 1.1 }}>
-              Powerful Features Designed for Comprehensive Protection
-            </h2>
-          </FadeIn>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-12">
-            {FEATURES.map((f, i) => (
-              <FadeIn key={i} delay={i * 0.06}>
-                <div className="p-6 h-full" style={{ background: "#ffffff", border: "1px solid rgba(0,0,0,0.07)", borderRadius: "6px" }}>
-                  <div
-                    className="font-display font-bold text-xs mb-4 w-7 h-7 flex items-center justify-center rounded"
-                    style={{ background: NAVY, color: VOLT }}
-                  >
-                    {i + 1}
-                  </div>
-                  <h4 className="font-display uppercase text-sm font-bold mb-2" style={{ color: NAVY }}>
-                    {f.title}
-                  </h4>
-                  <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.60)" }}>
-                    {f.text}
-                  </p>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
+      <SolutionsSection
+        badge="Features"
+        heading="Powerful Features Designed for Comprehensive Protection"
+        description="A unified platform that brings together every layer of your physical security — giving you real-time visibility, intelligent automation, and seamless control from any device, anywhere."
+        background={STEEL}
+        primaryCta={{ label: "Build A Quote", href: "/contact-us" }}
+        secondaryCta={{ label: "Connect Us Now", href: "/contact-us" }}
+        cardLayout="stack"
+        solutions={[
+          {
+            title: "Unified Dashboard",
+            text: "Manage all security and workplace systems from a single interface, with easy site/subsite filtering for large or multi-location organizations.",
+            image: "/images/proactive-security.png",
+            discoverHref: "/contact-us",
+          },
+          {
+            title: "Real-Time Monitoring",
+            text: "Instant access to live video feeds, system alerts, and analytics — keeping you informed and in control at all times.",
+            image: "/images/live-video-alarm.jpg",
+            discoverHref: "/services/live-video-alarm",
+          },
+          {
+            title: "Cloud-Based Accessibility",
+            text: "Securely access the platform from any device, anywhere — no VPN or on-premise server required.",
+            image: "/images/connectivity.jpg",
+            discoverHref: "/contact-us",
+          },
+          {
+            title: "Scalability",
+            text: "Easily integrate new devices and expand system capabilities as your business grows, without disrupting existing infrastructure.",
+            image: "/images/corporate-offices.jpg",
+            discoverHref: "/contact-us",
+          },
+          {
+            title: "Smart Integrations",
+            text: "Compatible with third-party tools and software to enhance operational efficiency and unify your entire security ecosystem.",
+            image: "/images/engineers-working.jpg",
+            discoverHref: "/contact-us",
+          },
+          {
+            title: "Automated Responses",
+            text: "Set up rule-based automation — lock doors, trigger alerts, or notify teams the moment specific events are detected.",
+            image: "/images/access-control.jpg",
+            discoverHref: "/services/access-control",
+          },
+        ]}
+      />
 
       {/* CTA */}
       <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(/images/cta-bg.png)", backgroundSize: "cover", backgroundPosition: "center" }}>
