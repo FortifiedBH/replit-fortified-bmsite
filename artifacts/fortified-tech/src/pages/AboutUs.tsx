@@ -9,7 +9,7 @@ const NAVY = "rgb(0,31,62)";
 const VOLT = "#E0F479";
 const STEEL = "rgb(244,245,241)";
 
-const IMG_LEADERSHIP = "/images/leadership.jpg";
+const IMG_LEADERSHIP = "https://fortified-tech.com/wp-content/uploads/2025/11/230606_SydneyOffice_Still005_R1.jpg";
 const IMG_OFFICE = "/images/office-lifestyle.jpg";
 
 export default function AboutUs() {
