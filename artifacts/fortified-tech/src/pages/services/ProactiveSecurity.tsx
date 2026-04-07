@@ -98,7 +98,7 @@ export default function ProactiveSecurity() {
               <p className="font-sans mb-5" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.7 }}>
                 Enter the future of security: A single pane of glass where you can access:
               </p>
-              <ul className="flex flex-col gap-2 mb-8">
+              <ul className="grid grid-cols-2 gap-x-6 gap-y-2 mb-8">
                 {PLATFORM_ITEMS.map((item, i) => (
                   <li key={i} className="flex items-center gap-3 font-sans text-sm" style={{ color: "rgba(0,0,0,0.75)" }}>
                     <span className="flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center" style={{ background: VOLT }}>
