@@ -103,7 +103,7 @@ export default function ConnectivitySolutions() {
       {/* Our Process */}
       <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-16 items-start">
+          <div className="grid lg:grid-cols-2 gap-16 items-stretch">
             <FadeIn>
               <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
                 Our Process
@@ -126,13 +126,13 @@ export default function ConnectivitySolutions() {
                 ))}
               </div>
             </FadeIn>
-            <FadeIn delay={0.15}>
-              <div className="relative">
+            <FadeIn delay={0.15} className="h-full">
+              <div className="relative h-full" style={{ minHeight: "520px" }}>
                 <img
                   src="/images/office-lifestyle-connectivity.jpg"
                   alt="Connectivity solutions in action"
-                  className="w-full h-auto object-cover rounded-lg"
-                  style={{ maxHeight: "580px", objectPosition: "center" }}
+                  className="w-full object-cover rounded-lg"
+                  style={{ height: "100%", objectPosition: "center", position: "absolute", inset: 0 }}
                   loading="lazy"
                 />
                 <div
