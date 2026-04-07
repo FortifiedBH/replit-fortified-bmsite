@@ -150,7 +150,7 @@ export default function AboutUs() {
           </div>
           <FadeIn className="text-center mt-10">
             <Link
-              to="/services/proactive-security"
+              to="/services"
               className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
               style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
             >
