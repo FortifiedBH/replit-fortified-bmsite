@@ -129,22 +129,22 @@ export default function UseCases() {
               <p className="font-sans text-sm mb-8 leading-relaxed" style={{ color: "rgba(0,0,0,0.55)" }}>
                 Below are some key use cases demonstrating how Fortified Technologies can help.
               </p>
-              <Accordion type="single" collapsible defaultValue="case-0" className="w-full">
+              <Accordion type="single" collapsible defaultValue="case-0" className="w-full rounded-md border border-black/10 bg-white">
                 {useCases.map((c, i) => (
-                  <AccordionItem key={i} value={`case-${i}`} style={{ borderColor: "rgba(0,0,0,0.12)" }}>
+                  <AccordionItem key={i} value={`case-${i}`} className="px-6 first:pt-4 last:pb-2" style={{ borderColor: "rgba(0,0,0,0.12)" }}>
                     <AccordionTrigger
-                      className="font-sans normal-case tracking-normal font-semibold text-base text-left hover:no-underline"
+                      className="font-sans normal-case tracking-normal font-semibold text-[15px] text-left hover:no-underline py-5"
                       style={{ color: NAVY }}
                     >
                       {c.title}
                     </AccordionTrigger>
                     <AccordionContent>
-                      <div className="space-y-4 pb-2 pt-1">
-                        <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.65)" }}>
+                      <div className="space-y-4 pb-6 pt-4 border-t border-black/10">
+                        <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.70)" }}>
                           <span className="font-bold" style={{ color: NAVY }}>Challenge:</span>{" "}
                           {c.challenge}
                         </p>
-                        <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.65)" }}>
+                        <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.70)" }}>
                           <span className="font-bold" style={{ color: NAVY }}>Solution:</span>{" "}
                           {c.solution}
                         </p>
