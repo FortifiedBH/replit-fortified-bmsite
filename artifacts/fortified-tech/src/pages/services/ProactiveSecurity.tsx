@@ -132,27 +132,39 @@ export default function ProactiveSecurity() {
       </section>
 
       {/* Why Choose Us */}
-      <section className="py-20" style={{ background: STEEL }}>
+      <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn className="mb-12">
-            <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.45)" }}>
-              Why Choose Us
+          {/* Header row: big heading left, description right */}
+          <FadeIn className="grid lg:grid-cols-2 gap-12 items-end mb-14">
+            <div>
+              <p className="font-sans uppercase tracking-widest text-xs mb-4" style={{ color: "rgba(0,0,0,0.45)" }}>
+                Why Choose Us
+              </p>
+              <h2 className="font-display uppercase" style={{ color: NAVY, fontSize: "clamp(1.8rem,3.2vw,46px)", lineHeight: 1.05 }}>
+                {WHY_CHOOSE[0].title}
+              </h2>
+            </div>
+            <p className="font-sans" style={{ color: "rgba(0,0,0,0.65)", fontSize: "15px", lineHeight: 1.75 }}>
+              {WHY_CHOOSE[0].text}
             </p>
-            <h2 className="font-display uppercase" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,40px)", lineHeight: 1.1 }}>
-              The Fortified Advantage
-            </h2>
           </FadeIn>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {WHY_CHOOSE.map((item, i) => (
-              <FadeIn key={i} delay={i * 0.06}>
-                <div className="p-6 h-full" style={{ background: "#ffffff", border: "1px solid rgba(0,0,0,0.07)", borderRadius: "6px" }}>
-                  <div className="w-8 h-8 flex items-center justify-center mb-4 rounded" style={{ background: VOLT }}>
-                    <Check className="w-4 h-4" style={{ color: NAVY }} />
-                  </div>
-                  <h4 className="font-display uppercase text-sm font-bold mb-2" style={{ color: NAVY }}>
+
+          {/* Four cards */}
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {WHY_CHOOSE.slice(1).map((item, i) => (
+              <FadeIn key={i} delay={i * 0.08}>
+                <div
+                  className="p-6 h-full"
+                  style={{
+                    background: STEEL,
+                    borderRadius: "8px",
+                    borderLeft: `3px solid ${NAVY}`,
+                  }}
+                >
+                  <h4 className="font-sans font-semibold mb-3" style={{ color: NAVY, fontSize: "15px" }}>
                     {item.title}
                   </h4>
-                  <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.60)" }}>
+                  <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.62)", lineHeight: 1.7 }}>
                     {item.text}
                   </p>
                 </div>
