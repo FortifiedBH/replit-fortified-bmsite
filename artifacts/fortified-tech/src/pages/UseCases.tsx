@@ -230,12 +230,6 @@ export default function UseCases() {
                     style={{ height: "340px" }}
                   />
                   <div
-                    className="absolute top-4 left-4 flex items-center justify-center rounded-full"
-                    style={{ width: "48px", height: "48px", backgroundColor: VOLT }}
-                  >
-                    <img src={BRAND_ICON} alt="Fortified" className="w-7 h-7 object-contain" />
-                  </div>
-                  <div
                     className="absolute bottom-4 right-4 rounded-sm p-5"
                     style={{ backgroundColor: VOLT, maxWidth: "230px" }}
                   >
