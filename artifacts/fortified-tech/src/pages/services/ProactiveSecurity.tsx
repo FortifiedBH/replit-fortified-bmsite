@@ -84,8 +84,16 @@ export default function ProactiveSecurity() {
       {/* What We Do */}
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-16 items-start">
-            <FadeIn>
+          <div className="grid lg:grid-cols-2 gap-16 items-stretch">
+            <FadeIn className="self-stretch">
+              <img
+                src="/images/proactive-security.png"
+                alt="Security as a Platform dashboard"
+                className="w-full h-full rounded-lg object-cover"
+                loading="lazy"
+              />
+            </FadeIn>
+            <FadeIn delay={0.15}>
               <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.45)" }}>
                 What We Do
               </p>
@@ -118,15 +126,6 @@ export default function ProactiveSecurity() {
               >
                 Connect With Us Now <ArrowRight className="w-4 h-4" />
               </Link>
-            </FadeIn>
-            <FadeIn delay={0.15}>
-              <img
-                src="/images/proactive-security.png"
-                alt="Security as a Platform dashboard"
-                className="w-full rounded-lg object-cover"
-                style={{ maxHeight: "520px" }}
-                loading="lazy"
-              />
             </FadeIn>
           </div>
         </div>
