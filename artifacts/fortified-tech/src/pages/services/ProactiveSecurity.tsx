@@ -3,7 +3,7 @@ import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { SolutionsSection } from "@/components/SolutionsSection";
 import { Link } from "react-router-dom";
-import { Check, ArrowRight, Youtube } from "lucide-react";
+import { Check, ArrowRight } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 
 const NAVY = "#001F3E";
@@ -168,9 +168,9 @@ export default function ProactiveSecurity() {
       </section>
 
       {/* Our Process */}
-      <section className="py-20" style={{ background: "#ffffff" }}>
+      <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-16 items-start">
+          <div className="grid lg:grid-cols-2 gap-16 items-stretch">
             <FadeIn>
               <span
                 className="inline-block font-sans text-xs mb-4 px-3 py-1 border"
@@ -181,12 +181,12 @@ export default function ProactiveSecurity() {
               <h2 className="font-display uppercase mb-6" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,40px)", lineHeight: 1.1 }}>
                 Advanced Security, Delivered by Fortified
               </h2>
-              <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.65)", fontSize: "15px", lineHeight: 1.75 }}>
+              <p className="font-sans mb-10" style={{ color: "rgba(0,0,0,0.65)", fontSize: "15px", lineHeight: 1.75 }}>
                 {PROCESS_STEPS[0].text}
               </p>
-              <div className="flex flex-col gap-6">
+              <div className="flex flex-col gap-8">
                 {PROCESS_STEPS.slice(1).map((step, i) => (
-                  <div key={i} className="pl-5" style={{ borderLeft: "3px solid rgba(0,31,62,0.15)" }}>
+                  <div key={i} className="pl-5" style={{ borderLeft: `3px solid ${NAVY}` }}>
                     <p className="font-sans font-bold mb-2" style={{ color: NAVY, fontSize: "15px" }}>
                       {step.label}
                     </p>
@@ -196,25 +196,13 @@ export default function ProactiveSecurity() {
                   </div>
                 ))}
               </div>
-              <div className="mt-8">
-                <a
-                  href="https://www.youtube.com/@fortifiedtechnologies"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 font-sans font-medium text-sm px-5 py-3 rounded-[6px] transition-opacity hover:opacity-80"
-                  style={{ background: NAVY, color: "#ffffff" }}
-                >
-                  <Youtube className="w-4 h-4" /> View On YouTube
-                </a>
-              </div>
             </FadeIn>
 
-            <FadeIn delay={0.15}>
+            <FadeIn delay={0.15} className="self-stretch">
               <img
-                src="/images/proactive-security.png"
+                src="/images/engineers-working.jpg"
                 alt="Fortified Technologies security installation"
-                className="w-full rounded-lg object-cover"
-                style={{ maxHeight: "600px" }}
+                className="w-full h-full rounded-lg object-cover"
                 loading="lazy"
               />
             </FadeIn>
