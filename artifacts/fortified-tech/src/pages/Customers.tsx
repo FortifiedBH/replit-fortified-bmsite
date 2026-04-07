@@ -73,11 +73,11 @@ export default function Customers() {
           .logo-track {
             display: flex;
             width: max-content;
-            animation: marquee 32s linear infinite;
+            animation: marquee 40s linear infinite;
           }
           .logo-track:hover { animation-play-state: paused; }
         `}</style>
-        <div style={{ width: "100%", overflow: "hidden" }}>
+        <div style={{ width: "min(900px, 100%)", overflow: "hidden", margin: "0 auto" }}>
           <div className="logo-track">
             {[...partnerLogos, ...partnerLogos].map((logo, i) => (
               <div
