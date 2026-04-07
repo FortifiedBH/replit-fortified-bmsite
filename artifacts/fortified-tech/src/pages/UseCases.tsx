@@ -227,10 +227,27 @@ export default function UseCases() {
                     <img src={BRAND_ICON} alt="Fortified" className="w-7 h-7 object-contain" />
                   </div>
                   <div
-                    className="absolute bottom-4 right-4 px-4 py-2 font-sans font-bold text-xs uppercase tracking-wider"
-                    style={{ backgroundColor: VOLT, color: NAVY, borderRadius: "3px" }}
+                    className="absolute bottom-4 right-4 rounded-sm p-5"
+                    style={{ backgroundColor: VOLT, maxWidth: "230px" }}
                   >
-                    Learn More →
+                    <p className="font-sans font-bold text-sm mb-3" style={{ color: NAVY }}>
+                      Our Core Values
+                    </p>
+                    <ul className="space-y-2 mb-4">
+                      {["Integrity", "Innovation & Quality", "Customer Focus"].map((v) => (
+                        <li key={v} className="flex items-center gap-2 font-sans text-[15px]" style={{ color: NAVY }}>
+                          <Check className="w-4 h-4 shrink-0" style={{ color: NAVY }} />
+                          {v}
+                        </li>
+                      ))}
+                    </ul>
+                    <Link
+                      to="/resources/about-us"
+                      className="inline-flex items-center gap-2 font-sans font-semibold text-sm px-4 py-3 rounded transition-opacity hover:opacity-80"
+                      style={{ backgroundColor: NAVY, color: "#ffffff", minWidth: "180px" }}
+                    >
+                      Learn More →
+                    </Link>
                   </div>
                 </div>
               </div>
