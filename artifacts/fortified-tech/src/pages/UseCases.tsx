@@ -87,7 +87,7 @@ export default function UseCases() {
 
       <section className="py-20 bg-white">
         <div className="max-w-[1300px] mx-auto px-6">
-          <div className="grid lg:grid-cols-[420px_1fr] gap-16 items-start">
+          <div className="grid lg:grid-cols-[420px_580px] gap-16 items-start">
             <FadeIn>
               <p
                 className="inline-flex w-fit self-start font-sans text-[11px] mb-3 px-2.5 py-1"
