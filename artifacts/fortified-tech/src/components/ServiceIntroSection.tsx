@@ -26,7 +26,7 @@ export function ServiceIntroSection({
   background = "#ffffff",
 }: ServiceIntroSectionProps) {
   return (
-    <section className="py-20" style={{ background }}>
+    <section className="pt-20 pb-28" style={{ background }}>
       <div className="max-w-[1300px] mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-14 items-center">
           <FadeIn>
