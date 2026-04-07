@@ -80,7 +80,12 @@ export default function UseCases() {
         <div className="max-w-[1300px] mx-auto px-6">
           <div className="grid lg:grid-cols-[420px_1fr] gap-16 items-start">
             <FadeIn>
-              <p className="font-sans text-xs uppercase tracking-widest mb-3" style={{ color: "rgba(0,0,0,0.40)" }}>Use Cases</p>
+              <p
+                className="inline-flex w-fit self-start font-sans text-[11px] mb-3 px-2.5 py-1"
+                style={{ background: "#F1F1F1", color: "rgba(0,31,62,0.68)", borderRadius: "3px" }}
+              >
+                Use Cases
+              </p>
               <h2 className="font-display uppercase mb-8 leading-tight" style={{ color: NAVY, fontSize: "clamp(1.8rem,3vw,42px)" }}>
                 Real World Applications
               </h2>
