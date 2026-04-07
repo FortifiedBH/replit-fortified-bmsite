@@ -3,6 +3,7 @@ import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { useState, type SyntheticEvent } from "react";
 import { Link } from "react-router-dom";
+import { ArrowRight } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 
 const NAVY = "rgb(0,31,62)";
@@ -85,24 +86,25 @@ export default function Gallery() {
       </section>
 
       {/* Bottom CTA */}
-      <section className="py-20" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(/images/cta-bg.png)", backgroundSize: "cover", backgroundPosition: "center" }}>
+      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.82), rgba(0,31,62,0.82)), url(/images/retail-commercial.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
             <h2
               className="font-display uppercase mb-6"
-              style={{ color: "rgb(244,245,241)", fontSize: "clamp(1.6rem,3.5vw,46px)", lineHeight: 1.15 }}
+              style={{ fontSize: "clamp(1.6rem,3.5vw,46px)", lineHeight: 1.15 }}
             >
-              Ready to Start Your Project?
+              <span style={{ color: "#ffffff" }}>Elevate Security.<br />Simplify Management.<br /></span>
+              <span style={{ color: VOLT }}>Start Today.</span>
             </h2>
-            <p className="font-sans mb-10 max-w-xl mx-auto" style={{ color: "rgba(244,245,241,0.80)", fontSize: "18px", lineHeight: 1.6 }}>
-              Get in touch with our team to discuss your security and connectivity needs.
+            <p className="font-sans mb-10 max-w-xl mx-auto" style={{ color: "rgba(255,255,255,0.80)", fontSize: "17px", lineHeight: 1.6 }}>
+              Find out how Fortified Technologies can raise your business' security and connectivity.
             </p>
             <Link
               to="/contact-us"
               className="inline-flex items-center gap-2 px-6 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
               style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
             >
-              Get In Touch
+              Get In Touch <ArrowRight className="w-4 h-4" />
             </Link>
           </FadeIn>
         </div>
