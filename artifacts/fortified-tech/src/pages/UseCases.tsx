@@ -55,9 +55,9 @@ const stories = [
     tab: "Ensuring Safety in Schools",
     desc: "Our **Intercom** and **Alarm Systems** helped a school district achieve faster emergency response times, improving safety protocols and staff readiness.",
     image: "/images/education.jpg",
-    stat: "2×",
-    statSub: "faster response",
-    statLabel: "emergency preparedness",
+    stat: "FASTER",
+    statSub: "emergency response",
+    statLabel: "improving safety protocols",
   },
   {
     tab: "Logistics Operations",
