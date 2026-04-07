@@ -163,7 +163,7 @@ export default function AccessControl() {
         </div>
       </section>
 
-      <section className="py-20" style={{ background: "#ffffff" }}>
+      <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-16 items-stretch">
             <FadeIn>
