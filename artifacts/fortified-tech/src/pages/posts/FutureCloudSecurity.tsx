@@ -2,30 +2,53 @@ import { BlogPostLayout } from "@/components/BlogPostLayout";
 
 export default function FutureCloudSecurity() {
   return (
-    <BlogPostLayout 
-      title="The future of cloud-based security systems"
+    <BlogPostLayout
+      title="The Future of Cloud-Based Security Systems"
       category="Infrastructure"
       date="November 25, 2025"
-      author="james@longhouse.co"
-      imageText="Leadership meeting in modern office"
-      metaDescription="Exploring how modern organizations are transforming their security infrastructure"
+      author="Fortified Technologies"
+      imageUrl="/images/leadership.jpg"
+      imageText="Cloud-Based Security Systems"
+      metaDescription="Exploring how modern organizations are transforming their security infrastructure with cloud-based platforms."
     >
-      <p>As organizations continue to evolve in an increasingly connected world, the need for robust, scalable security systems has never been more critical. Cloud-based security platforms are reshaping how businesses approach physical security, offering unprecedented flexibility and control.</p>
-      
-      <h2>The Evolution of Security Integration</h2>
-      <p>Traditional security systems often operate in silos — cameras, access control, alarms, and intercoms each managed through separate interfaces. Cloud-based platforms are changing this paradigm by unifying all security components into a single, accessible dashboard.</p>
-      
+      <p>
+        The security landscape is undergoing a fundamental transformation. As organizations across every sector adopt cloud-first strategies, the infrastructure that protects their people, assets, and data is evolving alongside them. Cloud-based security systems are no longer a niche offering — they are rapidly becoming the standard for forward-thinking businesses.
+      </p>
+
+      <h2>Why Cloud Security Is Gaining Momentum</h2>
+      <p>
+        Traditional on-premise security systems have long been the default choice for organizations. While effective, they come with significant limitations: high upfront hardware costs, complex maintenance requirements, and limited scalability. Cloud-based alternatives address all three of these challenges while introducing capabilities that simply weren't possible before.
+      </p>
+      <p>
+        With cloud-managed security platforms, administrators can monitor and control access, cameras, and alarms from anywhere in the world. System updates are pushed automatically, eliminating the need for on-site technicians to apply firmware patches. And when a business grows — whether by adding a new floor, a new building, or an entirely new location — scaling up is a matter of configuration, not construction.
+      </p>
+
+      <h2>Key Technologies Driving the Shift</h2>
+      <p>
+        Several converging technologies are making cloud-based security more capable and more accessible than ever before:
+      </p>
       <ul>
-        <li>Scalable architecture for growing environments</li>
-        <li>Centralized management systems</li>
-        <li>Proactive threat detection algorithms</li>
-        <li>Remote access from any device, anywhere</li>
+        <li><strong>AI-powered video analytics</strong> that can detect anomalies, count occupancy, and flag unauthorized access in real time.</li>
+        <li><strong>Unified security platforms</strong> that bring access control, video surveillance, and alarm management under a single dashboard.</li>
+        <li><strong>LTE and failover connectivity</strong> that ensures security systems stay online even when primary internet connections fail.</li>
+        <li><strong>Mobile credentials</strong> that replace physical keycards with smartphone-based access, improving both security and convenience.</li>
       </ul>
 
-      <h2>Benefits of Cloud-Based Security</h2>
-      <p>The shift to cloud-based security delivers tangible operational benefits. Organizations can reduce infrastructure costs, streamline management, and gain real-time insights into their security posture across multiple locations.</p>
-      
-      <p>By consolidating security services onto a single platform, businesses eliminate the complexity of managing disparate systems while improving response times and overall security effectiveness.</p>
+      <h2>What This Means for Calgary Businesses</h2>
+      <p>
+        For organizations across Alberta, the shift to cloud-based security represents an opportunity to modernize aging infrastructure without the disruption of a complete overhaul. Many businesses can migrate incrementally — starting with a cloud-managed access control system, then layering in video and alarm management over time.
+      </p>
+      <p>
+        Fortified Technologies works with organizations of all sizes to design and implement cloud-based security solutions that fit their specific needs, budget, and timeline. Whether you're a small business looking to replace a legacy system or a multi-site enterprise planning a full infrastructure refresh, we have the expertise and partnerships to make it happen.
+      </p>
+
+      <h2>Getting Started</h2>
+      <p>
+        The best first step is a security assessment — a thorough review of your current infrastructure, vulnerabilities, and goals. Our team provides complimentary assessments for qualifying businesses across Calgary and Southern Alberta. From there, we'll build a roadmap that aligns your security investment with your operational reality.
+      </p>
+      <p>
+        The future of security is cloud-based, connected, and intelligent. Let's build it together.
+      </p>
     </BlogPostLayout>
   );
 }
