@@ -55,7 +55,46 @@ export default function AboutUs() {
       <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <FadeIn delay={0.1}>
+              <div className="relative">
+                <img
+                  src={IMG_LEADERSHIP}
+                  alt="Fortified Technologies leadership team"
+                  className="w-full object-cover"
+                  style={{ borderRadius: "4px", maxHeight: "460px" }}
+                />
+                <div
+                  className="absolute bottom-4 right-4 rounded-sm p-5"
+                  style={{ backgroundColor: VOLT, maxWidth: "230px" }}
+                >
+                  <p className="font-sans font-bold text-sm mb-3" style={{ color: NAVY }}>
+                    Our Core Values
+                  </p>
+                  <ul className="space-y-2 mb-4">
+                    {["Integrity", "Innovation & Quality", "Customer Focus"].map((v) => (
+                      <li key={v} className="flex items-center gap-2 font-sans text-[15px]" style={{ color: NAVY }}>
+                        <Check className="w-4 h-4 shrink-0" style={{ color: NAVY }} />
+                        {v}
+                      </li>
+                    ))}
+                  </ul>
+                  <Link
+                    to="/resources/about-us"
+                    className="inline-flex items-center gap-2 font-sans font-semibold text-sm px-4 py-3 rounded transition-opacity hover:opacity-80"
+                    style={{ backgroundColor: NAVY, color: "#ffffff", minWidth: "180px" }}
+                  >
+                    Learn More →
+                  </Link>
+                </div>
+              </div>
+            </FadeIn>
             <FadeIn>
+              <p
+                className="inline-flex w-fit font-sans text-[11px] mb-4 px-2.5 py-1"
+                style={{ background: "#F1F1F1", color: "rgba(0,31,62,0.68)", borderRadius: "3px" }}
+              >
+                Who We Are
+              </p>
               <h2
                 className="font-display uppercase mb-6"
                 style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,40px)", lineHeight: 1.1 }}
@@ -90,14 +129,6 @@ export default function AboutUs() {
                   Connect With Us
                 </Link>
               </div>
-            </FadeIn>
-            <FadeIn delay={0.2}>
-              <img
-                src={IMG_LEADERSHIP}
-                alt="Fortified Technologies leadership team"
-                className="w-full object-cover"
-                style={{ borderRadius: "4px", maxHeight: "460px" }}
-              />
             </FadeIn>
           </div>
         </div>
