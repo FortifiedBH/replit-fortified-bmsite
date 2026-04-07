@@ -8,7 +8,6 @@ import { useSEO } from "@/hooks/useSEO";
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
-const BRAND_ICON = "/images/brand-icon.png";
 
 const PARTNER_LOGOS = [
   "/images/partners/partner-01.png",
@@ -173,7 +172,6 @@ export default function OurPartners() {
                       </div>
                     ))}
                   </div>
-                  <img src={BRAND_ICON} alt="Fortified Technologies" className="w-10 h-10 object-contain mb-4" loading="lazy" />
                   <div>
                     <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}>
                       Contact Us <ArrowRight className="w-4 h-4" />
