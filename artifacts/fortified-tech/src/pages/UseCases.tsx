@@ -98,26 +98,26 @@ export default function UseCases() {
                 />
                 <div
                   className="absolute bottom-0 right-0 m-4 rounded-sm p-5"
-                  style={{ backgroundColor: VOLT, maxWidth: "220px" }}
+                  style={{ backgroundColor: VOLT, maxWidth: "230px" }}
                 >
                   <p
-                    className="font-sans font-bold text-xs uppercase tracking-wider mb-3"
+                    className="font-sans font-bold text-sm mb-3"
                     style={{ color: NAVY }}
                   >
                     Our Core Values
                   </p>
-                  <ul className="space-y-1.5 mb-4">
+                  <ul className="space-y-2 mb-4">
                     {["Integrity", "Innovation & Quality", "Customer Focus"].map((v) => (
-                      <li key={v} className="flex items-center gap-2 font-sans text-sm" style={{ color: NAVY }}>
-                        <Check className="w-3.5 h-3.5 shrink-0" style={{ color: NAVY }} />
+                      <li key={v} className="flex items-center gap-2 font-sans text-[15px]" style={{ color: NAVY }}>
+                        <Check className="w-4 h-4 shrink-0" style={{ color: NAVY }} />
                         {v}
                       </li>
                     ))}
                   </ul>
                   <Link
                     to="/resources/about-us"
-                    className="inline-flex items-center gap-2 font-sans font-semibold text-xs px-4 py-2 rounded transition-opacity hover:opacity-80"
-                    style={{ backgroundColor: NAVY, color: "#ffffff" }}
+                    className="inline-flex items-center gap-2 font-sans font-semibold text-sm px-4 py-3 rounded transition-opacity hover:opacity-80"
+                    style={{ backgroundColor: NAVY, color: "#ffffff", minWidth: "180px" }}
                   >
                     Learn More →
                   </Link>
