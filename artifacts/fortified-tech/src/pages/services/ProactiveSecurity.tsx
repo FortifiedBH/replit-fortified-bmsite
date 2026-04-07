@@ -295,10 +295,10 @@ export default function ProactiveSecurity() {
       <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(/images/cta-bg.png)", backgroundSize: "cover", backgroundPosition: "center" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
-            <h2 className="font-display uppercase mb-6" style={{ color: STEEL, fontSize: "clamp(1.6rem,3.5vw,46px)", lineHeight: 1.15 }}>
+            <h2 className="font-display uppercase mb-6" style={{ color: STEEL, fontSize: "clamp(1.8rem,3.5vw,46px)", lineHeight: 1.15 }}>
               Elevate Security.<br />Simplify Management.<br />Get Started Today.
             </h2>
-            <p className="font-sans mb-10 max-w-xl mx-auto" style={{ color: "rgba(244,245,241,0.80)", fontSize: "18px", lineHeight: 1.6 }}>
+            <p className="font-sans mb-10 max-w-xl mx-auto" style={{ color: "rgba(244,245,241,0.80)", fontSize: "17px", lineHeight: 1.6 }}>
               Find out how Fortified Technologies can raise your business' security and connectivity.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
