@@ -57,7 +57,7 @@ export function ServiceIntroSection({
             <Link
               to={ctaTo}
               className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
-              style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}
+              style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
             >
               {ctaText} <ArrowRight className="w-4 h-4" />
             </Link>
