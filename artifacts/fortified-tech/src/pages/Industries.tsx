@@ -96,43 +96,38 @@ export default function Industries() {
         <div className="max-w-[1300px] mx-auto px-6 flex flex-col gap-10">
           <FadeIn key={activeIndustry.slug}>
             <div
-              className="grid lg:grid-cols-2 overflow-hidden"
+              className="grid lg:grid-cols-2 items-center gap-14 overflow-hidden"
               style={{
                 borderRadius: "8px",
-                border: "1px solid rgba(0,0,0,0.09)",
-                boxShadow: "0 2px 16px rgba(0,0,0,0.06)",
               }}
             >
               <div
-                className="relative min-h-[320px] lg:min-h-[400px]"
+                className="relative min-h-[320px] lg:min-h-[420px]"
                 style={{
                   backgroundImage: `url(${activeIndustry.image})`,
                   backgroundSize: "cover",
                   backgroundPosition: "center",
+                  borderRadius: "6px",
                 }}
-              >
-                <div className="absolute inset-0" style={{ background: "rgba(0,31,62,0.25)" }} />
-                <div className="absolute top-5 left-5">
-                  <span
-                    className="font-sans text-xs px-3 py-1"
-                    style={{ background: VOLT, color: NAVY, borderRadius: "3px", fontWeight: 600 }}
-                  >
-                    {activeIndustry.badge}
-                  </span>
-                </div>
-              </div>
+              />
 
-              <div className="flex flex-col justify-center p-10 lg:p-14" style={{ background: "#ffffff" }}>
+              <div className="flex flex-col justify-center">
+                <span
+                  className="inline-block font-sans text-[11px] mb-4 px-2.5 py-1"
+                  style={{ background: "#F1F1F1", color: "rgba(0,31,62,0.68)", borderRadius: "3px" }}
+                >
+                  Industries
+                </span>
                 <h2 className="font-display uppercase mb-5 leading-tight" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.6vw,36px)" }}>
                   {activeIndustry.name}
                 </h2>
-                <p className="font-sans leading-relaxed mb-8" style={{ color: "rgba(0,0,0,0.62)", fontSize: "16px" }}>
+                <p className="font-sans leading-relaxed mb-7 max-w-[420px]" style={{ color: "rgba(0,0,0,0.62)", fontSize: "16px", lineHeight: 1.55 }}>
                   {activeIndustry.desc}
                 </p>
                 <Link
                   to={`/industries#${activeIndustry.slug}`}
                   className="inline-flex items-center gap-2 self-start font-sans font-semibold text-sm px-5 py-2.5 transition-opacity hover:opacity-80"
-                  style={{ background: NAVY, color: "#ffffff", borderRadius: "4px" }}
+                  style={{ background: VOLT, color: NAVY, borderRadius: "4px" }}
                 >
                   Learn More <ArrowRight className="w-4 h-4" />
                 </Link>
