@@ -17,7 +17,7 @@ function Img({ src, alt, className, lazy = true, ...rest }: React.ImgHTMLAttribu
 }
 
 function VoltBtn({ href, to, children, className = "" }: { href?: string; to?: string; children: React.ReactNode; className?: string }) {
-  const base = `inline-flex items-center justify-center px-5 py-3 rounded-[6px] font-[Outfit,sans-serif] font-[500] text-[14px] transition-colors cursor-pointer bg-[#E0F479] text-[#0F3D3A] hover:bg-[#0F3D3A] hover:text-[#F2F5F1] ${className}`;
+  const base = `inline-flex items-center justify-center px-5 py-3 rounded-[6px] font-[Outfit,sans-serif] font-[500] text-[14px] transition-colors cursor-pointer bg-[#E0F479] text-[#001F3E] hover:bg-[#001F3E] hover:text-[#F2F5F1] ${className}`;
   if (to) return <Link to={to} className={base}>{children}</Link>;
   return <a href={href} target="_blank" rel="noreferrer" className={base}>{children}</a>;
 }
