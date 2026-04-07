@@ -118,7 +118,7 @@ export default function OurPartners() {
                       <Check className="w-4 h-4" style={{ color: NAVY }} />
                     </div>
                     <h4 className="font-display uppercase font-bold text-sm mb-1.5" style={{ color: NAVY }}>{b.title}</h4>
-                    <p className="font-sans text-xs leading-relaxed" style={{ color: "rgba(0,0,0,0.60)" }}>{b.text}</p>
+                    <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.60)" }}>{b.text}</p>
                   </div>
                 ))}
               </div>
