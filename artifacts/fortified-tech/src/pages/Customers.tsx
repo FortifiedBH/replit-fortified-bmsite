@@ -77,18 +77,18 @@ export default function Customers() {
           }
           .logo-track:hover { animation-play-state: paused; }
         `}</style>
-        <div style={{ width: "min(900px, 100%)", overflow: "hidden", margin: "0 auto" }}>
+        <div style={{ width: "100%", overflow: "hidden" }}>
           <div className="logo-track">
             {[...partnerLogos, ...partnerLogos].map((logo, i) => (
               <div
                 key={i}
                 className="flex items-center justify-center flex-shrink-0"
-                style={{ width: "180px", height: "90px", padding: "0 28px" }}
+                style={{ width: "260px", height: "130px", padding: "0 36px" }}
               >
                 <img
                   src={logo.src}
                   alt={logo.alt}
-                  style={{ maxWidth: "100%", maxHeight: "56px", objectFit: "contain", filter: "grayscale(1)", opacity: 0.7, transition: "filter 0.3s, opacity 0.3s" }}
+                  style={{ maxWidth: "100%", maxHeight: "90px", objectFit: "contain", filter: "grayscale(1)", opacity: 0.7, transition: "filter 0.3s, opacity 0.3s" }}
                   onMouseEnter={e => { (e.currentTarget as HTMLImageElement).style.filter = "grayscale(0)"; (e.currentTarget as HTMLImageElement).style.opacity = "1"; }}
                   onMouseLeave={e => { (e.currentTarget as HTMLImageElement).style.filter = "grayscale(1)"; (e.currentTarget as HTMLImageElement).style.opacity = "0.7"; }}
                 />
