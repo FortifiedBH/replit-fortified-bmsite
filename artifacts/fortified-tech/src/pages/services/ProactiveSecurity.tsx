@@ -210,6 +210,38 @@ export default function ProactiveSecurity() {
         </div>
       </section>
 
+      {/* YouTube Video */}
+      <section className="py-20" style={{ background: NAVY }}>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <FadeIn>
+            <div
+              className="w-full overflow-hidden mb-8"
+              style={{ borderRadius: "10px", aspectRatio: "16/9" }}
+            >
+              {/* Replace the video ID below with the correct Fortified/Verkada demo video ID */}
+              <iframe
+                src="https://www.youtube.com/embed/ZuXVPTnstoE?rel=0&modestbranding=1"
+                title="Fortified Technologies – Security as a Platform Demo"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+                className="w-full h-full border-0"
+              />
+            </div>
+            <div className="flex justify-center">
+              <a
+                href="https://www.youtube.com/@fortifiedtechnologies"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 font-sans font-medium text-sm rounded-[6px] transition-opacity hover:opacity-80"
+                style={{ background: VOLT, color: NAVY }}
+              >
+                View On YouTube <ArrowRight className="w-4 h-4" />
+              </a>
+            </div>
+          </FadeIn>
+        </div>
+      </section>
+
       {/* Features */}
       <SolutionsSection
         badge="Features"
