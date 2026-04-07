@@ -2,9 +2,9 @@ import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Quote } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
-import { useState, type SyntheticEvent } from "react";
+import { useState, type SyntheticEvent, type FormEvent } from "react";
 
 const NAVY = "rgb(0,31,62)";
 const VOLT = "#E0F479";
@@ -58,6 +58,12 @@ const allPosts = [
 
 const categories = ["All", "Security", "Connectivity", "Infrastructure"];
 
+const testimonials = [
+  { name: "Kurtis N", role: "Customer", rating: "Excellent, professional products & service", text: "Working with the Fortified team has been a pleasure. The service was exceptional, friendly and the team was very knowledgeable. I would highly recommend this company to anyone." },
+  { name: "Greg F",   role: "Customer", rating: "Top notch service and support",              text: "I can't say enough great things about Fortified Technologies. I am remote and they always offer top notch service and support. Always available for projects and emergencies. Highly recommended." },
+  { name: "Breck C.", role: "Customer", rating: "Great experience, highly recommended",       text: "Just had the best experience with Matt and Josh from their team. Matt helped me with our terrible phone system and they will sell me a more efficient system – which I'm very happy to buy from Josh!!! Thanks Guys!" },
+];
+
 export function CategoryLayout({ activeCategory }: { activeCategory: string }) {
   useSEO({
     title: activeCategory === "All"
@@ -67,6 +73,12 @@ export function CategoryLayout({ activeCategory }: { activeCategory: string }) {
   });
 
   const filtered = activeCategory === "All" ? allPosts : allPosts.filter(p => p.cat === activeCategory);
+  const [email, setEmail] = useState("");
+  const [subscribed, setSubscribed] = useState(false);
+  const handleSubscribe = (e: FormEvent) => {
+    e.preventDefault();
+    if (email.trim()) { setSubscribed(true); setEmail(""); }
+  };
 
   return (
     <Layout>
@@ -215,6 +227,107 @@ export function CategoryLayout({ activeCategory }: { activeCategory: string }) {
               </div>
             </FadeIn>
           )}
+        </div>
+      </section>
+
+      {/* Newsletter sign-up */}
+      <section
+        className="py-20"
+        style={{
+          backgroundColor: NAVY,
+          backgroundImage: "url(/images/pattern-bg.png)",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundBlendMode: "overlay",
+        }}
+      >
+        <div className="max-w-[700px] mx-auto px-6 text-center">
+          <FadeIn>
+            <h2
+              className="font-display uppercase mb-3 leading-tight"
+              style={{ fontSize: "clamp(1.6rem,3vw,2.6rem)" }}
+            >
+              <span style={{ color: "#ffffff" }}>Stay Informed With</span>
+              <br />
+              <span style={{ color: VOLT }}>Our Newsletter</span>
+            </h2>
+            <p className="font-sans text-sm mb-8" style={{ color: "rgba(255,255,255,0.60)" }}>
+              Get the latest technology integration and security insights delivered directly to your inbox
+            </p>
+            {subscribed ? (
+              <p className="font-sans font-semibold text-sm" style={{ color: VOLT }}>
+                Thanks for subscribing! We'll be in touch soon.
+              </p>
+            ) : (
+              <form onSubmit={handleSubscribe} className="flex flex-col sm:flex-row gap-0 max-w-[500px] mx-auto" style={{ borderRadius: "4px", overflow: "hidden" }}>
+                <input
+                  type="email"
+                  required
+                  placeholder="Email"
+                  value={email}
+                  onChange={e => setEmail(e.target.value)}
+                  className="flex-1 font-sans text-sm px-5 py-3.5 outline-none"
+                  style={{ background: "#ffffff", color: NAVY, border: "none" }}
+                />
+                <button
+                  type="submit"
+                  className="inline-flex items-center justify-center gap-2 font-sans font-semibold text-sm px-6 py-3.5 transition-opacity hover:opacity-85 whitespace-nowrap"
+                  style={{ background: VOLT, color: NAVY, border: "none", cursor: "pointer" }}
+                >
+                  Subscribe <ArrowRight className="w-4 h-4" />
+                </button>
+              </form>
+            )}
+            <p className="font-sans text-xs mt-4" style={{ color: "rgba(255,255,255,0.35)" }}>
+              By subscribing, you agree to our privacy policy
+            </p>
+          </FadeIn>
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section className="py-20" style={{ background: STEEL }}>
+        <div className="max-w-[1300px] mx-auto px-6">
+          <FadeIn>
+            <div className="text-center mb-12">
+              <span
+                className="inline-flex w-fit self-start font-sans text-[11px] px-2.5 py-1 mb-4"
+                style={{ background: "#F1F1F1", color: "rgba(0,31,62,0.68)", borderRadius: "3px" }}
+              >
+                Client Feedback
+              </span>
+              <h2
+                className="font-display uppercase"
+                style={{ color: NAVY, fontSize: "clamp(1.4rem,2.6vw,2.2rem)" }}
+              >
+                What Our Clients Are Saying
+              </h2>
+            </div>
+          </FadeIn>
+          <div className="grid md:grid-cols-3 gap-6">
+            {testimonials.map((t, i) => (
+              <FadeIn key={i} delay={i * 0.1}>
+                <div
+                  className="flex flex-col h-full p-8"
+                  style={{
+                    background: "#ffffff",
+                    borderRadius: "4px",
+                    border: "1px solid rgba(0,0,0,0.07)",
+                    borderLeft: `3px solid ${VOLT}`,
+                  }}
+                >
+                  <Quote className="w-6 h-6 mb-4" style={{ color: VOLT }} />
+                  <p className="font-sans text-sm leading-relaxed flex-1 mb-6" style={{ color: "rgba(0,0,0,0.65)" }}>
+                    "{t.text}"
+                  </p>
+                  <div>
+                    <p className="font-sans font-bold text-sm" style={{ color: NAVY }}>{t.name}</p>
+                    <p className="font-sans text-xs mt-0.5" style={{ color: "rgba(0,0,0,0.45)" }}>{t.rating}</p>
+                  </div>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
         </div>
       </section>
     </Layout>
