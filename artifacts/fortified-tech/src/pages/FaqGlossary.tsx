@@ -81,34 +81,36 @@ export default function FaqGlossary() {
 
       {/* FAQ */}
       <section className="py-20" style={{ background: "#ffffff" }}>
-        <div className="max-w-4xl mx-auto px-4">
-          <FadeIn className="mb-6">
-            <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>FAQ</span>
-            <h2 className="font-display uppercase mb-4" style={{ color: NAVY, fontSize: "clamp(1.4rem,2.5vw,32px)", lineHeight: 1.1 }}>
-              Frequently Asked Question
-            </h2>
-            <p className="font-sans mb-4" style={{ color: "rgba(0,0,0,0.65)", fontSize: "15px", lineHeight: 1.7 }}>
-              If you have any questions, feel free to contact us or schedule a free consultation with our team.
-            </p>
-            <Link to="/contact-us" className="inline-flex items-center gap-2 px-4 py-2 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}>
-              Contact Us <ArrowRight className="w-4 h-4" />
-            </Link>
-          </FadeIn>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <div className="grid lg:grid-cols-[380px_1fr] gap-16 items-start mb-20">
+            <FadeIn>
+              <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>FAQ</span>
+              <h2 className="font-display uppercase mb-4" style={{ color: NAVY, fontSize: "clamp(1.4rem,2.5vw,32px)", lineHeight: 1.1 }}>
+                Frequently Asked Questions
+              </h2>
+              <p className="font-sans mb-6" style={{ color: "rgba(0,0,0,0.65)", fontSize: "15px", lineHeight: 1.7 }}>
+                If you have any questions, feel free to contact us or schedule a free consultation with our team.
+              </p>
+              <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}>
+                Contact Us <ArrowRight className="w-4 h-4" />
+              </Link>
+            </FadeIn>
 
-          <FadeIn>
-            <Accordion type="single" collapsible className="w-full mb-20">
-              {faqs.map((faq, i) => (
-                <AccordionItem key={i} value={`item-${i}`} style={{ borderColor: "rgba(0,0,0,0.10)" }}>
-                  <AccordionTrigger className="font-sans text-sm text-left hover:no-underline" style={{ color: NAVY, fontWeight: 600 }}>
-                    {i + 1}. {faq.q}
-                  </AccordionTrigger>
-                  <AccordionContent className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.65)" }}>
-                    {faq.a}
-                  </AccordionContent>
-                </AccordionItem>
-              ))}
-            </Accordion>
-          </FadeIn>
+            <FadeIn delay={0.1}>
+              <Accordion type="single" collapsible defaultValue="item-0" className="w-full">
+                {faqs.map((faq, i) => (
+                  <AccordionItem key={i} value={`item-${i}`} style={{ borderColor: "rgba(0,0,0,0.10)" }}>
+                    <AccordionTrigger className="font-sans text-sm text-left hover:no-underline" style={{ color: NAVY, fontWeight: 600 }}>
+                      {i + 1}. {faq.q}
+                    </AccordionTrigger>
+                    <AccordionContent className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.65)" }}>
+                      {faq.a}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </FadeIn>
+          </div>
 
           <FadeIn>
             <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>Glossary</span>
