@@ -198,8 +198,8 @@ export default function Home() {
                     </p>
                     {/* Arrow button */}
                     <div
-                      className="group/btn flex items-center justify-between px-4 py-3 transition-colors duration-200 hover:bg-[#001F3E] hover:border-[#001F3E]"
-                      style={{ border: "1px solid rgba(0,0,0,0.12)", borderRadius: "4px", background: "rgb(255,255,255)" }}
+                      className="group/btn flex items-center justify-between px-4 py-3 transition-colors duration-200 bg-white hover:bg-[#001F3E] hover:border-[#001F3E]"
+                      style={{ border: "1px solid rgba(0,0,0,0.12)", borderRadius: "4px" }}
                     >
                       <span className="font-sans text-sm text-[#001F3E] transition-colors duration-200 group-hover/btn:text-white">
                         {card.cta}
