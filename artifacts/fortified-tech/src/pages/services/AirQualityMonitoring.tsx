@@ -137,75 +137,94 @@ export default function AirQualityMonitoring() {
       </section>
 
       {/* Beyond Air Quality */}
-      <section className="py-20" style={{ background: "#ffffff" }}>
+      <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn className="mb-10">
-            <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
-              Beyond Air Quality
-            </span>
-            <h2 className="font-display uppercase" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
-              Improving Workplace Safety & Efficiency
+          <FadeIn className="text-center mb-12">
+            <h2 className="font-display uppercase mb-4" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
+              Improving Workplace Safety &amp; Efficiency
             </h2>
-            <p className="font-sans mt-4 max-w-2xl" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
-              Intelligent sensors don't just track air quality — they help businesses create safer, more efficient spaces by proactively detecting issues and optimizing indoor conditions.
+            <p className="font-sans mx-auto" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75, maxWidth: "660px" }}>
+              <strong style={{ color: NAVY }}>Intelligent sensors don't just track air quality —</strong> they help businesses create safer, more efficient spaces by proactively detecting issues and optimizing indoor conditions.
             </p>
           </FadeIn>
-          <div className="grid lg:grid-cols-3 gap-10">
+
+          <div className="grid lg:grid-cols-2 gap-6">
+            {/* Health & Safety card */}
             <FadeIn>
-              <h3 className="font-display uppercase font-bold text-sm mb-4" style={{ color: NAVY }}>Health & Safety Enhancements</h3>
-              <ul className="flex flex-col gap-3">
-                {[
-                  { b: "Optimized Air Quality", t: "Ensure proper ventilation and pollutant control, reducing health risks and improving employee well-being." },
-                  { b: "Vape & Smoke Detection", t: "Instantly identify unauthorized smoking or vaping, supporting clean air policies." },
-                  { b: "Environmental Hazard Alerts", t: "Detect chemical exposure, toxic gases, and mold risks, allowing quick action to prevent safety concerns." },
-                  { b: "Noise Reporting", t: "Track sound levels for adequate PPE protection and equipment health reporting such as server and battery life." },
-                  { b: "HVAC Efficiency", t: "Determine the effectiveness of HVAC systems cycling the air to improve on health related workplace absences and environmental energy." },
-                ].map((item, i) => (
-                  <li key={i} className="flex gap-3 items-start">
-                    <span className="mt-1 flex-shrink-0 w-3.5 h-3.5 flex items-center justify-center rounded-sm" style={{ background: VOLT }}>
-                      <Check className="w-2 h-2" style={{ color: NAVY }} />
-                    </span>
-                    <p className="font-sans text-sm" style={{ color: "rgba(0,0,0,0.68)", lineHeight: 1.65 }}>
-                      <strong style={{ color: NAVY }}>{item.b} –</strong> {item.t}
-                    </p>
-                  </li>
-                ))}
-              </ul>
+              <div className="overflow-hidden" style={{ background: "#ffffff", borderRadius: "8px", border: "1px solid rgba(0,0,0,0.07)" }}>
+                <img
+                  src="/images/mental-health-02.jpg"
+                  alt="Health and safety in the workplace"
+                  className="w-full object-cover"
+                  style={{ height: "280px", display: "block" }}
+                />
+                <div className="p-8">
+                  <h3 className="font-display uppercase font-bold text-sm mb-5" style={{ color: NAVY, letterSpacing: "0.05em" }}>
+                    Health &amp; Safety Enhancements
+                  </h3>
+                  <ul className="flex flex-col gap-3.5">
+                    {[
+                      { b: "Optimized Air Quality", t: "Ensure proper ventilation and pollutant control, reducing health risks and improving employee well-being." },
+                      { b: "Vape & Smoke Detection", t: "Instantly identify unauthorized smoking or vaping, supporting clean air policies." },
+                      { b: "Environmental Hazard Alerts", t: "Detect chemical exposure, toxic gases, and mold risks, allowing quick action to prevent safety concerns." },
+                      { b: "Noise Reporting", t: "Track sound levels for adequate PPE protection and equipment health reporting such as server and battery life." },
+                      { b: "HVAC Efficiency", t: "Determine the effectiveness of HVAC systems cycling the air to improve on health related workplace absences and environmental energy." },
+                    ].map((item, i) => (
+                      <li key={i} className="flex gap-3 items-start">
+                        <span className="mt-1 flex-shrink-0 w-3.5 h-3.5 flex items-center justify-center rounded-sm" style={{ background: VOLT }}>
+                          <Check className="w-2 h-2" style={{ color: NAVY }} />
+                        </span>
+                        <p className="font-sans text-sm" style={{ color: "rgba(0,0,0,0.68)", lineHeight: 1.65 }}>
+                          <strong style={{ color: NAVY }}>{item.b} –</strong> {item.t}
+                        </p>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
             </FadeIn>
+
+            {/* Operational Benefits card */}
             <FadeIn delay={0.1}>
-              <h3 className="font-display uppercase font-bold text-sm mb-4" style={{ color: NAVY }}>Operational Benefits</h3>
-              <ul className="flex flex-col gap-3">
-                {[
-                  { b: "Automated Air Quality Reports", t: "Generate detailed environmental data to support compliance with health and safety regulations." },
-                  { b: "Multi-Site Monitoring", t: "Track air quality across different locations, ensuring consistent conditions." },
-                  { b: "Smart Building Integration", t: "Pair air sensors with HVAC systems to automate air adjustments based on real-time data." },
-                ].map((item, i) => (
-                  <li key={i} className="flex gap-3 items-start">
-                    <span className="mt-1 flex-shrink-0 w-3.5 h-3.5 flex items-center justify-center rounded-sm" style={{ background: VOLT }}>
-                      <Check className="w-2 h-2" style={{ color: NAVY }} />
-                    </span>
-                    <p className="font-sans text-sm" style={{ color: "rgba(0,0,0,0.68)", lineHeight: 1.65 }}>
-                      <strong style={{ color: NAVY }}>{item.b} –</strong> {item.t}
+              <div className="overflow-hidden" style={{ background: "#ffffff", borderRadius: "8px", border: "1px solid rgba(0,0,0,0.07)" }}>
+                <img
+                  src="/images/office-lifestyle-2.jpg"
+                  alt="Team collaboration and operational benefits"
+                  className="w-full object-cover"
+                  style={{ height: "280px", display: "block" }}
+                />
+                <div className="p-8">
+                  <h3 className="font-display uppercase font-bold text-sm mb-5" style={{ color: NAVY, letterSpacing: "0.05em" }}>
+                    Operational Benefits
+                  </h3>
+                  <ul className="flex flex-col gap-3.5">
+                    {[
+                      { b: "Automated Air Quality Reports", t: "Generate detailed environmental data to support compliance with health and safety regulations." },
+                      { b: "Multi-Site Monitoring", t: "Track air quality across different locations, ensuring consistent conditions." },
+                      { b: "Smart Building Integration", t: "Pair air sensors with HVAC systems to automate air adjustments based on real-time data." },
+                    ].map((item, i) => (
+                      <li key={i} className="flex gap-3 items-start">
+                        <span className="mt-1 flex-shrink-0 w-3.5 h-3.5 flex items-center justify-center rounded-sm" style={{ background: VOLT }}>
+                          <Check className="w-2 h-2" style={{ color: NAVY }} />
+                        </span>
+                        <p className="font-sans text-sm" style={{ color: "rgba(0,0,0,0.68)", lineHeight: 1.65 }}>
+                          <strong style={{ color: NAVY }}>{item.b} –</strong> {item.t}
+                        </p>
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="mt-8 pt-6" style={{ borderTop: "1px solid rgba(0,0,0,0.08)" }}>
+                    <p className="font-sans text-sm mb-4" style={{ color: "rgba(0,0,0,0.65)", lineHeight: 1.75 }}>
+                      At Fortified Technologies, we work with businesses to design, install, and optimize air quality monitoring systems — ensuring healthier indoor environments and proactive hazard detection.
                     </p>
-                  </li>
-                ))}
-              </ul>
-            </FadeIn>
-            <FadeIn delay={0.2}>
-              <h3 className="font-display uppercase font-bold text-sm mb-4" style={{ color: NAVY }}>Your Trusted Air Quality Integration Experts</h3>
-              <p className="font-sans text-sm mb-4" style={{ color: "rgba(0,0,0,0.68)", lineHeight: 1.75 }}>
-                At Fortified Technologies, we work with businesses to design, install, and optimize air quality monitoring systems, ensuring healthier indoor environments and proactive hazard detection. Whether you need real-time air tracking, vape detection, or environmental compliance solutions, we provide the expertise to protect your workplace.
-              </p>
-              <p className="font-sans text-sm" style={{ color: "rgba(0,0,0,0.68)", lineHeight: 1.75 }}>
-                Let us help you take advantage of advanced air quality technology—creating a safer, healthier, and more efficient environment for employees and visitors.
-              </p>
+                    <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-2.5 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}>
+                      Build A Quote <ArrowRight className="w-4 h-4" />
+                    </Link>
+                  </div>
+                </div>
+              </div>
             </FadeIn>
           </div>
-          <FadeIn className="mt-12">
-            <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}>
-              Build A Quote <ArrowRight className="w-4 h-4" />
-            </Link>
-          </FadeIn>
         </div>
       </section>
 
