@@ -71,6 +71,7 @@ const SOLUTIONS = [
 const BEYOND = [
   {
     heading: "Operational Insights & Efficiency",
+    image: "/images/corporate-offices-scaled.jpg",
     points: [
       "People & Space Utilization – Monitor foot traffic patterns to optimize workspace layouts, reduce congestion, and improve employee workflows.",
       "Queue & Wait Time Analysis – Identify bottlenecks in service areas, helping businesses streamline operations and enhance customer satisfaction.",
@@ -79,6 +80,7 @@ const BEYOND = [
   },
   {
     heading: "Workplace Safety & Compliance",
+    image: "/images/engineers-working.jpg",
     points: [
       "Health & Safety Monitoring – Ensure compliance with workplace safety regulations by detecting hazards, monitoring PPE usage, and identifying unsafe behaviors.",
       "Environmental Monitoring – Integrated sensors track air quality, temperature, and humidity, helping businesses maintain optimal working conditions.",
@@ -87,6 +89,7 @@ const BEYOND = [
   },
   {
     heading: "Enhanced Customer & Employee Experience",
+    image: "/images/corporate-offices.jpg",
     points: [
       "Smart Access Control – Integrate surveillance with access control systems to streamline entry management and improve security without disrupting daily operations.",
       "AI-Powered Insights – Leverage facial recognition and behavioral analytics to personalize customer interactions and improve service efficiency.",
@@ -226,7 +229,7 @@ export default function AccessControl() {
         cardBg={STEEL}
       />
 
-      <section className="py-20" style={{ background: "#ffffff" }}>
+      <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <FadeIn className="mb-14">
             <span
@@ -248,34 +251,44 @@ export default function AccessControl() {
             </p>
           </FadeIn>
 
-          <div className="grid lg:grid-cols-3 gap-8">
+          <div className="grid lg:grid-cols-3 gap-6">
             {BEYOND.map((section, i) => (
               <FadeIn key={i} delay={i * 0.1}>
                 <div
-                  className="p-8 h-full"
-                  style={{ background: STEEL, borderRadius: "4px", border: "1px solid rgba(0,0,0,0.06)" }}
+                  className="flex flex-col h-full overflow-hidden"
+                  style={{ background: "#ffffff", borderRadius: "6px", border: "1px solid rgba(0,0,0,0.07)" }}
                 >
-                  <h3
-                    className="font-display uppercase mb-5 text-sm"
-                    style={{ color: NAVY, letterSpacing: "0.04em" }}
-                  >
-                    {section.heading}
-                  </h3>
-                  <ul className="space-y-4">
-                    {section.points.map((pt, j) => (
-                      <li key={j} className="flex gap-3">
-                        <div
-                          className="flex-shrink-0 w-5 h-5 mt-0.5 flex items-center justify-center"
-                          style={{ background: VOLT, borderRadius: "2px" }}
-                        >
-                          <Check className="w-3 h-3" style={{ color: NAVY }} />
-                        </div>
-                        <p className="font-sans text-xs leading-relaxed" style={{ color: "rgba(0,0,0,0.70)" }}>
-                          {pt}
-                        </p>
-                      </li>
-                    ))}
-                  </ul>
+                  <div style={{ height: "220px", overflow: "hidden", flexShrink: 0 }}>
+                    <img
+                      src={section.image}
+                      alt={section.heading}
+                      className="w-full h-full object-cover"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="p-7 flex flex-col flex-1">
+                    <h3
+                      className="font-display uppercase mb-5"
+                      style={{ color: NAVY, fontSize: "clamp(0.8rem,1.1vw,15px)", lineHeight: 1.3, letterSpacing: "0.03em" }}
+                    >
+                      {section.heading}
+                    </h3>
+                    <ul className="space-y-4">
+                      {section.points.map((pt, j) => {
+                        const dashIdx = pt.indexOf(" – ");
+                        const label = dashIdx !== -1 ? pt.slice(0, dashIdx) : pt;
+                        const rest = dashIdx !== -1 ? pt.slice(dashIdx) : "";
+                        return (
+                          <li key={j} className="flex gap-2">
+                            <span className="font-sans text-sm flex-shrink-0 mt-0.5" style={{ color: NAVY }}>•</span>
+                            <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.70)" }}>
+                              <strong style={{ color: NAVY }}>{label}</strong>{rest}
+                            </p>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
                 </div>
               </FadeIn>
             ))}
