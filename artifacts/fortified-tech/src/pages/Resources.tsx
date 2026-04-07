@@ -92,35 +92,71 @@ export default function Resources() {
       {/* Featured Article */}
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn className="mb-10">
-            <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
-              Featured
-            </span>
-            <h2 className="font-display uppercase" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
-              Latest Insights From Our Experts
-            </h2>
-            <p className="font-sans mt-3" style={{ color: "rgba(0,0,0,0.65)", fontSize: "15px", lineHeight: 1.75, maxWidth: "700px" }}>
-              Dive deep into our most recent thought leadership article exploring cutting-edge security technologies and integration strategies.
-            </p>
-          </FadeIn>
           <FadeIn>
-            <div className="p-8 flex flex-col md:flex-row gap-8 items-center" style={{ background: STEEL, border: "1px solid rgba(0,0,0,0.07)", borderRadius: "8px" }}>
-              <img src={BRAND_ICON} alt="Fortified Technologies" className="w-20 h-20 flex-shrink-0 object-contain" loading="lazy" />
+            <div className="flex flex-col lg:flex-row items-start justify-between gap-6 mb-10">
               <div>
-                <span className="inline-block font-sans text-xs mb-3 px-2 py-0.5" style={{ background: VOLT, color: NAVY, borderRadius: "3px", fontWeight: 600 }}>
-                  Infrastructure
+                <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
+                  Featured
                 </span>
-                <h3 className="font-display uppercase mb-3" style={{ color: NAVY, fontSize: "clamp(1.1rem,2vw,22px)", lineHeight: 1.15 }}>
-                  The Future of Cloud-Based Security Systems
-                </h3>
-                <p className="font-sans mb-4" style={{ color: "rgba(0,0,0,0.65)", fontSize: "14px", lineHeight: 1.75 }}>
-                  Exploring how modern organizations are transforming their security infrastructure.
-                </p>
-                <Link to="/blog/the-future-of-cloud-based-security-systems" className="inline-flex items-center gap-2 px-5 py-2.5 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}>
-                  Read Now <ArrowRight className="w-4 h-4" />
-                </Link>
+                <h2 className="font-display uppercase" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
+                  Latest Insights From Our Experts
+                </h2>
               </div>
+              <p className="font-sans lg:max-w-[420px] lg:pt-10" style={{ color: "rgba(0,0,0,0.65)", fontSize: "15px", lineHeight: 1.75 }}>
+                Dive deep into our most recent thought leadership article exploring cutting-edge security technologies and integration strategies.
+              </p>
             </div>
+          </FadeIn>
+
+          <FadeIn delay={0.1}>
+            <Link
+              to="/the-future-of-cloud-based-security-systems"
+              className="group flex flex-col lg:flex-row overflow-hidden"
+              style={{ borderRadius: "6px", minHeight: "380px" }}
+            >
+              {/* Image */}
+              <div className="relative lg:w-[58%] overflow-hidden" style={{ minHeight: "280px" }}>
+                <div
+                  className="absolute top-4 left-4 z-10 flex items-center justify-center rounded-full"
+                  style={{ width: "44px", height: "44px", backgroundColor: VOLT }}
+                >
+                  <img src={BRAND_ICON} alt="Fortified" className="w-6 h-6 object-contain" />
+                </div>
+                <img
+                  src="/images/office-lifestyle.jpg"
+                  alt="Latest Insights"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              {/* Panel */}
+              <div className="lg:w-[42%] flex flex-col justify-between p-10" style={{ backgroundColor: NAVY }}>
+                <div>
+                  <span
+                    className="inline-block font-sans text-xs font-semibold px-3 py-1 mb-6"
+                    style={{ background: VOLT, color: NAVY, borderRadius: "3px" }}
+                  >
+                    Infrastructure
+                  </span>
+                  <h3
+                    className="font-display uppercase mb-4 leading-tight"
+                    style={{ color: "#ffffff", fontSize: "clamp(1.4rem,2.2vw,2rem)" }}
+                  >
+                    The Future of Cloud-Based Security Systems
+                  </h3>
+                  <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
+                    Exploring how modern organizations are transforming their security infrastructure with cloud-based platforms.
+                  </p>
+                </div>
+                <div className="mt-8">
+                  <span
+                    className="inline-flex items-center gap-2 font-sans font-semibold text-sm px-5 py-3 transition-opacity group-hover:opacity-80"
+                    style={{ background: VOLT, color: NAVY, borderRadius: "4px" }}
+                  >
+                    Read Now <ArrowRight className="w-4 h-4" />
+                  </span>
+                </div>
+              </div>
+            </Link>
           </FadeIn>
         </div>
       </section>
