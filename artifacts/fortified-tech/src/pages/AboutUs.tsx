@@ -97,8 +97,8 @@ export default function AboutUs() {
                 </Link>
                 <Link
                   to="/contact-us"
-                  className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-colors hover:bg-[#E0F479] hover:text-[#001F3E]"
-                  style={{ background: "transparent", color: NAVY, border: `1px solid rgba(0,31,62,0.30)`, borderRadius: "6px" }}
+                  className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
+                  style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
                 >
                   Connect With Us
                 </Link>
