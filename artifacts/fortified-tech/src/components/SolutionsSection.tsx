@@ -20,7 +20,9 @@ export interface SolutionsSectionProps {
   solutions: SolutionItem[];
   primaryCta?: { label: string; href: string };
   secondaryCta?: { label: string; href: string };
+  secondaryCtaOutline?: boolean;
   background?: string;
+  cardBg?: string;
   cardLayout?: "stack" | "grid";
 }
 
@@ -31,7 +33,9 @@ export function SolutionsSection({
   solutions,
   primaryCta = { label: "Build A Quote", href: "/contact-us" },
   secondaryCta,
+  secondaryCtaOutline = false,
   background = STEEL,
+  cardBg = "#ffffff",
   cardLayout = "stack",
 }: SolutionsSectionProps) {
   return (
@@ -71,7 +75,10 @@ export function SolutionsSection({
                   <Link
                     to={secondaryCta.href}
                     className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
-                    style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}
+                    style={secondaryCtaOutline
+                      ? { background: "transparent", color: NAVY, border: `1.5px solid ${NAVY}`, borderRadius: "6px" }
+                      : { background: NAVY, color: "#ffffff", borderRadius: "6px" }
+                    }
                   >
                     {secondaryCta.label} <ArrowRight className="w-4 h-4" />
                   </Link>
@@ -87,7 +94,13 @@ export function SolutionsSection({
                 <FadeIn key={i} delay={i * 0.06}>
                   <div
                     className="flex flex-col"
-                    style={{ background: "#ffffff", border: "1px solid rgba(0,0,0,0.08)", borderRadius: "4px", overflow: "hidden" }}
+                    style={{
+                      background: cardBg,
+                      border: "1px solid rgba(0,0,0,0.08)",
+                      borderLeft: cardBg !== "#ffffff" ? `3px solid ${NAVY}` : "1px solid rgba(0,0,0,0.08)",
+                      borderRadius: "4px",
+                      overflow: "hidden",
+                    }}
                   >
                     <div className={s.image ? "flex" : "p-7 flex flex-col"}>
                       {s.image && (
@@ -128,7 +141,12 @@ export function SolutionsSection({
                 <FadeIn key={i} delay={i * 0.07}>
                   <div
                     className="p-6 flex flex-col h-full"
-                    style={{ background: "#ffffff", border: "1px solid rgba(0,0,0,0.07)", borderRadius: "6px" }}
+                    style={{
+                      background: cardBg,
+                      border: "1px solid rgba(0,0,0,0.07)",
+                      borderLeft: cardBg !== "#ffffff" ? `3px solid ${NAVY}` : "1px solid rgba(0,0,0,0.07)",
+                      borderRadius: "6px",
+                    }}
                   >
                     <h4 className="font-display uppercase font-bold text-sm mb-2" style={{ color: NAVY }}>
                       {s.title}

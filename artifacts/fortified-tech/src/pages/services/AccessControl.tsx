@@ -220,7 +220,10 @@ export default function AccessControl() {
         description="Fortified offers a range of secure and intelligent access control devices designed for businesses, schools, healthcare facilities, and enterprise environments."
         solutions={SOLUTIONS}
         secondaryCta={{ label: "Connect Us Now", href: "/contact-us" }}
+        secondaryCtaOutline={true}
         cardLayout="stack"
+        background="#ffffff"
+        cardBg={STEEL}
       />
 
       <section className="py-20" style={{ background: "#ffffff" }}>
