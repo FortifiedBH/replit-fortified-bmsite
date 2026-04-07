@@ -26,7 +26,7 @@ export default function AboutUs() {
         breadcrumbs={[{ label: "About Us" }]}
       />
 
-      <section className="py-20" style={{ background: STEEL }}>
+      <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <FadeIn delay={0.1}>
