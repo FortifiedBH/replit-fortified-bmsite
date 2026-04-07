@@ -58,6 +58,7 @@ export default function IntercomSystems() {
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-16 items-start">
             <FadeIn>
+              <img src="@assets/image_1775598659425.png" alt="Two developers coding on computers" className="w-full h-auto object-cover rounded-lg mb-8" loading="lazy" />
               <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
                 What We Do
               </span>
