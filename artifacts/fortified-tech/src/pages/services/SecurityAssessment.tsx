@@ -86,7 +86,7 @@ export default function SecurityAssessment() {
               </div>
             </FadeIn>
             <FadeIn delay={0.15}>
-              <img src={HERO} alt="Security assessment site" className="w-full h-auto object-cover rounded-lg" loading="lazy" />
+              <img src="/images/engineers-working-cpted.jpg" alt="Engineers working on security assessment" className="w-full h-auto object-cover rounded-lg" loading="lazy" />
             </FadeIn>
           </div>
         </div>
