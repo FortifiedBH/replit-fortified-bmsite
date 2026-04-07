@@ -60,7 +60,7 @@ const stories = [
     statLabel: "improving safety protocols",
   },
   {
-    tab: "Logistics Operations",
+    tab: "Streamlining Corporate Security",
     desc: "A logistics company utilized our **LTE Connectivity Solutions**, ensuring zero downtime during critical operations despite internet outages.",
     image: "/images/logistics-connectivity.jpg",
     stat: "ZERO",
