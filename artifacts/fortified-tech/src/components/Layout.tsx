@@ -277,7 +277,7 @@ function Footer() {
 
           {/* Services */}
           <div>
-            <h4 className="font-display text-sm mb-5 font-semibold" style={{ color: "#E0F479" }}>Services</h4>
+            <h4 className="font-sans text-xs mb-5 font-semibold uppercase tracking-widest" style={{ color: "#E0F479" }}>Services</h4>
             <ul className="flex flex-col gap-3 font-sans text-sm" style={{ color: "rgba(255,255,255,0.90)" }}>
               <li><Link to="/services/proactive-security" className="hover:text-[#E0F479] transition-colors">Video Security</Link></li>
               <li><Link to="/services/access-control" className="hover:text-[#E0F479] transition-colors">Access Control</Link></li>
@@ -289,7 +289,7 @@ function Footer() {
 
           {/* Company */}
           <div>
-            <h4 className="font-display text-sm mb-5 font-semibold" style={{ color: "#E0F479" }}>Company</h4>
+            <h4 className="font-sans text-xs mb-5 font-semibold uppercase tracking-widest" style={{ color: "#E0F479" }}>Company</h4>
             <ul className="flex flex-col gap-3 font-sans text-sm" style={{ color: "rgba(255,255,255,0.90)" }}>
               <li><Link to="/resources/about-us" className="hover:text-[#E0F479] transition-colors">About Us</Link></li>
               <li><Link to="/our-partners" className="hover:text-[#E0F479] transition-colors">Our Partners</Link></li>
@@ -300,7 +300,7 @@ function Footer() {
 
           {/* Resources */}
           <div>
-            <h4 className="font-display text-sm mb-5 font-semibold" style={{ color: "#E0F479" }}>Resources</h4>
+            <h4 className="font-sans text-xs mb-5 font-semibold uppercase tracking-widest" style={{ color: "#E0F479" }}>Resources</h4>
             <ul className="flex flex-col gap-3 font-sans text-sm" style={{ color: "rgba(255,255,255,0.90)" }}>
               <li><Link to="/industries" className="hover:text-[#E0F479] transition-colors">Industries</Link></li>
               <li><Link to="/use-cases" className="hover:text-[#E0F479] transition-colors">Use Cases</Link></li>
@@ -309,7 +309,7 @@ function Footer() {
 
           {/* Schedule Consultation */}
           <div>
-            <h4 className="font-display text-sm mb-5 font-semibold" style={{ color: "#E0F479" }}>Schedule Consultation</h4>
+            <h4 className="font-sans text-xs mb-5 font-semibold uppercase tracking-widest" style={{ color: "#E0F479" }}>Schedule Consultation</h4>
             <ul className="flex flex-col gap-3 font-sans text-sm" style={{ color: "rgba(255,255,255,0.90)" }}>
               <li><Link to="/contact-us" className="hover:text-[#E0F479] transition-colors">Request Quote</Link></li>
               <li>
