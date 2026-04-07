@@ -245,8 +245,8 @@ export default function Home() {
                     aria-hidden
                     className="absolute inset-0 flex flex-wrap items-start content-start overflow-hidden select-none pointer-events-none"
                     style={{
-                      fontSize: "10px",
-                      lineHeight: 1.6,
+                      fontSize: "50px",
+                      lineHeight: 1.1,
                       letterSpacing: "0.04em",
                       color: "rgba(0,31,62,0.10)",
                       fontWeight: 700,
@@ -255,8 +255,16 @@ export default function Home() {
                       wordBreak: "break-all",
                     }}
                   >
-                    {"FORTIFIED".repeat(60)}
+                    {"FORTIFIED ".repeat(20)}
                   </div>
+                  {/* Gradient fade — transparent at top, solid volt at bottom */}
+                  <div
+                    aria-hidden
+                    className="absolute inset-0 pointer-events-none"
+                    style={{
+                      background: "linear-gradient(to bottom, transparent 30%, #E0F479 100%)",
+                    }}
+                  />
                   {/* Card content */}
                   <div className="relative z-10">
                     <p className="font-display font-bold mb-3" style={{ color: "rgb(0,31,62)", fontSize: "14px" }}>
