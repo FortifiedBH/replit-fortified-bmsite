@@ -186,9 +186,15 @@ export default function AboutUs() {
         </div>
       </section>
 
-      <section className="py-20" style={{ background: STEEL }}>
+      <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn className="text-center mb-14">
+          <FadeIn className="text-center mb-12">
+            <p
+              className="inline-flex w-fit font-sans text-[11px] mb-4 px-2.5 py-1"
+              style={{ background: "#F1F1F1", color: "rgba(0,31,62,0.68)", borderRadius: "3px" }}
+            >
+              Our Values
+            </p>
             <h2
               className="font-display uppercase"
               style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,40px)", lineHeight: 1.1 }}
@@ -198,24 +204,26 @@ export default function AboutUs() {
           </FadeIn>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
             {[
-              { title: "Integrity in Action", text: "Building trust through honest and transparent communication." },
-              { title: "Innovation Drives Us", text: "Embracing new technologies and approaches to deliver the best solutions." },
-              { title: "Customer Focus", text: "Putting clients at the center of everything we do." },
-              { title: "Uncompromising Standards", text: "Upholding the highest standards in every project." },
+              { title: "Integrity in Action", text: "Building trust through honest and transparent communication.", img: "/images/corporate-offices.jpg" },
+              { title: "Innovation Drives Us", text: "Embracing new technologies and approaches to deliver the best solutions.", img: "/images/engineers-working.jpg" },
+              { title: "Customer Focus", text: "Putting clients at the center of everything we do.", img: "/images/office-lifestyle-2.jpg" },
+              { title: "Uncompromising Standards", text: "Upholding the highest standards in every project.", img: "/images/engineers-working-cpted.jpg" },
             ].map((v, i) => (
               <FadeIn key={i} delay={i * 0.1}>
                 <div
-                  className="p-8 text-center h-full"
-                  style={{ background: "#ffffff", border: "1px solid rgba(0,0,0,0.07)", borderRadius: "4px" }}
+                  className="h-full overflow-hidden"
+                  style={{ background: STEEL, border: "1px solid rgba(0,0,0,0.07)", borderRadius: "6px" }}
                 >
-                  <div
-                    className="mx-auto w-12 h-12 mb-5 flex items-center justify-center font-display font-bold"
-                    style={{ background: NAVY, color: VOLT, borderRadius: "4px", fontSize: "18px" }}
-                  >
-                    {String.fromCharCode(65 + i)}
+                  <img
+                    src={v.img}
+                    alt={v.title}
+                    className="w-full object-cover"
+                    style={{ height: "180px" }}
+                  />
+                  <div className="p-6">
+                    <h4 className="font-sans font-bold text-sm mb-2" style={{ color: NAVY }}>{v.title}</h4>
+                    <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.60)" }}>{v.text}</p>
                   </div>
-                  <h4 className="font-display uppercase text-sm mb-3" style={{ color: NAVY, fontWeight: 700 }}>{v.title}</h4>
-                  <p className="font-sans text-xs leading-relaxed" style={{ color: "rgba(0,0,0,0.60)" }}>{v.text}</p>
                 </div>
               </FadeIn>
             ))}
