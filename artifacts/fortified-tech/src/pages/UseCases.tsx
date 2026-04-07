@@ -222,11 +222,11 @@ export default function UseCases() {
                     Connect Us Now <ArrowRight className="w-4 h-4" />
                   </Link>
                 </div>
-                <div className="relative">
+                <div className="relative overflow-hidden rounded-sm">
                   <img
                     src={stories[activeStory].image}
                     alt={stories[activeStory].tab}
-                    className="w-full object-cover rounded-sm"
+                    className="w-full object-cover"
                     style={{ height: "340px" }}
                   />
                   <div
