@@ -79,7 +79,7 @@ export default function Industries() {
         </div>
       </nav>
 
-      <section className="py-16" style={{ background: STEEL }}>
+      <section className="py-16" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-6 flex flex-col gap-10">
           {industries.map((ind, i) => {
             const imageRight = i % 2 !== 0;
