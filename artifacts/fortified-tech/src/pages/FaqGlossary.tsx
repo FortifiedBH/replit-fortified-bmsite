@@ -84,7 +84,7 @@ export default function FaqGlossary() {
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-[380px_1fr] gap-16 items-start mb-20">
             <FadeIn>
-              <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>FAQ</span>
+              <span className="inline-flex w-fit self-start font-sans text-[11px] mb-4 px-2.5 py-1" style={{ background: "#F1F1F1", color: "rgba(0,31,62,0.68)", borderRadius: "3px" }}>FAQ</span>
               <h2 className="font-display uppercase mb-4" style={{ color: NAVY, fontSize: "clamp(1.4rem,2.5vw,32px)", lineHeight: 1.1 }}>
                 Frequently Asked Questions
               </h2>
@@ -113,7 +113,7 @@ export default function FaqGlossary() {
           </div>
 
           <FadeIn>
-            <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>Glossary</span>
+            <span className="inline-flex w-fit self-start font-sans text-[11px] mb-4 px-2.5 py-1" style={{ background: "#F1F1F1", color: "rgba(0,31,62,0.68)", borderRadius: "3px" }}>Glossary</span>
             <h2 className="font-display uppercase mb-10" style={{ color: NAVY, fontSize: "clamp(1.4rem,2.5vw,32px)", lineHeight: 1.1 }}>
               Technology Glossary
             </h2>
