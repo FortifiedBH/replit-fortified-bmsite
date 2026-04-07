@@ -44,34 +44,46 @@ export default function GuestManagement() {
       />
 
       {/* A Smarter Way to Manage Visitors */}
-      <section className="py-20" style={{ background: "#ffffff" }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-16 items-start">
+      <section style={{ background: "#ffffff" }}>
+        {/* Split: navy left + image right */}
+        <div className="grid lg:grid-cols-2" style={{ minHeight: "400px" }}>
+          <div className="flex flex-col justify-center px-10 py-16 lg:px-16" style={{ background: NAVY }}>
             <FadeIn>
-              <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
+              <span className="inline-block font-sans text-[11px] mb-5 px-2.5 py-1" style={{ background: VOLT, color: NAVY, borderRadius: "2px", fontWeight: 500 }}>
                 What We Do
               </span>
-              <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.4rem,2.2vw,30px)", lineHeight: 1.15 }}>
+              <h2 className="font-display uppercase mb-5" style={{ color: "#ffffff", fontSize: "clamp(1.6rem,2.6vw,38px)", lineHeight: 1.1 }}>
                 A Smarter Way to Manage Visitors
               </h2>
-              <p className="font-sans" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
+              <p className="font-sans" style={{ color: "rgba(255,255,255,0.72)", fontSize: "15px", lineHeight: 1.8 }}>
                 Integrate visitor check-in, security, and access control into a single cloud-based platform, making it effortless to track and manage visitors. With real-time notifications and automated workflows, businesses can focus on hospitality while maintaining security and compliance.
               </p>
             </FadeIn>
-            <FadeIn delay={0.12}>
-              <ul className="flex flex-col gap-4">
-                {FEATURES.map((f, i) => (
-                  <li key={i} className="flex gap-3 items-start">
-                    <span className="mt-1 flex-shrink-0 w-4 h-4 flex items-center justify-center rounded-sm" style={{ background: VOLT }}>
-                      <Check className="w-2.5 h-2.5" style={{ color: NAVY }} />
-                    </span>
-                    <p className="font-sans text-sm" style={{ color: "rgba(0,0,0,0.70)", lineHeight: 1.65 }}>
-                      <strong style={{ color: NAVY }}>{f.bold}</strong> – {f.text}
-                    </p>
-                  </li>
-                ))}
-              </ul>
-            </FadeIn>
+          </div>
+          <div
+            style={{
+              backgroundImage: `url(/images/corporate-offices.jpg)`,
+              backgroundSize: "cover",
+              backgroundPosition: "center",
+              minHeight: "360px",
+            }}
+          />
+        </div>
+
+        {/* Feature cards */}
+        <div className="max-w-[1300px] mx-auto px-4 py-16">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {FEATURES.map((f, i) => (
+              <FadeIn key={i} delay={i * 0.06}>
+                <div
+                  className="p-6 h-full flex flex-col gap-2"
+                  style={{ background: STEEL, borderRadius: "6px", borderLeft: `4px solid ${VOLT}` }}
+                >
+                  <p className="font-sans font-bold text-sm" style={{ color: NAVY }}>{f.bold}</p>
+                  <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.65)" }}>{f.text}</p>
+                </div>
+              </FadeIn>
+            ))}
           </div>
         </div>
       </section>
@@ -79,54 +91,86 @@ export default function GuestManagement() {
       {/* Enhancing Workplace */}
       <section className="py-20" style={{ background: STEEL }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn className="mb-10">
-            <h2 className="font-display uppercase" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
-              Enhancing Workplace Security & Efficiency
+          <FadeIn className="text-center mb-12">
+            <h2 className="font-display uppercase mb-4" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
+              Enhancing Workplace Security &amp; Efficiency
             </h2>
-            <p className="font-sans mt-4 max-w-2xl" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
+            <p className="font-sans mx-auto" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75, maxWidth: "620px" }}>
               Advanced guest management does more than just track visitors—it improves workplace organization, security, and compliance.
             </p>
           </FadeIn>
 
-          <div className="grid lg:grid-cols-2 gap-10 mb-12">
+          <div className="grid lg:grid-cols-2 gap-6 mb-6">
+            {/* Operational Benefits card */}
             <FadeIn>
-              <h3 className="font-display uppercase font-bold text-sm mb-4" style={{ color: NAVY }}>Operational Benefits</h3>
-              <ul className="flex flex-col gap-3">
-                {[
-                  { b: "Automated Check-In & Notifications", t: "Streamline reception tasks with self-service check-in and instant guest alerts." },
-                  { b: "Multi-Site Visitor Management", t: "Oversee guest activity across multiple locations with a unified dashboard." },
-                  { b: "Integrated Security & Access Control", t: "Ensure only authorized visitors enter restricted areas." },
-                  { b: "Simplify Pre-Requisite Documentation", t: "Provide NDAs, health questionnaires and other custom documents to be read and agreed to through the sign in process." },
-                ].map((item, i) => (
-                  <li key={i} className="flex gap-3 items-start">
-                    <span className="mt-1 flex-shrink-0 w-3.5 h-3.5 flex items-center justify-center rounded-sm" style={{ background: VOLT }}>
-                      <Check className="w-2 h-2" style={{ color: NAVY }} />
-                    </span>
-                    <p className="font-sans text-sm" style={{ color: "rgba(0,0,0,0.68)", lineHeight: 1.65 }}>
-                      <strong style={{ color: NAVY }}>{item.b} –</strong> {item.t}
-                    </p>
-                  </li>
-                ))}
-              </ul>
+              <div className="overflow-hidden" style={{ background: "#ffffff", borderRadius: "8px", border: "1px solid rgba(0,0,0,0.07)" }}>
+                <img
+                  src="/images/office-lifestyle.jpg"
+                  alt="Operational benefits of guest management"
+                  className="w-full object-cover"
+                  style={{ height: "260px", display: "block" }}
+                />
+                <div className="p-8">
+                  <h3 className="font-display uppercase font-bold text-sm mb-5" style={{ color: NAVY, letterSpacing: "0.05em" }}>
+                    Operational Benefits
+                  </h3>
+                  <ul className="flex flex-col gap-3.5">
+                    {[
+                      { b: "Automated Check-In & Notifications", t: "Streamline reception tasks with self-service check-in and instant guest alerts." },
+                      { b: "Multi-Site Visitor Management", t: "Oversee guest activity across multiple locations with a unified dashboard." },
+                      { b: "Integrated Security & Access Control", t: "Ensure only authorized visitors enter restricted areas." },
+                      { b: "Simplify Pre-Requisite Documentation", t: "Provide NDAs, health questionnaires and other custom documents to be read and agreed to through the sign in process." },
+                    ].map((item, i) => (
+                      <li key={i} className="flex gap-3 items-start">
+                        <span className="mt-1 flex-shrink-0 w-3.5 h-3.5 flex items-center justify-center rounded-sm" style={{ background: VOLT }}>
+                          <Check className="w-2 h-2" style={{ color: NAVY }} />
+                        </span>
+                        <p className="font-sans text-sm" style={{ color: "rgba(0,0,0,0.68)", lineHeight: 1.65 }}>
+                          <strong style={{ color: NAVY }}>{item.b} –</strong> {item.t}
+                        </p>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
             </FadeIn>
+
+            {/* Workplace Safety card */}
             <FadeIn delay={0.1}>
-              <h3 className="font-display uppercase font-bold text-sm mb-4" style={{ color: NAVY }}>Workplace Safety & Compliance</h3>
-              <ul className="flex flex-col gap-3">
-                {[
-                  { b: "Emergency Lockdown & Alerts", t: "Instantly restrict access in case of security threats." },
-                  { b: "Health & Safety Monitoring", t: "Track occupancy limits and visitor compliance." },
-                  { b: "Incident Documentation", t: "Maintain detailed visitor logs for audits and security reviews." },
-                ].map((item, i) => (
-                  <li key={i} className="flex gap-3 items-start">
-                    <span className="mt-1 flex-shrink-0 w-3.5 h-3.5 flex items-center justify-center rounded-sm" style={{ background: VOLT }}>
-                      <Check className="w-2 h-2" style={{ color: NAVY }} />
-                    </span>
-                    <p className="font-sans text-sm" style={{ color: "rgba(0,0,0,0.68)", lineHeight: 1.65 }}>
-                      <strong style={{ color: NAVY }}>{item.b} –</strong> {item.t}
-                    </p>
-                  </li>
-                ))}
-              </ul>
+              <div className="overflow-hidden" style={{ background: "#ffffff", borderRadius: "8px", border: "1px solid rgba(0,0,0,0.07)" }}>
+                <img
+                  src="/images/office-lifestyle-connectivity.jpg"
+                  alt="Workplace safety and compliance"
+                  className="w-full object-cover"
+                  style={{ height: "260px", display: "block" }}
+                />
+                <div className="p-8">
+                  <h3 className="font-display uppercase font-bold text-sm mb-5" style={{ color: NAVY, letterSpacing: "0.05em" }}>
+                    Workplace Safety &amp; Compliance
+                  </h3>
+                  <ul className="flex flex-col gap-3.5 mb-8">
+                    {[
+                      { b: "Emergency Lockdown & Alerts", t: "Instantly restrict access in case of security threats." },
+                      { b: "Health & Safety Monitoring", t: "Track occupancy limits and visitor compliance." },
+                      { b: "Incident Documentation", t: "Maintain detailed visitor logs for audits and security reviews." },
+                    ].map((item, i) => (
+                      <li key={i} className="flex gap-3 items-start">
+                        <span className="mt-1 flex-shrink-0 w-3.5 h-3.5 flex items-center justify-center rounded-sm" style={{ background: VOLT }}>
+                          <Check className="w-2 h-2" style={{ color: NAVY }} />
+                        </span>
+                        <p className="font-sans text-sm" style={{ color: "rgba(0,0,0,0.68)", lineHeight: 1.65 }}>
+                          <strong style={{ color: NAVY }}>{item.b} –</strong> {item.t}
+                        </p>
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="pt-6" style={{ borderTop: "1px solid rgba(0,0,0,0.08)" }}>
+                    <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-2.5 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}>
+                      Build A Quote <ArrowRight className="w-4 h-4" />
+                    </Link>
+                  </div>
+                </div>
+              </div>
             </FadeIn>
           </div>
 
@@ -134,10 +178,10 @@ export default function GuestManagement() {
           <FadeIn>
             <div className="p-8 rounded-lg" style={{ background: "#ffffff", border: "1px solid rgba(0,0,0,0.07)" }}>
               <h3 className="font-display uppercase font-bold mb-4" style={{ color: NAVY, fontSize: "16px" }}>Simplified Package Management</h3>
-              <p className="font-sans mb-6" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
+              <p className="font-sans mb-6" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75, maxWidth: "700px" }}>
                 In addition to smart guest management, businesses can improve their mailroom efficiency with automated package tracking systems. Mailroom management makes it easy to manage deliveries, track shipments, and prevent lost packages.
               </p>
-              <div className="grid sm:grid-cols-2 gap-4 mb-4">
+              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 {[
                   { b: "Instant Package Scanning", t: "Match deliveries to recipients automatically by scanning parcel labels." },
                   { b: "Automated Notifications", t: "Employees receive alerts when packages arrive, ensuring timely pickups." },
@@ -145,36 +189,13 @@ export default function GuestManagement() {
                   { b: "Seamless Security Integration", t: "Link package tracking with video surveillance to monitor deliveries." },
                   { b: "Cloud-Based Dashboard", t: "View incoming shipments across multiple locations from a single system." },
                 ].map((item, i) => (
-                  <div key={i} className="flex gap-3 items-start">
-                    <span className="mt-1 flex-shrink-0 w-3.5 h-3.5 flex items-center justify-center rounded-sm" style={{ background: VOLT }}>
-                      <Check className="w-2 h-2" style={{ color: NAVY }} />
-                    </span>
+                  <div key={i} className="flex gap-3 items-start p-4" style={{ background: STEEL, borderRadius: "6px", borderLeft: `3px solid ${VOLT}` }}>
                     <p className="font-sans text-sm" style={{ color: "rgba(0,0,0,0.68)", lineHeight: 1.65 }}>
                       <strong style={{ color: NAVY }}>{item.b} –</strong> {item.t}
                     </p>
                   </div>
                 ))}
               </div>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* Trusted + CTA block */}
-      <section className="py-20" style={{ background: "#ffffff" }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn>
-            <div className="p-8 rounded-lg" style={{ background: STEEL }}>
-            <h3 className="font-display uppercase font-bold mb-3" style={{ color: NAVY, fontSize: "18px" }}>Your Trusted Workplace Integration Experts</h3>
-            <p className="font-sans mb-6" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
-              At Fortified Technologies, we specialize in designing, installing, and optimizing workplace solutions, ensuring businesses can welcome guests effortlessly and manage deliveries seamlessly. Whether you need visitor check-in, security integration, or package tracking, we provide the expertise to create a more organized and secure workplace.
-            </p>
-            <p className="font-sans mb-6" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
-              Let us help you take advantage of intelligent workplace technology—creating a welcoming, efficient, and secure environment for employees and visitors alike.
-            </p>
-            <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}>
-              Build A Quote <ArrowRight className="w-4 h-4" />
-            </Link>
             </div>
           </FadeIn>
         </div>
