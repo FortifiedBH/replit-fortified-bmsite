@@ -93,7 +93,7 @@ export default function Industries() {
                   }}
                 >
                   <div
-                    className="relative w-full aspect-square lg:w-[633px] lg:h-[633px] lg:[direction:ltr]"
+                    className="relative w-full aspect-square lg:w-[600px] lg:h-[600px] lg:[direction:ltr]"
                     style={{
                       backgroundImage: `url(${ind.image})`,
                       backgroundSize: "cover",
