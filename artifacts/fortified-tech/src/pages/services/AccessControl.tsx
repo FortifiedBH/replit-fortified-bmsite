@@ -113,13 +113,13 @@ export default function AccessControl() {
 
       <section className="py-0" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto">
-          <div className="grid lg:grid-cols-2 items-stretch">
+          <div className="grid lg:grid-cols-2" style={{ alignItems: "stretch" }}>
             {/* Photo */}
-            <div className="relative overflow-hidden" style={{ minHeight: "480px" }}>
+            <div style={{ position: "relative", overflow: "hidden", minHeight: "480px" }}>
               <img
                 src="/images/access-control.jpg"
                 alt="Smart door reader access control"
-                className="absolute inset-0 w-full h-full object-cover"
+                style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
               />
             </div>
 
