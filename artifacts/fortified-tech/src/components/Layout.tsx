@@ -275,26 +275,30 @@ function Footer() {
             </div>
           </div>
 
-          {/* Services */}
+          {/* Products & Services */}
           <div>
-            <h4 className="font-sans text-xs mb-5 font-semibold uppercase tracking-widest" style={{ color: "#E0F479" }}>Services</h4>
+            <h4 className="font-sans text-xs mb-5 font-semibold uppercase tracking-widest" style={{ color: "#E0F479" }}>Products & Services</h4>
             <ul className="flex flex-col gap-3 font-sans text-sm" style={{ color: "rgba(255,255,255,0.90)" }}>
-              <li><Link to="/services/proactive-security" className="hover:text-[#E0F479] transition-colors">Video Security</Link></li>
+              <li><Link to="/services/proactive-security" className="hover:text-[#E0F479] transition-colors">Security as a Platform (SAAP)</Link></li>
               <li><Link to="/services/access-control" className="hover:text-[#E0F479] transition-colors">Access Control</Link></li>
               <li><Link to="/services/intercom-systems" className="hover:text-[#E0F479] transition-colors">Intercom Systems</Link></li>
               <li><Link to="/services/live-video-alarm" className="hover:text-[#E0F479] transition-colors">Live Video Alarm</Link></li>
               <li><Link to="/services/air-quality-monitoring" className="hover:text-[#E0F479] transition-colors">Air Quality Monitoring</Link></li>
+              <li><Link to="/services/guest-management-workplace-solutions" className="hover:text-[#E0F479] transition-colors">Guest Management & Workplace Solutions</Link></li>
+              <li><Link to="/services/connectivity-solutions" className="hover:text-[#E0F479] transition-colors">Connectivity Solutions</Link></li>
+              <li><Link to="/services/cabling-services" className="hover:text-[#E0F479] transition-colors">Cabling Services</Link></li>
+              <li><Link to="/services/security-assessment-cpted" className="hover:text-[#E0F479] transition-colors">Security Assessment (CPTED)</Link></li>
             </ul>
           </div>
 
-          {/* Company */}
+          {/* Solutions */}
           <div>
-            <h4 className="font-sans text-xs mb-5 font-semibold uppercase tracking-widest" style={{ color: "#E0F479" }}>Company</h4>
+            <h4 className="font-sans text-xs mb-5 font-semibold uppercase tracking-widest" style={{ color: "#E0F479" }}>Solutions</h4>
             <ul className="flex flex-col gap-3 font-sans text-sm" style={{ color: "rgba(255,255,255,0.90)" }}>
-              <li><Link to="/resources/about-us" className="hover:text-[#E0F479] transition-colors">About Us</Link></li>
+              <li><Link to="/industries" className="hover:text-[#E0F479] transition-colors">Industries</Link></li>
+              <li><Link to="/use-cases" className="hover:text-[#E0F479] transition-colors">Use Cases</Link></li>
+              <li><Link to="/customers" className="hover:text-[#E0F479] transition-colors">Customers</Link></li>
               <li><Link to="/our-partners" className="hover:text-[#E0F479] transition-colors">Our Partners</Link></li>
-              <li><Link to="/gallery" className="hover:text-[#E0F479] transition-colors">Gallery</Link></li>
-              <li><Link to="/contact-us" className="hover:text-[#E0F479] transition-colors">Contact</Link></li>
             </ul>
           </div>
 
@@ -302,19 +306,22 @@ function Footer() {
           <div>
             <h4 className="font-sans text-xs mb-5 font-semibold uppercase tracking-widest" style={{ color: "#E0F479" }}>Resources</h4>
             <ul className="flex flex-col gap-3 font-sans text-sm" style={{ color: "rgba(255,255,255,0.90)" }}>
-              <li><Link to="/industries" className="hover:text-[#E0F479] transition-colors">Industries</Link></li>
-              <li><Link to="/use-cases" className="hover:text-[#E0F479] transition-colors">Use Cases</Link></li>
+              <li><Link to="/resources/about-us" className="hover:text-[#E0F479] transition-colors">About Us</Link></li>
+              <li><Link to="/resources/faq-glossary" className="hover:text-[#E0F479] transition-colors">FAQ & Glossary</Link></li>
+              <li><Link to="/gallery" className="hover:text-[#E0F479] transition-colors">Gallery</Link></li>
+              <li><Link to="/blog" className="hover:text-[#E0F479] transition-colors">Blog</Link></li>
             </ul>
           </div>
 
           {/* Schedule Consultation */}
           <div>
-            <h4 className="font-sans text-xs mb-5 font-semibold uppercase tracking-widest" style={{ color: "#E0F479" }}>Schedule Consultation</h4>
+            <h4 className="font-sans text-xs mb-5 font-semibold uppercase tracking-widest" style={{ color: "#E0F479" }}>Get In Touch</h4>
             <ul className="flex flex-col gap-3 font-sans text-sm" style={{ color: "rgba(255,255,255,0.90)" }}>
+              <li><Link to="/contact-us" className="hover:text-[#E0F479] transition-colors">Contact Us</Link></li>
               <li><Link to="/contact-us" className="hover:text-[#E0F479] transition-colors">Request Quote</Link></li>
               <li>
                 <a href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/" target="_blank" rel="noreferrer" className="hover:text-[#E0F479] transition-colors">
-                  Book a Call
+                  Book a Virtual Call
                 </a>
               </li>
             </ul>
