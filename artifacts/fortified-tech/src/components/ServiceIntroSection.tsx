@@ -3,6 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { FadeIn } from "./AnimatedSection";
 
 const NAVY = "#001F3E";
+const VOLT = "#E0F479";
 
 interface ServiceIntroSectionProps {
   tag?: string;
