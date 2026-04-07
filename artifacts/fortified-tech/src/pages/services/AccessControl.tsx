@@ -283,71 +283,26 @@ export default function AccessControl() {
         </div>
       </section>
 
-      <section className="py-20" style={{ background: STEEL }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-16 items-start">
-            <FadeIn>
-              <h2
-                className="font-display uppercase mb-6"
-                style={{ color: NAVY, fontSize: "clamp(1.4rem,2.5vw,34px)", lineHeight: 1.15 }}
-              >
-                Your Trusted Verkada Access Control Integrators
-              </h2>
-              <p className="font-sans mb-4" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
-                At Fortified Technologies, we specialize in designing, integrating, and deploying
-                Verkada access control solutions for businesses across Calgary, Alberta, and all of
-                Canada. Our consultative approach ensures tailored solutions that meet your specific
-                security and operational needs.
-              </p>
-              <p className="font-sans mb-4" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
-                Customize your solutions to leverage Verkada technology for seamless mustering,
-                2-factor authentication, and more. Verkada's platform is all about processing as
-                much data as possible and allowing you, the end-user, to leverage it to optimize
-                your business.
-              </p>
-              <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.70)", fontSize: "15px", lineHeight: 1.75 }}>
-                Our Access Control platforms are built to centralize and simplify access control,
-                offering real-time visibility and control across your organization. With unique data
-                API engines, you can pull access events into custom dashboards, validate data, and
-                uncover actionable insights around traffic patterns, emergency mustering, and
-                operational workflows.
-              </p>
-              <div className="flex flex-wrap gap-4">
-                <Link
-                  to="/contact-us"
-                  className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
-                  style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
-                >
-                  Build A Quote <ArrowRight className="w-4 h-4" />
-                </Link>
-                <Link
-                  to="/contact-us"
-                  className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-colors"
-                  style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}
-                >
-                  Connect Us Now <ArrowRight className="w-4 h-4" />
-                </Link>
-              </div>
-            </FadeIn>
-
-            <FadeIn delay={0.15}>
-              <div className="rounded-xl overflow-hidden" style={{ border: "1px solid rgba(0,0,0,0.07)" }}>
-                <img
-                  src="/images/access-control.jpg"
-                  alt="Verkada access control door reader"
-                  className="w-full object-cover"
-                  style={{ maxHeight: "420px" }}
-                />
-                <div className="p-6" style={{ background: NAVY }}>
-                  <p className="font-sans text-xs" style={{ color: "rgba(244,245,241,0.70)" }}>
-                    Let us help you unlock the full potential of our AI-powered access control
-                    solutions, enhancing security, efficiency, and business intelligence for your
-                    organization.
-                  </p>
-                </div>
-              </div>
-            </FadeIn>
-          </div>
+      {/* Navy CTA */}
+      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/access-control.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}>
+        <div className="max-w-[1300px] mx-auto px-4 text-center">
+          <FadeIn>
+            <h2 className="font-display uppercase mb-6" style={{ fontSize: "clamp(1.8rem,3.5vw,46px)", lineHeight: 1.15 }}>
+              <span style={{ color: "#ffffff" }}>Start Your Journey<br />With Us </span>
+              <span style={{ color: VOLT }}>Today</span>
+            </h2>
+            <p className="font-sans mb-10 max-w-xl mx-auto" style={{ color: "rgba(255,255,255,0.85)", fontSize: "17px", lineHeight: 1.7 }}>
+              Find out how Fortified Technologies can raise your business' security and connectivity.
+            </p>
+            <div className="flex flex-wrap justify-center gap-4">
+              <Link to="/contact-us" className="inline-flex items-center gap-2 px-6 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}>
+                Build A Quote <ArrowRight className="w-4 h-4" />
+              </Link>
+              <a href="https://outlook.office.com/book/FortifiedTechSales@tpcom.ca/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 px-6 py-3 font-sans font-medium text-sm transition-colors" style={{ border: "1px solid rgba(255,255,255,0.35)", color: "#ffffff", borderRadius: "6px" }}>
+                Book a Virtual Call
+              </a>
+            </div>
+          </FadeIn>
         </div>
       </section>
     </Layout>
