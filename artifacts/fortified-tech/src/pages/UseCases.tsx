@@ -47,16 +47,25 @@ const stories = [
     tab: "Streamlining Corporate Security",
     desc: "A financial firm implemented our **Video Security** and **Access Control** systems, reducing security incidents by 30% within six months.",
     image: "/images/office-lifestyle-2.jpg",
+    stat: "30%",
+    statSub: "within 6 months",
+    statLabel: "reduce security incidents",
   },
   {
     tab: "Ensuring Safety in Schools",
     desc: "Our **Intercom** and **Alarm Systems** helped a school district achieve faster emergency response times, improving safety protocols and staff readiness.",
     image: "/images/education.jpg",
+    stat: "2×",
+    statSub: "faster response",
+    statLabel: "emergency preparedness",
   },
   {
     tab: "Logistics Operations",
     desc: "A logistics company utilized our **LTE Connectivity Solutions**, ensuring zero downtime during critical operations despite internet outages.",
     image: "/images/warehouse.jpg",
+    stat: "ZERO",
+    statSub: "downtime",
+    statLabel: "avoid internet outages",
   },
 ];
 
@@ -230,22 +239,15 @@ export default function UseCases() {
                     className="absolute bottom-4 right-4 rounded-sm p-5"
                     style={{ backgroundColor: VOLT, maxWidth: "230px" }}
                   >
-                    <p className="font-sans font-bold text-[17px] mb-1" style={{ color: NAVY }}>
-                      ZERO
+                    <p className="font-sans font-bold mb-1" style={{ color: NAVY, fontSize: "clamp(1.4rem,2.5vw,2rem)" }}>
+                      {stories[activeStory].stat}
                     </p>
-                    <p className="font-sans text-sm mb-12" style={{ color: NAVY }}>
-                      downtime
+                    <p className="font-sans text-sm mb-10" style={{ color: NAVY }}>
+                      {stories[activeStory].statSub}
                     </p>
                     <p className="font-sans font-bold text-sm" style={{ color: NAVY }}>
-                      avoid internet outages
+                      {stories[activeStory].statLabel}
                     </p>
-                    <Link
-                      to="/resources/about-us"
-                      className="inline-flex items-center gap-2 font-sans font-semibold text-sm px-4 py-3 rounded transition-opacity hover:opacity-80"
-                      style={{ backgroundColor: NAVY, color: "#ffffff", minWidth: "180px", marginTop: "12px" }}
-                    >
-                      Learn More →
-                    </Link>
                   </div>
                 </div>
               </div>
