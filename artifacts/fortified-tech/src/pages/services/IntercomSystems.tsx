@@ -1,6 +1,7 @@
 import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
 import { ServiceIntroSection } from "@/components/ServiceIntroSection";
+import { SolutionsSection } from "@/components/SolutionsSection";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check } from "lucide-react";
@@ -85,61 +86,13 @@ export default function IntercomSystems() {
         </div>
       </section>
 
-      {/* Solutions */}
-      <section className="py-20" style={{ background: STEEL }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn className="mb-4">
-            <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
-              Solutions
-            </span>
-            <h2 className="font-display uppercase mb-6" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
-              Intercom Solutions
-            </h2>
-            <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75, maxWidth: "660px" }}>
-              Fortified offers a range of intelligent intercom devices designed for businesses, schools, healthcare facilities, and enterprise environments:
-            </p>
-          </FadeIn>
-          <FadeIn className="mb-10 flex flex-wrap gap-3">
-            <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-2.5 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}>
-              Build A Quote <ArrowRight className="w-4 h-4" />
-            </Link>
-            <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-2.5 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}>
-              Connect Us Now <ArrowRight className="w-4 h-4" />
-            </Link>
-          </FadeIn>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {SOLUTIONS.map((s, i) => (
-              <FadeIn key={i} delay={i * 0.07}>
-                <div className="p-6 flex flex-col h-full" style={{ background: "#ffffff", border: "1px solid rgba(0,0,0,0.07)", borderRadius: "6px" }}>
-                  <div className="w-7 h-7 flex items-center justify-center mb-4 font-display font-bold text-xs" style={{ background: NAVY, color: VOLT, borderRadius: "3px" }}>
-                    {i + 1}
-                  </div>
-                  <h4 className="font-display uppercase font-bold text-sm mb-2" style={{ color: NAVY }}>
-                    {s.title}
-                  </h4>
-                  <p className="font-sans text-xs leading-relaxed flex-1" style={{ color: "rgba(0,0,0,0.62)" }}>
-                    {s.text}
-                  </p>
-                  <Link to="/contact-us" className="mt-4 inline-flex items-center gap-1 font-sans text-xs font-medium transition-opacity hover:opacity-70" style={{ color: NAVY }}>
-                    Discover Now <ArrowRight className="w-3.5 h-3.5" />
-                  </Link>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-          <FadeIn className="mt-10 flex flex-wrap gap-4">
-            <p className="font-sans text-sm w-full" style={{ color: "rgba(0,0,0,0.68)", lineHeight: 1.7, maxWidth: "700px" }}>
-              Each intercom integrates seamlessly into cloud-based platforms, ensuring real-time monitoring, AI-driven analytics, and secure entry management.
-            </p>
-            <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-2.5 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}>
-              Learn More <ArrowRight className="w-4 h-4" />
-            </Link>
-            <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-2.5 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: NAVY, color: "#ffffff", borderRadius: "6px" }}>
-              Connect Us Now <ArrowRight className="w-4 h-4" />
-            </Link>
-          </FadeIn>
-        </div>
-      </section>
+      <SolutionsSection
+        heading="Intercom Solutions"
+        description="Fortified offers a range of intelligent intercom devices designed for businesses, schools, healthcare facilities, and enterprise environments:"
+        solutions={SOLUTIONS}
+        primaryCta={{ label: "Build A Quote", href: "/contact-us" }}
+        secondaryCta={{ label: "Connect Us Now", href: "/contact-us" }}
+      />
 
       {/* Beyond Security */}
       <section className="py-20" style={{ background: "#ffffff" }}>
