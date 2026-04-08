@@ -9,7 +9,7 @@ import { useSEO } from "@/hooks/useSEO";
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
-const HERO = "/images/air-quality-hero.jpg";
+const HERO = "/images/air-quality-hero.webp";
 
 const FEATURES = [
   { bold: "Real-Time Environmental Tracking", text: "Continuously monitor CO2 levels, temperature, humidity, and airborne pollutants." },
@@ -106,7 +106,7 @@ export default function AirQualityMonitoring() {
             {/* Left: image */}
             <FadeIn>
               <img
-                src="/images/office-lifestyle.jpg"
+                src="/images/office-lifestyle.webp"
                 alt="Air quality sensor solutions in action"
                 className="w-full object-cover"
                 style={{ borderRadius: "6px", maxHeight: "520px" }}
@@ -167,7 +167,7 @@ export default function AirQualityMonitoring() {
             <FadeIn>
               <div className="overflow-hidden" style={{ background: "#ffffff", borderRadius: "8px", border: "1px solid rgba(0,0,0,0.07)" }}>
                 <img
-                  src="/images/mental-health-02.jpg"
+                  src="/images/mental-health-02.webp"
                   alt="Health and safety in the workplace"
                   className="w-full object-cover"
                   style={{ height: "280px", display: "block" }}
@@ -202,7 +202,7 @@ export default function AirQualityMonitoring() {
             <FadeIn delay={0.1}>
               <div className="overflow-hidden" style={{ background: "#ffffff", borderRadius: "8px", border: "1px solid rgba(0,0,0,0.07)" }}>
                 <img
-                  src="/images/office-lifestyle-2.jpg"
+                  src="/images/office-lifestyle-2.webp"
                   alt="Team collaboration and operational benefits"
                   className="w-full object-cover"
                   style={{ height: "280px", display: "block" }}
@@ -243,7 +243,7 @@ export default function AirQualityMonitoring() {
       </section>
 
       {/* Navy CTA */}
-      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/air-quality-hero.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}>
+      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/air-quality-hero.webp)", backgroundSize: "cover", backgroundPosition: "center" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
             <h2 className="font-display uppercase mb-6" style={{ fontSize: "clamp(1.8rem,3.5vw,46px)", lineHeight: 1.15 }}>

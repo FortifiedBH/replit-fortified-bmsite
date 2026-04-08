@@ -22,30 +22,30 @@ function Img({ src, alt, className }: { src: string; alt: string; className?: st
 }
 
 const galleryImages = [
-  "/images/gallery-1.jpg",
-  "/images/gallery-2.jpg",
-  "/images/gallery-3.jpg",
-  "/images/gallery-4.jpg",
-  "/images/gallery-5.jpg",
-  "/images/gallery-6.jpg",
-  "/images/gallery-7.jpg",
-  "/images/gallery-8.jpg",
-  "/images/gallery-9.jpg",
-  "/images/gallery-10.jpg",
+  "/images/gallery-1.webp",
+  "/images/gallery-2.webp",
+  "/images/gallery-3.webp",
+  "/images/gallery-4.webp",
+  "/images/gallery-5.webp",
+  "/images/gallery-6.webp",
+  "/images/gallery-7.webp",
+  "/images/gallery-8.webp",
+  "/images/gallery-9.webp",
+  "/images/gallery-10.webp",
   "/images/proactive-security.webp",
-  "/images/live-video-alarm.jpg",
-  "/images/cabling.jpg",
-  "/images/access-control.jpg",
+  "/images/live-video-alarm.webp",
+  "/images/cabling.webp",
+  "/images/access-control.webp",
   "/images/intercom.webp",
-  "/images/connectivity.jpg",
-  "/images/cpted.jpg",
+  "/images/connectivity.webp",
+  "/images/cpted.webp",
   "/images/retail.webp",
-  "/images/leadership.jpg",
-  "/images/engineers-working.jpg",
-  "/images/corporate-offices.jpg",
-  "/images/lte-install.jpg",
-  "/images/office-lifestyle.jpg",
-  "/images/warehouse.jpg",
+  "/images/leadership.webp",
+  "/images/engineers-working.webp",
+  "/images/corporate-offices.webp",
+  "/images/lte-install.webp",
+  "/images/office-lifestyle.webp",
+  "/images/warehouse.webp",
 ];
 
 export default function Gallery() {
@@ -86,7 +86,7 @@ export default function Gallery() {
       </section>
 
       {/* Bottom CTA */}
-      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.82), rgba(0,31,62,0.82)), url(/images/retail-commercial.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}>
+      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.82), rgba(0,31,62,0.82)), url(/images/retail-commercial.webp)", backgroundSize: "cover", backgroundPosition: "center" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
             <h2

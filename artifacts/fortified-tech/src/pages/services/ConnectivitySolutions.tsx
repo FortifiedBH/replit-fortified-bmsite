@@ -10,7 +10,7 @@ import { useSEO } from "@/hooks/useSEO";
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
-const HERO = "/images/connectivity-hero.jpg";
+const HERO = "/images/connectivity-hero.webp";
 
 const PROCESS_STEPS = [
   {
@@ -129,7 +129,7 @@ export default function ConnectivitySolutions() {
             <FadeIn delay={0.15} className="h-full">
               <div className="relative h-full" style={{ minHeight: "520px" }}>
                 <img
-                  src="/images/office-lifestyle-connectivity.jpg"
+                  src="/images/office-lifestyle-connectivity.webp"
                   alt="Connectivity solutions in action"
                   className="w-full object-cover rounded-lg"
                   style={{ height: "100%", objectPosition: "center", position: "absolute", inset: 0 }}
@@ -156,7 +156,7 @@ export default function ConnectivitySolutions() {
       />
 
       {/* Navy CTA */}
-      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/connectivity-hero.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}>
+      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/connectivity-hero.webp)", backgroundSize: "cover", backgroundPosition: "center" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
             <h2 className="font-display uppercase mb-6" style={{ fontSize: "clamp(1.8rem,3.5vw,46px)", lineHeight: 1.15 }}>

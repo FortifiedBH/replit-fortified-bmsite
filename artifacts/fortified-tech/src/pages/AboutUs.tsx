@@ -9,8 +9,8 @@ const NAVY = "rgb(0,31,62)";
 const VOLT = "#E0F479";
 const STEEL = "rgb(244,245,241)";
 
-const IMG_LEADERSHIP = "https://fortified-tech.com/wp-content/uploads/2025/11/230606_SydneyOffice_Still005_R1.jpg";
-const IMG_OFFICE = "/images/office-lifestyle.jpg";
+const IMG_LEADERSHIP = "https://fortified-tech.com/wp-content/uploads/2025/11/230606_SydneyOffice_Still005_R1.webp";
+const IMG_OFFICE = "/images/office-lifestyle.webp";
 
 export default function AboutUs() {
   useSEO({
@@ -179,10 +179,10 @@ export default function AboutUs() {
           </FadeIn>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
             {[
-              { title: "Integrity in Action", text: "Building trust through honest and transparent communication.", img: "/images/corporate-offices.jpg" },
-              { title: "Innovation Drives Us", text: "Embracing new technologies and approaches to deliver the best solutions.", img: "/images/engineers-working.jpg" },
-              { title: "Customer Focus", text: "Putting clients at the center of everything we do.", img: "/images/office-lifestyle-2.jpg" },
-              { title: "Uncompromising Standards", text: "Upholding the highest standards in every project.", img: "https://fortified-tech.com/wp-content/uploads/2025/11/Engineers-Working-210715_EngWorking_A7305436_R2-768x512.jpg" },
+              { title: "Integrity in Action", text: "Building trust through honest and transparent communication.", img: "/images/corporate-offices.webp" },
+              { title: "Innovation Drives Us", text: "Embracing new technologies and approaches to deliver the best solutions.", img: "/images/engineers-working.webp" },
+              { title: "Customer Focus", text: "Putting clients at the center of everything we do.", img: "/images/office-lifestyle-2.webp" },
+              { title: "Uncompromising Standards", text: "Upholding the highest standards in every project.", img: "https://fortified-tech.com/wp-content/uploads/2025/11/Engineers-Working-210715_EngWorking_A7305436_R2-768x512.webp" },
             ].map((v, i) => (
               <FadeIn key={i} delay={i * 0.1}>
                 <div

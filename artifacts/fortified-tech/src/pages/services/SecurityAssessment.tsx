@@ -10,7 +10,7 @@ import { useSEO } from "@/hooks/useSEO";
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
-const HERO = "/images/security-assessment-hero.jpg";
+const HERO = "/images/security-assessment-hero.webp";
 
 const PROCESS_STEPS = [
   {
@@ -88,7 +88,7 @@ export default function SecurityAssessment() {
             <FadeIn delay={0.15} className="h-full">
               <div className="relative h-full" style={{ minHeight: "520px" }}>
                 <img
-                  src="/images/engineers-working-cpted.jpg"
+                  src="/images/engineers-working-cpted.webp"
                   alt="Engineers working on security assessment"
                   className="w-full object-cover rounded-lg"
                   style={{ position: "absolute", inset: 0, height: "100%" }}
@@ -133,7 +133,7 @@ export default function SecurityAssessment() {
       />
 
       {/* Navy CTA */}
-      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(/images/engineers-working-cpted.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}>
+      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(/images/engineers-working-cpted.webp)", backgroundSize: "cover", backgroundPosition: "center" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
             <h2 className="font-display uppercase mb-6" style={{ fontSize: "clamp(1.8rem,3.5vw,46px)", lineHeight: 1.05 }}>

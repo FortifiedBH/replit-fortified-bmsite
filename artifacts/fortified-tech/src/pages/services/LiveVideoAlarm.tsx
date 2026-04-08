@@ -9,7 +9,7 @@ import { useSEO } from "@/hooks/useSEO";
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
-const HERO = "/images/office-lifestyle-2.jpg";
+const HERO = "/images/office-lifestyle-2.webp";
 const BRAND_ICON = "/images/brand-icon.png";
 
 const FEATURES = [

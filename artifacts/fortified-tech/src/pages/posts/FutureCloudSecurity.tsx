@@ -7,7 +7,7 @@ export default function FutureCloudSecurity() {
       category="Infrastructure"
       date="November 25, 2025"
       author="Fortified Technologies"
-      imageUrl="/images/leadership.jpg"
+      imageUrl="/images/leadership.webp"
       imageText="Cloud-Based Security Systems"
       metaDescription="Exploring how modern organizations are transforming their security infrastructure with cloud-based platforms."
     >

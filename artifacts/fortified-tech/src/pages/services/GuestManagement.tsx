@@ -9,7 +9,7 @@ import { useSEO } from "@/hooks/useSEO";
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
-const HERO = "/images/corporate-offices-scaled.jpg";
+const HERO = "/images/corporate-offices-scaled.webp";
 
 const FEATURES = [
   { bold: "Touchless Check-In", text: "Guests check in via QR codes or mobile devices, reducing congestion and manual entry." },
@@ -38,7 +38,7 @@ export default function GuestManagement() {
       <ServiceIntroSection
         heading="Intelligent Workplace Experiences, Designed for Security and Efficiency"
         body="At Fortified Technologies, we help businesses create a secure, efficient, and modern visitor experience with intelligent guest management system. From touchless check-ins to automated security screenings, simplify the process of welcoming visitors while maintaining a safe and organized workplace."
-        image="/images/guest-management.jpg"
+        image="/images/guest-management.webp"
         imageAlt="Guest management system"
         ctaText="Connect Us Now"
       />
@@ -62,7 +62,7 @@ export default function GuestManagement() {
           </div>
           <div
             style={{
-              backgroundImage: `url(/images/corporate-offices.jpg)`,
+              backgroundImage: `url(/images/corporate-offices.webp)`,
               backgroundSize: "cover",
               backgroundPosition: "center",
               minHeight: "360px",
@@ -105,7 +105,7 @@ export default function GuestManagement() {
             <FadeIn>
               <div className="overflow-hidden" style={{ background: "#ffffff", borderRadius: "8px", border: "1px solid rgba(0,0,0,0.07)" }}>
                 <img
-                  src="/images/office-lifestyle.jpg"
+                  src="/images/office-lifestyle.webp"
                   alt="Operational benefits of guest management"
                   className="w-full object-cover"
                   style={{ height: "260px", display: "block" }}
@@ -139,7 +139,7 @@ export default function GuestManagement() {
             <FadeIn delay={0.1}>
               <div className="overflow-hidden" style={{ background: "#ffffff", borderRadius: "8px", border: "1px solid rgba(0,0,0,0.07)" }}>
                 <img
-                  src="/images/office-lifestyle-connectivity.jpg"
+                  src="/images/office-lifestyle-connectivity.webp"
                   alt="Workplace safety and compliance"
                   className="w-full object-cover"
                   style={{ height: "260px", display: "block" }}
@@ -202,7 +202,7 @@ export default function GuestManagement() {
       </section>
 
       {/* Navy CTA */}
-      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/corporate-offices-scaled.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}>
+      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/corporate-offices-scaled.webp)", backgroundSize: "cover", backgroundPosition: "center" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
             <h2 className="font-display uppercase mb-6" style={{ fontSize: "clamp(1.8rem,3.5vw,46px)", lineHeight: 1.15 }}>

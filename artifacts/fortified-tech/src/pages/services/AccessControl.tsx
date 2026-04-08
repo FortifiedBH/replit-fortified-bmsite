@@ -71,7 +71,7 @@ const SOLUTIONS = [
 const BEYOND = [
   {
     heading: "Operational Insights & Efficiency",
-    image: "/images/corporate-offices-scaled.jpg",
+    image: "/images/corporate-offices-scaled.webp",
     points: [
       "People & Space Utilization – Monitor foot traffic patterns to optimize workspace layouts, reduce congestion, and improve employee workflows.",
       "Queue & Wait Time Analysis – Identify bottlenecks in service areas, helping businesses streamline operations and enhance customer satisfaction.",
@@ -80,7 +80,7 @@ const BEYOND = [
   },
   {
     heading: "Workplace Safety & Compliance",
-    image: "/images/engineers-working.jpg",
+    image: "/images/engineers-working.webp",
     points: [
       "Health & Safety Monitoring – Ensure compliance with workplace safety regulations by detecting hazards, monitoring PPE usage, and identifying unsafe behaviors.",
       "Environmental Monitoring – Integrated sensors track air quality, temperature, and humidity, helping businesses maintain optimal working conditions.",
@@ -89,7 +89,7 @@ const BEYOND = [
   },
   {
     heading: "Enhanced Customer & Employee Experience",
-    image: "/images/corporate-offices.jpg",
+    image: "/images/corporate-offices.webp",
     points: [
       "Smart Access Control – Integrate surveillance with access control systems to streamline entry management and improve security without disrupting daily operations.",
       "AI-Powered Insights – Leverage facial recognition and behavioral analytics to personalize customer interactions and improve service efficiency.",
@@ -103,7 +103,7 @@ export default function AccessControl() {
     title: "Access Control | Fortified Technologies",
     description:
       "Secure and granularly manage door, gate, and muster point access. Flexible user management from anywhere within seconds.",
-    ogImage: "/images/access-control.jpg",
+    ogImage: "/images/access-control.webp",
   });
 
   return (
@@ -120,7 +120,7 @@ export default function AccessControl() {
             {/* Photo */}
             <div style={{ position: "relative", overflow: "hidden", minHeight: "480px" }}>
               <img
-                src="/images/access-control.jpg"
+                src="/images/access-control.webp"
                 alt="Smart door reader access control"
                 style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
               />
@@ -297,7 +297,7 @@ export default function AccessControl() {
       </section>
 
       {/* Navy CTA */}
-      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/access-control.jpg)", backgroundSize: "cover", backgroundPosition: "center" }}>
+      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/access-control.webp)", backgroundSize: "cover", backgroundPosition: "center" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
             <h2 className="font-display uppercase mb-6" style={{ fontSize: "clamp(1.8rem,3.5vw,46px)", lineHeight: 1.15 }}>

@@ -7,7 +7,7 @@ export default function NetworkIntegration() {
       category="Connectivity"
       date="November 25, 2025"
       author="Fortified Technologies"
-      imageUrl="/images/office-lifestyle.jpg"
+      imageUrl="/images/office-lifestyle.webp"
       imageText="Office connectivity and collaboration"
       metaDescription="Practical approaches to building resilient and secure communication networks across multiple locations."
     >

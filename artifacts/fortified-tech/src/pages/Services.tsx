@@ -19,7 +19,7 @@ const services = [
     title: "Access Control",
     desc: "Secure and granularly manage door, gate, and muster point access. Flexible user management from anywhere within seconds.",
     link: "/services/access-control",
-    img: "/images/access-control.jpg",
+    img: "/images/access-control.webp",
   },
   {
     title: "Intercom Systems",
@@ -31,37 +31,37 @@ const services = [
     title: "Live Video Alarm",
     desc: "Pair AI triggers such as line crossing and loitering with an immediate live agent response and loud speaker talk down to stop threats before an incident can occur.",
     link: "/services/live-video-alarm",
-    img: "/images/live-video-alarm.jpg",
+    img: "/images/live-video-alarm.webp",
   },
   {
     title: "Connectivity Solutions",
     desc: "Stay connected with LTE and Wireless network solutions designed for business-critical environments.",
     link: "/services/connectivity-solutions",
-    img: "/images/connectivity.jpg",
+    img: "/images/connectivity.webp",
   },
   {
     title: "Cabling Services",
     desc: "Professional structured low-voltage and fiber cabling to support your technology infrastructure.",
     link: "/services/cabling-services",
-    img: "/images/cabling.jpg",
+    img: "/images/cabling.webp",
   },
   {
     title: "Security Assessment (CPTED)",
     desc: "Proactive security audits identifying design strategies to prevent crime and enhance safety across your facilities.",
     link: "/services/security-assessment-cpted",
-    img: "/images/cpted.jpg",
+    img: "/images/cpted.webp",
   },
   {
     title: "Air Quality Monitoring",
     desc: "Advanced environmental monitoring systems that track air quality and create healthier indoor spaces for staff and visitors.",
     link: "/services/air-quality-monitoring",
-    img: "/images/air-quality.jpg",
+    img: "/images/air-quality.webp",
   },
   {
     title: "Guest Management & Workplace Solutions",
     desc: "Streamlined visitor and workplace management solutions that improve security, compliance, and the guest experience.",
     link: "/services/guest-management-workplace-solutions",
-    img: "/images/guest-management.jpg",
+    img: "/images/guest-management.webp",
   },
 ];
 

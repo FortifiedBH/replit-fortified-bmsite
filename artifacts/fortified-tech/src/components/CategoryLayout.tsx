@@ -36,7 +36,7 @@ const allPosts = [
     date: "Nov 25, 2025",
     excerpt: "Exploring how modern organizations are transforming their security infrastructure with cloud-based platforms.",
     slug: "/the-future-of-cloud-based-security-systems",
-    img: "/images/leadership.jpg",
+    img: "/images/leadership.webp",
   },
   {
     title: "Network Integration Strategies for Distributed Organizations",
@@ -44,7 +44,7 @@ const allPosts = [
     date: "Nov 25, 2025",
     excerpt: "Practical approaches to building resilient and secure communication networks across multiple locations.",
     slug: "/network-integration-strategies-for-distributed-organizations",
-    img: "/images/office-lifestyle.jpg",
+    img: "/images/office-lifestyle.webp",
   },
   {
     title: "Smart Technology Solutions for Modern Businesses",

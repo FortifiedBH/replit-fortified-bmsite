@@ -51,29 +51,29 @@ const IMG = {
   logo:              "/images/logo-navy.png",
   logoSteel:         "/images/logo-steel.png",
   proactiveSecurity: "/images/proactive-security.webp",
-  accessControl:     "/images/access-control.jpg",
+  accessControl:     "/images/access-control.webp",
   intercom:          "/images/intercom.webp",
-  liveVideoAlarm:    "/images/live-video-alarm.jpg",
-  connectivity:      "/images/connectivity.jpg",
-  cabling:           "/images/cabling.jpg",
-  cpted:             "/images/cpted.jpg",
-  airQuality:        "/images/air-quality.jpg",
-  guestManagement:   "/images/guest-management.jpg",
-  officeLifestyle:   "/images/office-lifestyle.jpg",
-  leadership:        "/images/leadership.jpg",
+  liveVideoAlarm:    "/images/live-video-alarm.webp",
+  connectivity:      "/images/connectivity.webp",
+  cabling:           "/images/cabling.webp",
+  cpted:             "/images/cpted.webp",
+  airQuality:        "/images/air-quality.webp",
+  guestManagement:   "/images/guest-management.webp",
+  officeLifestyle:   "/images/office-lifestyle.webp",
+  leadership:        "/images/leadership.webp",
   retail:            "/images/retail.webp",
   avatar:            "/images/avatar.png",
   brandIcon:         "/images/brand-icon.png",
   gallery: [
-    "/images/gallery-1.jpg",
-    "/images/gallery-2.jpg",
-    "/images/gallery-3.jpg",
-    "/images/gallery-4.jpg",
-    "/images/gallery-5.jpg",
-    "/images/gallery-6.jpg",
-    "/images/gallery-7.jpg",
-    "/images/gallery-8.jpg",
-    "/images/gallery-9.jpg",
+    "/images/gallery-1.webp",
+    "/images/gallery-2.webp",
+    "/images/gallery-3.webp",
+    "/images/gallery-4.webp",
+    "/images/gallery-5.webp",
+    "/images/gallery-6.webp",
+    "/images/gallery-7.webp",
+    "/images/gallery-8.webp",
+    "/images/gallery-9.webp",
   ],
   clientLogos: Array.from({ length: 31 }, (_, i) => `/images/logos/${i + 1}.png`),
 };
@@ -149,7 +149,7 @@ export default function Home() {
       </section>
       <section className="pt-12 pb-8" style={{ background: "rgb(255,255,255)" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
-          <Img src={IMG.logo} alt="Fortified Technologies" className="h-10 w-auto mx-auto mb-4" lazy={false} />
+          <Img src={IMG.logo} alt="Fortified Technologies" className="h-10 w-auto mx-auto mb-4" width={266} height={40} lazy={false} />
           <h2 className="font-display uppercase leading-tight mb-3" style={{ color: "rgb(0,31,62)", fontSize: "40px" }}>
             Your Local Security Partner
           </h2>
@@ -162,9 +162,9 @@ export default function Home() {
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { title: "Tailored Solutions for Complex Challenges", body: "Access 7+ integrated systems; from surveillance to air quality, all working together for you.",  cta: "Learn More",  to: "/resources/about-us",         img: "/images/engineers-working.jpg" },
+              { title: "Tailored Solutions for Complex Challenges", body: "Access 7+ integrated systems; from surveillance to air quality, all working together for you.",  cta: "Learn More",  to: "/resources/about-us",         img: "/images/engineers-working.webp" },
               { title: "Simplified Management Platforms",           body: "Manage everything easily; through a single, intuitive platform.",                                   cta: "Explore Now", to: "/services/proactive-security", img: IMG.retail },
-              { title: "Unmatched Customer Support",                body: "Receive dedicated support with expert guidance focused on your success.",                            cta: "Contact Us",  to: "/contact-us",                 img: "/images/sydney-office.jpg" },
+              { title: "Unmatched Customer Support",                body: "Receive dedicated support with expert guidance focused on your success.",                            cta: "Contact Us",  to: "/contact-us",                 img: "/images/sydney-office.webp" },
             ].map((card, i) => (
               <FadeIn key={i} delay={i * 0.1}>
                 <Link
@@ -729,7 +729,7 @@ export default function Home() {
               <div className="flex flex-col overflow-hidden h-full" style={{ borderRadius: "8px", border: "1px solid rgba(0,0,0,0.10)" }}>
                 {/* Gallery header */}
                 <div className="flex items-center gap-3 px-5 py-4 shrink-0" style={{ background: "rgb(0,31,62)" }}>
-                  <Img src={IMG.logoSteel} alt="Fortified Technologies" className="h-6 w-auto" />
+                  <Img src={IMG.logoSteel} alt="Fortified Technologies" className="h-6 w-auto" width={156} height={24} />
                   <div style={{ width: "1px", height: "20px", background: "rgba(255,255,255,0.30)" }} />
                   <span className="font-sans font-semibold text-sm" style={{ color: "#ffffff" }}>Fortified Technologies Gallery</span>
                 </div>

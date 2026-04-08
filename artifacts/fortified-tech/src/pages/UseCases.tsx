@@ -12,7 +12,7 @@ const NAVY = "#001F3E";
 const VOLT = "#E0F479";
 const STEEL = "#F4F5F1";
 const BRAND_ICON = "/images/brand-icon.png";
-const CASE_IMAGE = "/images/mental-health-02.jpg";
+const CASE_IMAGE = "/images/mental-health-02.webp";
 
 const useCases = [
   {
@@ -46,7 +46,7 @@ const stories = [
   {
     tab: "Streamlining Corporate Security",
     desc: "A financial firm implemented our **Video Security** and **Access Control** systems, reducing security incidents by 30% within six months.",
-    image: "/images/office-lifestyle-2.jpg",
+    image: "/images/office-lifestyle-2.webp",
     stat: "30%",
     statSub: "within 6 months",
     statLabel: "reduce security incidents",
@@ -54,7 +54,7 @@ const stories = [
   {
     tab: "Ensuring Safety in Schools",
     desc: "Our **Intercom** and **Alarm Systems** helped a school district achieve faster emergency response times, improving safety protocols and staff readiness.",
-    image: "/images/education.jpg",
+    image: "/images/education.webp",
     stat: "FASTER",
     statSub: "emergency response",
     statLabel: "improving safety protocols",
@@ -62,7 +62,7 @@ const stories = [
   {
     tab: "Streamlining Corporate Security",
     desc: "A logistics company utilized our **LTE Connectivity Solutions**, ensuring zero downtime during critical operations despite internet outages.",
-    image: "/images/lte-install.jpg",
+    image: "/images/lte-install.webp",
     stat: "ZERO",
     statSub: "downtime",
     statLabel: "avoid internet outages",

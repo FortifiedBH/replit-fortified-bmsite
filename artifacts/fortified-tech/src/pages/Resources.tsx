@@ -123,7 +123,7 @@ export default function Resources() {
                   <img src={BRAND_ICON} alt="Fortified" className="w-6 h-6 object-contain" />
                 </div>
                 <img
-                  src="/images/office-lifestyle.jpg"
+                  src="/images/office-lifestyle.webp"
                   alt="Latest Insights"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />

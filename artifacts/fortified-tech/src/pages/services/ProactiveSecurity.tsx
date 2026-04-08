@@ -200,7 +200,7 @@ export default function ProactiveSecurity() {
 
             <FadeIn delay={0.15} className="self-stretch">
               <img
-                src="/images/cabling.jpg"
+                src="/images/cabling.webp"
                 alt="Fortified Technologies security camera installation"
                 className="w-full h-full rounded-lg object-cover"
                 loading="lazy"
@@ -261,31 +261,31 @@ export default function ProactiveSecurity() {
           {
             title: "Real-Time Monitoring",
             text: "Instant access to live video feeds, system alerts, and analytics — keeping you informed and in control at all times.",
-            image: "/images/live-video-alarm.jpg",
+            image: "/images/live-video-alarm.webp",
             discoverHref: "/services/live-video-alarm",
           },
           {
             title: "Cloud-Based Accessibility",
             text: "Securely access the platform from any device, anywhere — no VPN or on-premise server required.",
-            image: "/images/connectivity.jpg",
+            image: "/images/connectivity.webp",
             discoverHref: "/contact-us",
           },
           {
             title: "Scalability",
             text: "Easily integrate new devices and expand system capabilities as your business grows, without disrupting existing infrastructure.",
-            image: "/images/corporate-offices.jpg",
+            image: "/images/corporate-offices.webp",
             discoverHref: "/contact-us",
           },
           {
             title: "Smart Integrations",
             text: "Compatible with third-party tools and software to enhance operational efficiency and unify your entire security ecosystem.",
-            image: "/images/engineers-working.jpg",
+            image: "/images/engineers-working.webp",
             discoverHref: "/contact-us",
           },
           {
             title: "Automated Responses",
             text: "Set up rule-based automation — lock doors, trigger alerts, or notify teams the moment specific events are detected.",
-            image: "/images/access-control.jpg",
+            image: "/images/access-control.webp",
             discoverHref: "/services/access-control",
           },
         ]}
