@@ -333,17 +333,8 @@ export default function Home() {
             <h2 className="font-display uppercase" style={{ color: "rgb(0,31,62)", fontSize: "46px" }}>Proudly Trusted By:</h2>
           </div>
           <div className="max-w-[1300px] mx-auto px-4">
-            {/* Row 1: logos 1–5 */}
-            <div className="grid grid-cols-5 gap-10 items-center mb-12">
-              {IMG.clientLogos.slice(0, 5).map((logo, i) => (
-                <div key={i} className="flex items-center justify-center">
-                  <Img src={logo} alt="" className="max-h-[180px] w-auto max-w-full object-contain" />
-                </div>
-              ))}
-            </div>
-            {/* Row 2: logos 6–10 */}
-            <div className="grid grid-cols-5 gap-10 items-center">
-              {IMG.clientLogos.slice(5, 10).map((logo, i) => (
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8 lg:gap-10 items-center">
+              {IMG.clientLogos.slice(0, 10).map((logo, i) => (
                 <div key={i} className="flex items-center justify-center">
                   <Img src={logo} alt="" className="max-h-[180px] w-auto max-w-full object-contain" />
                 </div>
