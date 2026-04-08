@@ -40,15 +40,16 @@ const preloadCriticalChunksPlugin = {
 
       for (const chunk of Object.values(ctx.bundle)) {
         const file = chunk.fileName;
-        const base = file.split("/").pop() || "";
+        const safe = file.replace(/[^a-zA-Z0-9\-_.\/]/g, "");
+        const base = safe.split("/").pop() || "";
 
-        if (chunk.type === "asset" && file.endsWith(".css")) {
-          inserts.push(`<link rel="preload" as="style" href="/${file}">`);
+        if (chunk.type === "asset" && safe.endsWith(".css")) {
+          inserts.push(`<link rel="preload" as="style" href="/${safe}">`);
         }
 
-        if (chunk.type === "chunk" && file.endsWith(".js")) {
-          if (/^(Layout|Home)-[^/]+\.js$/.test(base)) {
-            inserts.push(`<link rel="modulepreload" crossorigin href="/${file}">`);
+        if (chunk.type === "chunk" && safe.endsWith(".js")) {
+          if (/^(Layout|Home)-[a-zA-Z0-9]+\.js$/.test(base)) {
+            inserts.push(`<link rel="modulepreload" crossorigin href="/${safe}">`);
           }
         }
       }
