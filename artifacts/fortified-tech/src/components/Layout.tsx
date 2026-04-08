@@ -1,7 +1,7 @@
 import { ReactNode } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Phone, Menu, X, ChevronDown, Youtube, Linkedin } from "lucide-react";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Button } from "./ui/button";
 import { NewsletterBar } from "./NewsletterBar";
 
@@ -49,7 +49,18 @@ function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isVisible, setIsVisible] = useState(true);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const mobileMenuRef = useRef<HTMLDivElement>(null);
   const location = useLocation();
+
+  useEffect(() => {
+    const el = mobileMenuRef.current;
+    if (!el) return;
+    if (mobileOpen) {
+      el.removeAttribute("inert");
+    } else {
+      el.setAttribute("inert", "");
+    }
+  }, [mobileOpen]);
 
   useEffect(() => {
     let prev = window.scrollY;
@@ -168,11 +179,11 @@ function Header() {
       </header>
       <div
         className={`fixed inset-0 z-40 overflow-y-auto transition-all duration-300 ${mobileOpen ? "opacity-100 translate-x-0 pointer-events-auto" : "opacity-0 translate-x-full pointer-events-none"}`}
+        ref={mobileMenuRef}
         style={{ backgroundColor: "#001F3E" }}
         role="dialog"
         aria-modal="true"
         aria-label="Navigation menu"
-        aria-hidden={!mobileOpen}
       >
         <div className="p-4 flex justify-between items-center" style={{ borderBottom: "1px solid rgba(255,255,255,0.12)" }}>
               <img src={LOGO_STEEL} alt="Fortified Technologies" width={150} height={23} className="h-7 w-auto" />
