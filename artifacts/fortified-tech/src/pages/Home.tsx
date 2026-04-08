@@ -127,7 +127,7 @@ export default function Home() {
         <div aria-hidden style={{ position: "absolute", inset: 0, background: "linear-gradient(190deg, rgba(0,31,62,0.07) 15%, #001F3E 85%)", zIndex: 0, pointerEvents: "none" }} />
         <div className="relative z-10 max-w-[1300px] mx-auto px-4 w-full" style={{ marginBottom: "10vh" }}>
           <FadeIn>
-            <div style={{ maxWidth: "66%", minWidth: "340px", padding: "2.5rem 2.5rem 2.5rem 0", backdropFilter: "blur(5px)", WebkitBackdropFilter: "blur(5px)" }}>
+            <div style={{ maxWidth: "66%", minWidth: "340px", padding: "2.5rem 2.5rem 2.5rem 0" }}>
               <h1
                 className="font-display uppercase leading-tight"
                 style={{ fontSize: "clamp(22px,2.8vw,38px)", marginBottom: "1.25rem", lineHeight: 1.05 }}
