@@ -27,6 +27,42 @@ const cacheHeadersPlugin = {
   },
 };
 
+type OutputBundle = Record<string, { type: string; fileName: string }>;
+
+const preloadCriticalChunksPlugin = {
+  name: "preload-critical-chunks",
+  transformIndexHtml: {
+    enforce: "post" as const,
+    handler(html: string, ctx: { bundle?: OutputBundle }) {
+      if (!ctx.bundle) return html;
+
+      const inserts: string[] = [];
+
+      for (const chunk of Object.values(ctx.bundle)) {
+        const file = chunk.fileName;
+        const base = file.split("/").pop() || "";
+
+        if (chunk.type === "asset" && file.endsWith(".css")) {
+          inserts.push(`<link rel="preload" as="style" href="/${file}">`);
+        }
+
+        if (chunk.type === "chunk" && file.endsWith(".js")) {
+          if (/^(Layout|Home)-[^/]+\.js$/.test(base)) {
+            inserts.push(`<link rel="modulepreload" crossorigin href="/${file}">`);
+          }
+        }
+      }
+
+      if (inserts.length === 0) return html;
+
+      return html.replace(
+        /<link rel="modulepreload"/,
+        `${inserts.join("\n")}\n    <link rel="modulepreload"`
+      );
+    },
+  },
+};
+
 export default defineConfig({
   base: basePath,
   plugins: [
@@ -34,6 +70,7 @@ export default defineConfig({
     tailwindcss(),
     runtimeErrorOverlay(),
     cacheHeadersPlugin,
+    preloadCriticalChunksPlugin,
     ...(process.env.NODE_ENV === "production"
       ? [
           compression({ algorithm: "gzip", exclude: [/\.(png|jpe?g|gif|webp|svg|woff2?)$/i] }),
@@ -67,42 +104,19 @@ export default defineConfig({
     emptyOutDir: true,
     rollupOptions: {
       output: {
-        manualChunks: {
-          vendor: ["react", "react-dom"],
-          router: ["react-router-dom"],
-          query: ["@tanstack/react-query"],
-          icons: ["lucide-react"],
-          ui: [
-            "@radix-ui/react-accordion",
-            "@radix-ui/react-aspect-ratio",
-            "@radix-ui/react-avatar",
-            "@radix-ui/react-checkbox",
-            "@radix-ui/react-collapsible",
-            "@radix-ui/react-context-menu",
-            "@radix-ui/react-dialog",
-            "@radix-ui/react-dropdown-menu",
-            "@radix-ui/react-hover-card",
-            "@radix-ui/react-label",
-            "@radix-ui/react-menubar",
-            "@radix-ui/react-navigation-menu",
-            "@radix-ui/react-popover",
-            "@radix-ui/react-progress",
-            "@radix-ui/react-radio-group",
-            "@radix-ui/react-scroll-area",
-            "@radix-ui/react-select",
-            "@radix-ui/react-separator",
-            "@radix-ui/react-slider",
-            "@radix-ui/react-slot",
-            "@radix-ui/react-switch",
-            "@radix-ui/react-tabs",
-            "@radix-ui/react-toast",
-            "@radix-ui/react-toggle",
-            "@radix-ui/react-toggle-group",
-            "@radix-ui/react-tooltip",
-            "class-variance-authority",
-            "clsx",
-            "tailwind-merge",
-          ],
+        manualChunks(id) {
+          if (id.includes("node_modules")) {
+            if (id.includes("react-router")) return "router";
+            if (id.includes("@tanstack/react-query")) return "query";
+            if (id.includes("lucide-react")) return "icons";
+            if (
+              id.includes("@radix-ui") ||
+              id.includes("class-variance-authority") ||
+              id.includes("clsx") ||
+              id.includes("tailwind-merge")
+            ) return "ui";
+            if (id.includes("react-dom") || id.includes("react/")) return "vendor";
+          }
         },
       },
     },
