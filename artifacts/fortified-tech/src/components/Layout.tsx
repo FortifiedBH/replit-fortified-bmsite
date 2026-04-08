@@ -4,7 +4,6 @@ import { Phone, Menu, X, ChevronDown, Youtube, Linkedin } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Button } from "./ui/button";
 import { NewsletterBar } from "./NewsletterBar";
-import { motion, AnimatePresence } from "framer-motion";
 
 const LOGO_NAVY  = "/images/logo-navy.png";
 const LOGO_STEEL = "/images/logo-steel.png";
@@ -167,20 +166,15 @@ function Header() {
           </button>
         </div>
       </header>
-      <AnimatePresence>
-        {mobileOpen && (
-          <motion.div
-            initial={{ opacity: 0, x: "100%" }}
-            animate={{ opacity: 1, x: 0 }}
-            exit={{ opacity: 0, x: "100%" }}
-            transition={{ type: "tween", duration: 0.3 }}
-            className="fixed inset-0 z-40 overflow-y-auto"
-            style={{ backgroundColor: "#001F3E" }}
-            role="dialog"
-            aria-modal="true"
-            aria-label="Navigation menu"
-          >
-            <div className="p-4 flex justify-between items-center" style={{ borderBottom: "1px solid rgba(255,255,255,0.12)" }}>
+      <div
+        className={`fixed inset-0 z-40 overflow-y-auto transition-all duration-300 ${mobileOpen ? "opacity-100 translate-x-0 pointer-events-auto" : "opacity-0 translate-x-full pointer-events-none"}`}
+        style={{ backgroundColor: "#001F3E" }}
+        role="dialog"
+        aria-modal="true"
+        aria-label="Navigation menu"
+        aria-hidden={!mobileOpen}
+      >
+        <div className="p-4 flex justify-between items-center" style={{ borderBottom: "1px solid rgba(255,255,255,0.12)" }}>
               <img src={LOGO_STEEL} alt="Fortified Technologies" width={150} height={23} className="h-7 w-auto" />
               <button
                 onClick={() => setMobileOpen(false)}
@@ -220,9 +214,7 @@ function Header() {
                 </Button>
               </div>
             </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      </div>
     </>
   );
 }
@@ -235,7 +227,7 @@ function Footer() {
 
           <div className="lg:col-span-1">
             <Link to="/" className="inline-block mb-5">
-              <img src={LOGO_STEEL} alt="Fortified Technologies" className="h-8 w-auto" />
+              <img src={LOGO_STEEL} alt="Fortified Technologies" width={208} height={32} className="h-8 w-auto" />
             </Link>
             <p className="font-sans text-sm leading-relaxed mb-6" style={{ color: "rgba(255,255,255,0.85)" }}>
               Your{" "}
