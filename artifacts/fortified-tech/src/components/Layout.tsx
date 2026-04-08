@@ -178,7 +178,7 @@ function Header() {
         </div>
       </header>
       <div
-        className={`fixed inset-0 z-40 overflow-y-auto transition-all duration-300 ${mobileOpen ? "opacity-100 translate-x-0 pointer-events-auto" : "opacity-0 translate-x-full pointer-events-none"}`}
+        className={`fixed inset-0 z-[60] overflow-y-auto transition-all duration-300 ${mobileOpen ? "opacity-100 translate-x-0 pointer-events-auto" : "opacity-0 translate-x-full pointer-events-none"}`}
         ref={mobileMenuRef}
         style={{ backgroundColor: "#001F3E" }}
         role="dialog"
