@@ -5,8 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { captureUtms } from "@/lib/utm";
 
-import Home from "@/pages/Home";
-
+const Home                   = lazy(() => import("@/pages/Home"));
 const Services               = lazy(() => import("@/pages/Services"));
 const Contact                = lazy(() => import("@/pages/Contact"));
 const ThankYou               = lazy(() => import("@/pages/ThankYou"));
@@ -84,7 +83,7 @@ function AppRoutes() {
 
   return (
     <Routes>
-      <Route path="/" element={<Home />} />
+      <Route path="/" element={<LazyRoute component={Home} />} />
       <Route path="/contact-us" element={<LazyRoute component={Contact} />} />
       <Route path="/thank-you" element={<LazyRoute component={ThankYou} />} />
       <Route path="/customers" element={<LazyRoute component={Customers} />} />
