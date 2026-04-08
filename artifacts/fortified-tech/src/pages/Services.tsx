@@ -13,7 +13,7 @@ const services = [
     title: "Proactive Security",
     desc: "The future of security integrates your alarm, with your cameras and access control. All in one efficient and proactive response to deter threats, and seamlessly take action.",
     link: "/services/proactive-security",
-    img: "/images/proactive-security.png",
+    img: "/images/proactive-security.webp",
   },
   {
     title: "Access Control",
@@ -25,7 +25,7 @@ const services = [
     title: "Intercom Systems",
     desc: "State of the art communication and remote door control for doors, gates, and garage doors.",
     link: "/services/intercom-systems",
-    img: "/images/intercom.png",
+    img: "/images/intercom.webp",
   },
   {
     title: "Live Video Alarm",

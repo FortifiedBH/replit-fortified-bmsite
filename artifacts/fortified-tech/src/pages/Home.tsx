@@ -47,12 +47,12 @@ function WhiteBtn({ to, children, className = "" }: { to: string; children: Reac
 }
 
 const IMG = {
-  hero:              "/images/hero.png",
+  hero:              "/images/hero.webp",
   logo:              "/images/logo-navy.png",
   logoSteel:         "/images/logo-steel.png",
-  proactiveSecurity: "/images/proactive-security.png",
+  proactiveSecurity: "/images/proactive-security.webp",
   accessControl:     "/images/access-control.jpg",
-  intercom:          "/images/intercom.png",
+  intercom:          "/images/intercom.webp",
   liveVideoAlarm:    "/images/live-video-alarm.jpg",
   connectivity:      "/images/connectivity.jpg",
   cabling:           "/images/cabling.jpg",
@@ -61,7 +61,7 @@ const IMG = {
   guestManagement:   "/images/guest-management.jpg",
   officeLifestyle:   "/images/office-lifestyle.jpg",
   leadership:        "/images/leadership.jpg",
-  retail:            "/images/retail.png",
+  retail:            "/images/retail.webp",
   avatar:            "/images/avatar.png",
   brandIcon:         "/images/brand-icon.png",
   gallery: [
@@ -628,12 +628,12 @@ export default function Home() {
               {/* Navy bar — inside the rounded card */}
               <div style={{ background: "#001F3E" }}>
                 <div className="px-8 md:px-12 py-5 flex flex-col md:flex-row items-center justify-between gap-4">
-                  <h5
+                  <p
                     className="font-display uppercase"
                     style={{ color: "#ffffff", fontSize: "18px", letterSpacing: "0.04em" }}
                   >
                     What Our Clients Say
-                  </h5>
+                  </p>
                   <div className="flex items-center gap-4">
                     <div className="flex items-center gap-2">
                       <div className="w-9 h-9 rounded-full flex items-center justify-center bg-white shrink-0">

@@ -51,7 +51,7 @@ const FEATURED_PARTNERS = [
     ],
   },
   {
-    logo: "/images/gallery-hero.png",
+    logo: "/images/gallery-hero.webp",
     logoAlt: "Ubiquiti",
     name: "Ubiquiti Networking",
     desc: "You gain high-performance networking designed to keep your systems connected, stable, and responsive. With Ubiquiti solutions, your network supports the performance demands of your security and business operations. Fortified designs and implements a network you can rely on, so downtime is minimized and connectivity is never an afterthought.",
@@ -116,7 +116,7 @@ export default function OurPartners() {
                     <div className="w-8 h-8 flex items-center justify-center mb-3" style={{ background: VOLT, borderRadius: "4px" }}>
                       <Check className="w-4 h-4" style={{ color: NAVY }} />
                     </div>
-                    <h4 className="font-display uppercase font-bold text-sm mb-1.5" style={{ color: NAVY }}>{b.title}</h4>
+                    <p className="font-display uppercase font-bold text-sm mb-1.5" style={{ color: NAVY }}>{b.title}</p>
                     <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.60)" }}>{b.text}</p>
                   </div>
                 ))}
@@ -202,7 +202,7 @@ export default function OurPartners() {
       </section>
 
       {/* Navy CTA */}
-      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(/images/cta-bg.png)", backgroundSize: "cover", backgroundPosition: "center" }}>
+      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(/images/cta-bg.webp)", backgroundSize: "cover", backgroundPosition: "center" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
             <h2 className="font-display uppercase mb-5" style={{ color: STEEL, fontSize: "clamp(1.6rem,3.2vw,44px)", lineHeight: 1.15 }}>

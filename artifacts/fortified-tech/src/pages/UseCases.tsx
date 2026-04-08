@@ -171,7 +171,7 @@ export default function UseCases() {
         <div
           className="w-full py-14 flex items-center justify-center"
           style={{
-            backgroundImage: `linear-gradient(rgba(0,31,62,0.82), rgba(0,31,62,0.82)), url(/images/pattern-bg.png)`,
+            backgroundImage: `linear-gradient(rgba(0,31,62,0.82), rgba(0,31,62,0.82)), url(/images/pattern-bg.webp)`,
             backgroundSize: "cover",
             backgroundPosition: "center",
           }}
@@ -256,7 +256,7 @@ export default function UseCases() {
         </div>
       </section>
 
-      <section className="py-20" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(/images/cta-bg.png)", backgroundSize: "cover", backgroundPosition: "center" }}>
+      <section className="py-20" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(/images/cta-bg.webp)", backgroundSize: "cover", backgroundPosition: "center" }}>
         <div className="max-w-[1300px] mx-auto px-6 text-center">
           <FadeIn>
             <h2

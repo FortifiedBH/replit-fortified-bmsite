@@ -52,7 +52,7 @@ const allPosts = [
     date: "Nov 25, 2025",
     excerpt: "Innovative approaches to technology integration across multiple industries and business types.",
     slug: "/smart-technology-solutions-for-modern-businesses",
-    img: "/images/retail.png",
+    img: "/images/retail.webp",
   },
 ];
 
@@ -235,7 +235,7 @@ export function CategoryLayout({ activeCategory }: { activeCategory: string }) {
         className="py-20"
         style={{
           backgroundColor: NAVY,
-          backgroundImage: "url(/images/pattern-bg.png)",
+          backgroundImage: "url(/images/pattern-bg.webp)",
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundBlendMode: "overlay",

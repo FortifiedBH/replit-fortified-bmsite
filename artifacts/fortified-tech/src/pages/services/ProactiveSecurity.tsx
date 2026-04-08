@@ -63,7 +63,7 @@ export default function ProactiveSecurity() {
   useSEO({
     title: "Security as a Platform (SaaP) | Fortified Technologies",
     description: "The future of security integrates your alarm, cameras and access control. All in one efficient and proactive response to deter threats and seamlessly take action.",
-    ogImage: "/images/proactive-security.png",
+    ogImage: "/images/proactive-security.webp",
   });
 
   return (
@@ -80,7 +80,7 @@ export default function ProactiveSecurity() {
           <div className="grid lg:grid-cols-2 gap-16 items-stretch">
             <FadeIn className="self-stretch">
               <img
-                src="/images/proactive-security.png"
+                src="/images/proactive-security.webp"
                 alt="Security as a Platform dashboard"
                 className="w-full h-full rounded-lg object-cover"
                 loading="lazy"
@@ -255,7 +255,7 @@ export default function ProactiveSecurity() {
           {
             title: "Unified Dashboard",
             text: "Manage all security and workplace systems from a single interface, with easy site/subsite filtering for large or multi-location organizations.",
-            image: "/images/proactive-security.png",
+            image: "/images/proactive-security.webp",
             discoverHref: "/contact-us",
           },
           {
@@ -292,7 +292,7 @@ export default function ProactiveSecurity() {
       />
 
       {/* CTA */}
-      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/cta-bg.png)", backgroundSize: "cover", backgroundPosition: "center" }}>
+      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/cta-bg.webp)", backgroundSize: "cover", backgroundPosition: "center" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
             <h2 className="font-display uppercase mb-6" style={{ fontSize: "clamp(1.8rem,3.5vw,46px)", lineHeight: 1.15 }}>

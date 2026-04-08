@@ -54,6 +54,7 @@ export default function AboutUs() {
                   </ul>
                   <Link
                     to="/resources/about-us"
+                    aria-label="Learn more about Fortified Technologies"
                     className="inline-flex items-center gap-2 font-sans font-semibold text-sm px-4 py-3 rounded transition-opacity hover:opacity-80"
                     style={{ backgroundColor: NAVY, color: "#ffffff", minWidth: "180px" }}
                   >
@@ -205,7 +206,7 @@ export default function AboutUs() {
         </div>
       </section>
 
-      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(/images/cta-bg.png)", backgroundSize: "cover", backgroundPosition: "center" }}>
+      <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(/images/cta-bg.webp)", backgroundSize: "cover", backgroundPosition: "center" }}>
         <div className="max-w-[1300px] mx-auto px-4 text-center">
           <FadeIn>
             <h2

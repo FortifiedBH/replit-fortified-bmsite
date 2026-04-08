@@ -330,10 +330,10 @@ function Footer() {
         </div>
 
         <div className="pt-6 flex flex-col md:flex-row justify-between items-center gap-3" style={{ borderTop: "1px solid rgba(255,255,255,0.10)" }}>
-          <p className="font-sans text-xs" style={{ color: "rgba(255,255,255,0.40)" }}>
+          <p className="font-sans text-xs" style={{ color: "rgba(255,255,255,0.72)" }}>
             2026 © Fortified Technologies. All rights reserved.
           </p>
-          <div className="flex items-center gap-5 font-sans text-xs" style={{ color: "rgba(255,255,255,0.50)" }}>
+          <div className="flex items-center gap-5 font-sans text-xs" style={{ color: "rgba(255,255,255,0.72)" }}>
             <Link to="/terms-conditions" className="hover:text-white transition-colors">Terms &amp; Conditions</Link>
             <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
           </div>
