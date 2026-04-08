@@ -18,13 +18,19 @@ localPort = 25290
 run = "pnpm --filter @workspace/fortified-tech run dev"
 
 [services.production]
-build = [ "pnpm", "--filter", "@workspace/fortified-tech", "run", "build" ]
-publicDir = "artifacts/fortified-tech/dist/public"
-serve = "static"
 
-[[services.production.rewrites]]
-from = "/*"
-to = "/index.html"
+[services.production.build]
+args = ["pnpm", "--filter", "@workspace/fortified-tech", "run", "build"]
+
+[services.production.build.env]
+NODE_ENV = "production"
+
+[services.production.run]
+args = ["node", "artifacts/fortified-tech/server.mjs"]
+
+[services.production.run.env]
+PORT = "25290"
+NODE_ENV = "production"
 
 [services.env]
 PORT = "25290"
