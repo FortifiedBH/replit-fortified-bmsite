@@ -4,6 +4,7 @@ import tailwindcss from "@tailwindcss/vite";
 import path from "path";
 import runtimeErrorOverlay from "@replit/vite-plugin-runtime-error-modal";
 import { compression } from "vite-plugin-compression2";
+import compressionMiddleware from "compression";
 
 const port = Number(process.env.PORT) || 3000;
 const basePath = process.env.BASE_PATH || "/";
@@ -11,6 +12,7 @@ const basePath = process.env.BASE_PATH || "/";
 const cacheHeadersPlugin = {
   name: "cache-control-headers",
   configurePreviewServer(server: { middlewares: { use: (fn: (req: { url?: string }, res: { setHeader: (k: string, v: string) => void }, next: () => void) => void) => void } }) {
+    server.middlewares.use(compressionMiddleware({ level: 6 }) as Parameters<typeof server.middlewares.use>[0]);
     server.middlewares.use((req, res, next) => {
       const url = req.url || "";
       if (url.startsWith("/assets/")) {
