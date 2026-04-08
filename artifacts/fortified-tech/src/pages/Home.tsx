@@ -390,7 +390,7 @@ export default function Home() {
               <FadeIn key={i} delay={i * 0.1}>
                 <div className="flex flex-col gap-4 px-8 first:pl-0 last:pr-0">
                   <Layers className="w-8 h-8" style={{ color: "#E0F479" }} />
-                  <h4 className="font-display uppercase tracking-wide text-sm font-bold" style={{ color: "#E0F479" }}>{box.title}</h4>
+                  <p className="font-display uppercase tracking-wide text-sm font-bold" style={{ color: "#E0F479" }}>{box.title}</p>
                   <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>{box.desc}</p>
                 </div>
               </FadeIn>

@@ -154,9 +154,9 @@ export default function ProactiveSecurity() {
                     borderLeft: `3px solid ${NAVY}`,
                   }}
                 >
-                  <h4 className="font-sans font-semibold mb-3" style={{ color: NAVY, fontSize: "15px" }}>
+                  <p className="font-sans font-semibold mb-3" style={{ color: NAVY, fontSize: "15px" }}>
                     {item.title}
-                  </h4>
+                  </p>
                   <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.62)", lineHeight: 1.7 }}>
                     {item.text}
                   </p>

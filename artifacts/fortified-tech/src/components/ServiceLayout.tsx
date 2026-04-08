@@ -93,12 +93,12 @@ export function ServiceLayout({
                     >
                       <Check className="w-4 h-4" style={{ color: NAVY }} />
                     </div>
-                    <h4
+                    <p
                       className="font-display uppercase text-sm mb-2"
                       style={{ color: NAVY, fontWeight: 700 }}
                     >
                       {b.title}
-                    </h4>
+                    </p>
                     <p className="font-sans text-xs leading-relaxed" style={{ color: "rgba(0,0,0,0.60)" }}>
                       {b.text}
                     </p>
@@ -148,12 +148,12 @@ export function ServiceLayout({
                   >
                     {i + 1}
                   </div>
-                  <h4
+                  <p
                     className="font-display uppercase text-sm mb-3"
                     style={{ color: NAVY, fontWeight: 700 }}
                   >
                     {s.title}
-                  </h4>
+                  </p>
                   <p className="font-sans text-xs leading-relaxed flex-1" style={{ color: "rgba(0,0,0,0.60)" }}>
                     {s.text}
                   </p>

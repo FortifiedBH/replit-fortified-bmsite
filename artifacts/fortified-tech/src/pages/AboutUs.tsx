@@ -196,7 +196,7 @@ export default function AboutUs() {
                     style={{ height: "180px" }}
                   />
                   <div className="p-6">
-                    <h4 className="font-sans font-bold text-sm mb-2" style={{ color: NAVY }}>{v.title}</h4>
+                    <p className="font-sans font-bold text-sm mb-2" style={{ color: NAVY }}>{v.title}</p>
                     <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.60)" }}>{v.text}</p>
                   </div>
                 </div>

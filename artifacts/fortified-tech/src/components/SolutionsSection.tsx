@@ -114,9 +114,9 @@ export function SolutionsSection({
                         </div>
                       )}
                       <div className={`flex flex-col flex-1 ${s.image ? "p-6" : ""}`}>
-                        <h4 className="font-display text-sm mb-3" style={{ color: NAVY, fontWeight: 700 }}>
+                        <p className="font-display text-sm mb-3" style={{ color: NAVY, fontWeight: 700 }}>
                           {s.title}
-                        </h4>
+                        </p>
                         <p className="font-sans text-sm leading-relaxed mb-5" style={{ color: "rgba(0,0,0,0.65)", lineHeight: 1.7 }}>
                           {s.text}
                         </p>
@@ -148,9 +148,9 @@ export function SolutionsSection({
                       borderRadius: "6px",
                     }}
                   >
-                    <h4 className="font-display uppercase font-bold text-sm mb-2" style={{ color: NAVY }}>
+                    <p className="font-display uppercase font-bold text-sm mb-2" style={{ color: NAVY }}>
                       {s.title}
-                    </h4>
+                    </p>
                     <p className="font-sans text-xs leading-relaxed flex-1" style={{ color: "rgba(0,0,0,0.62)" }}>
                       {s.text}
                     </p>
