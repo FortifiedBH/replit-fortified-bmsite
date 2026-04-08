@@ -128,7 +128,7 @@ export default function UseCases() {
                     className="inline-flex items-center gap-2 font-sans font-semibold text-sm px-4 py-3 rounded transition-opacity hover:opacity-80"
                     style={{ backgroundColor: NAVY, color: "#ffffff", minWidth: "180px" }}
                   >
-                    Learn More →
+                    About Fortified Technologies →
                   </Link>
                 </div>
               </div>

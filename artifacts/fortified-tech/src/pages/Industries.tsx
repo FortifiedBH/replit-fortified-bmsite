@@ -117,10 +117,11 @@ export default function Industries() {
                     </p>
                     <Link
                       to={`/industries#${ind.slug}`}
+                      aria-label={`Explore ${ind.name} solutions`}
                       className="inline-flex items-center gap-2 self-start font-sans font-semibold text-sm px-5 py-2.5 transition-opacity hover:opacity-80"
                       style={{ background: VOLT, color: NAVY, borderRadius: "4px" }}
                     >
-                      Learn More <ArrowRight className="w-4 h-4" />
+                      Explore Solutions <ArrowRight className="w-4 h-4" />
                     </Link>
                   </div>
                 </div>

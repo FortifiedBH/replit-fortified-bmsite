@@ -128,7 +128,7 @@ export default function SecurityAssessment() {
         heading="What You Receive From a CPTED Assessment"
         description="Our Security Assessment Services provide a clear path to safer, smarter spaces. Each assessment delivers actionable recommendations designed to reduce risk, improve compliance, and strengthen long-term security outcomes."
         solutions={SOLUTIONS}
-        primaryCta={{ label: "Learn More", href: "/contact-us" }}
+        primaryCta={{ label: "Contact Us", href: "/contact-us" }}
         secondaryCta={{ label: "Connect Us Now", href: "/contact-us" }}
       />
 

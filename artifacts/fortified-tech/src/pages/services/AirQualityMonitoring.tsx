@@ -143,7 +143,7 @@ export default function AirQualityMonitoring() {
                 className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
                 style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
               >
-                Learn More <ArrowRight className="w-4 h-4" />
+                Contact Us <ArrowRight className="w-4 h-4" />
               </Link>
             </FadeIn>
           </div>

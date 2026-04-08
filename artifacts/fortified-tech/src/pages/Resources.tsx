@@ -15,7 +15,7 @@ const resources = [
     icon: Users,
     title: "Insights About Us",
     desc: "Learn the story behind Fortified Technologies and our commitment to innovation.",
-    cta: "Learn More",
+    cta: "About Us",
     to: "/resources/about-us",
   },
   {

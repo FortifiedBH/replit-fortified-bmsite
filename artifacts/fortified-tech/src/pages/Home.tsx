@@ -162,7 +162,7 @@ export default function Home() {
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { title: "Tailored Solutions for Complex Challenges", body: "Access 7+ integrated systems; from surveillance to air quality, all working together for you.",  cta: "Learn More",  to: "/resources/about-us",         img: "/images/engineers-working.webp" },
+              { title: "Tailored Solutions for Complex Challenges", body: "Access 7+ integrated systems; from surveillance to air quality, all working together for you.",  cta: "About Us",  to: "/resources/about-us",         img: "/images/engineers-working.webp" },
               { title: "Simplified Management Platforms",           body: "Manage everything easily; through a single, intuitive platform.",                                   cta: "Explore Now", to: "/services/proactive-security", img: IMG.retail },
               { title: "Unmatched Customer Support",                body: "Receive dedicated support with expert guidance focused on your success.",                            cta: "Contact Us",  to: "/contact-us",                 img: "/images/sydney-office.webp" },
             ].map((card, i) => (
@@ -283,7 +283,7 @@ export default function Home() {
                       className="flex items-center justify-between px-4 py-2 font-sans text-sm transition-opacity hover:opacity-80"
                       style={{ background: "rgb(0,31,62)", color: "#ffffff", borderRadius: "2px" }}
                     >
-                      <span>Learn More</span>
+                      <span>About Fortified Technologies</span>
                       <ArrowRight className="w-4 h-4" />
                     </Link>
                   </div>
@@ -467,7 +467,7 @@ export default function Home() {
                     className="group/ind flex items-center justify-between px-4 py-2.5 font-sans text-sm font-medium transition-colors duration-200 hover:bg-[#E0F479] hover:border-[#001F3E]"
                     style={{ background: "rgb(0,31,62)", color: "#ffffff", borderRadius: "4px" }}
                   >
-                    <span>Learn More</span>
+                    <span>Explore Industries We Serve</span>
                     <span>&rarr;</span>
                   </Link>
                 </div>
