@@ -72,6 +72,7 @@ const stories = [
 export default function UseCases() {
   useSEO({
     title: "Real-World Applications | Fortified Technologies",
+    canonical: "https://fortified-tech.com/use-cases",
     description: "See how Fortified Technologies delivers measurable security, connectivity, and smart technology outcomes for businesses across industries.",
   });
 

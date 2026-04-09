@@ -100,6 +100,7 @@ export default function Home() {
   useSEO({
     title: "Fortified Technologies | Integrated Security & Connectivity Solutions",
     description: "Bridging advanced technology with your real-world needs. Security as a Platform, access control, intercom, live video alarm, connectivity and more — across Canada.",
+    canonical: "https://fortified-tech.com/",
     ogImage: IMG.hero,
     ogImageWidth: 1024,
     ogImageHeight: 768,

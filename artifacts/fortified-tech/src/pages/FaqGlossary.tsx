@@ -5,6 +5,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
+import { useJsonLd } from "@/hooks/useJsonLd";
 
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
@@ -67,8 +68,22 @@ const glossary = [
 
 export default function FaqGlossary() {
   useSEO({
-    title: "FAQ & Glossary | Fortified Technologies",
+    title: "Security Systems FAQ & Glossary | Fortified Technologies",
     description: "Answers to common questions about security systems, connectivity, and smart building technology. Explore our glossary of industry terms.",
+    canonical: "https://fortified-tech.com/resources/faq-glossary",
+  });
+
+  useJsonLd({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": faqs.map(({ q, a }) => ({
+      "@type": "Question",
+      "name": q,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": a,
+      },
+    })),
   });
 
   return (

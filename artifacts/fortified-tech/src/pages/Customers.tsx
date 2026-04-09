@@ -72,6 +72,7 @@ export default function Customers() {
   useSEO({
     title: "Our Customers | Fortified Technologies",
     description: "Discover how Fortified Technologies has helped businesses across multiple industries with smart security, connectivity, and building technology solutions.",
+    canonical: "https://fortified-tech.com/customers",
   });
 
   const featured = testimonials[activeIdx];

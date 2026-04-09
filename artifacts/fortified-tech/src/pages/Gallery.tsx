@@ -51,6 +51,7 @@ const galleryImages = [
 export default function Gallery() {
   useSEO({
     title: "Project Gallery | Fortified Technologies",
+    canonical: "https://fortified-tech.com/gallery",
     description: "Browse our gallery of completed security, connectivity, and smart building technology installations across a range of industries.",
     noindex: false,
   });

@@ -65,11 +65,16 @@ const testimonials = [
 ];
 
 export function CategoryLayout({ activeCategory }: { activeCategory: string }) {
+  const canonicalPath = activeCategory === "All"
+    ? "https://fortified-tech.com/blog"
+    : `https://fortified-tech.com/category/${activeCategory.toLowerCase()}`;
+
   useSEO({
     title: activeCategory === "All"
       ? "Articles & Insights | Fortified Technologies"
       : `${activeCategory} Insights | Fortified Technologies`,
     description: "Expert tips, industry news, and practical advice on enhancing security and connectivity for your business.",
+    canonical: canonicalPath,
   });
 
   const filtered = activeCategory === "All" ? allPosts : allPosts.filter(p => p.cat === activeCategory);

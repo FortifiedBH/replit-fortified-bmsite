@@ -59,6 +59,7 @@ export default function Contact() {
   useSEO({
     title: "Contact Us | Fortified Technologies",
     description: "Get in touch with the Fortified Technologies team. Request a quote for security, access control, connectivity, and more across Canada.",
+    canonical: "https://fortified-tech.com/contact-us",
   });
   const navigate = useNavigate();
   const { mutate, isPending } = useContact();

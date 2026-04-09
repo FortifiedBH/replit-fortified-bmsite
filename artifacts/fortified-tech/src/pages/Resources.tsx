@@ -38,6 +38,7 @@ export default function Resources() {
   useSEO({
     title: "Resources | Fortified Technologies",
     description: "Access guides, FAQs, and expert resources on security, connectivity, and smart building technology from Fortified Technologies.",
+    canonical: "https://fortified-tech.com/resources",
   });
 
   return (

@@ -16,6 +16,7 @@ export default function AboutUs() {
   useSEO({
     title: "About Us | Fortified Technologies",
     description: "Fortified Technologies is a leading provider of smart security, connectivity, and building technology solutions. Learn about our mission, values, and expert team.",
+    canonical: "https://fortified-tech.com/resources/about-us",
   });
 
   return (

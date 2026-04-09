@@ -69,6 +69,7 @@ export default function Services() {
   useSEO({
     title: "Services | Fortified Technologies",
     description: "Explore Fortified Technologies' full range of security and connectivity services — from proactive security and access control to cabling and air quality monitoring.",
+    canonical: "https://fortified-tech.com/services",
   });
 
   return (

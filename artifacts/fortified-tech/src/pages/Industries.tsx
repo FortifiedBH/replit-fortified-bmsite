@@ -51,6 +51,7 @@ export default function Industries() {
   useSEO({
     title: "Industries We Serve | Fortified Technologies",
     description: "Fortified Technologies delivers expert security and connectivity solutions across corporate offices, healthcare, education, retail, and nonprofits.",
+    canonical: "https://fortified-tech.com/industries",
   });
 
   return (

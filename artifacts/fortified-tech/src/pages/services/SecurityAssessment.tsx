@@ -40,8 +40,9 @@ const SOLUTIONS = [
 
 export default function SecurityAssessment() {
   useSEO({
-    title: "Security Assessment – CPTED | Fortified Technologies",
+    title: "Security Assessment (CPTED) Calgary | Fortified Technologies",
     description: "Proactive security audits identifying design strategies to prevent crime and enhance safety.",
+    canonical: "https://fortified-tech.com/services/security-assessment-cpted",
     ogImage: HERO,
   });
 

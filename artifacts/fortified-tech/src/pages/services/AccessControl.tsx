@@ -100,7 +100,8 @@ const BEYOND = [
 
 export default function AccessControl() {
   useSEO({
-    title: "Access Control | Fortified Technologies",
+    title: "Access Control Systems Calgary | Fortified Technologies",
+    canonical: "https://fortified-tech.com/services/access-control",
     description:
       "Secure and granularly manage door, gate, and muster point access. Flexible user management from anywhere within seconds.",
     ogImage: "/images/access-control.webp",

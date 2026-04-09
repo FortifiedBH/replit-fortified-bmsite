@@ -31,8 +31,9 @@ const SOLUTIONS = [
 
 export default function IntercomSystems() {
   useSEO({
-    title: "Intercom Systems | Fortified Technologies",
+    title: "Commercial Intercom Systems Calgary | Fortified Technologies",
     description: "State of the art communication and remote door control for doors, gates, and garage doors.",
+    canonical: "https://fortified-tech.com/services/intercom-systems",
     ogImage: HERO,
   });
 

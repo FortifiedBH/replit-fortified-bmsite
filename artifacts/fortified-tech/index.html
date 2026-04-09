@@ -3,18 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5" />
-    <title>Fortified Technologies</title>
-    <meta name="description" content="Bridging advanced technology with your real-world needs. Integrated security, access control, intercom, and connectivity solutions for businesses across Canada." />
-    <meta property="og:title" content="Fortified Technologies" />
-    <meta property="og:description" content="Bridging advanced technology with your real-world needs." />
-    <meta property="og:image" content="/opengraph.jpg" />
+    <title>Fortified Technologies | Integrated Security &amp; Connectivity Solutions Calgary</title>
+    <meta name="description" content="Bridging advanced technology with your real-world needs. Integrated security, access control, intercom, and connectivity solutions for businesses across Calgary, Alberta and Canada." />
+    <meta name="theme-color" content="#001F3E" />
+    <meta property="og:title" content="Fortified Technologies | Integrated Security &amp; Connectivity Solutions" />
+    <meta property="og:description" content="Bridging advanced technology with your real-world needs. Security as a Platform, access control, intercom, live video alarm, connectivity and more — across Canada." />
+    <meta property="og:image" content="https://fortified-tech.com/opengraph.jpg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://fortified-tech.com/" />
     <meta property="og:site_name" content="Fortified Technologies" />
+    <meta property="og:locale" content="en_CA" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Fortified Technologies" />
-    <meta name="twitter:description" content="Bridging advanced technology with your real-world needs." />
-    <meta name="twitter:image" content="/opengraph.jpg" />
+    <meta name="twitter:title" content="Fortified Technologies | Security &amp; Connectivity Solutions" />
+    <meta name="twitter:description" content="Bridging advanced technology with your real-world needs. Security as a Platform, access control, intercom, live video alarm, connectivity and more — across Canada." />
+    <meta name="twitter:image" content="https://fortified-tech.com/opengraph.jpg" />
     <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://fortified-tech.com/" />
     <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" type="image/x-icon" />
     <link rel="icon" type="image/png" href="/favicon.png" sizes="192x192" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -25,23 +31,72 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Fortified Technologies",
-      "url": "https://fortified-tech.com"
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Fortified Technologies",
-      "url": "https://fortified-tech.com",
-      "telephone": "+18448524299",
-      "email": "info@fortified-tech.com",
-      "areaServed": "Canada",
-      "sameAs": [
-        "https://www.youtube.com/@fortifiedtechnologies",
-        "https://www.linkedin.com/company/fortified-technologies/"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://fortified-tech.com/#website",
+          "name": "Fortified Technologies",
+          "url": "https://fortified-tech.com",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://fortified-tech.com/?s={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": ["Organization", "LocalBusiness", "ProfessionalService"],
+          "@id": "https://fortified-tech.com/#organization",
+          "name": "Fortified Technologies",
+          "url": "https://fortified-tech.com",
+          "logo": "https://fortified-tech.com/images/logo-navy.png",
+          "description": "Calgary-based security technology integration company specializing in access control, video surveillance, intercom systems, live video alarm, and connectivity solutions across Canada.",
+          "telephone": "+18448524299",
+          "email": "info@fortified-tech.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Calgary",
+            "addressRegion": "AB",
+            "addressCountry": "CA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "51.0447",
+            "longitude": "-114.0719"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Calgary"
+            },
+            {
+              "@type": "State",
+              "name": "Alberta"
+            },
+            {
+              "@type": "Country",
+              "name": "Canada"
+            }
+          ],
+          "sameAs": [
+            "https://www.youtube.com/@fortifiedtechnologies",
+            "https://www.linkedin.com/company/fortified-technologies/"
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Security & Connectivity Services",
+            "itemListElement": [
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Security as a Platform (SaaP)" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Access Control" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Intercom Systems" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Live Video Alarm" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Connectivity Solutions" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Structured Cabling Services" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Security Assessment (CPTED)" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Air Quality Monitoring" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Guest & Workplace Management" } }
+            ]
+          }
+        }
       ]
     }
     </script>

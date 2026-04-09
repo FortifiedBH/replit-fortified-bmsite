@@ -21,8 +21,9 @@ const FEATURES = [
 
 export default function GuestManagement() {
   useSEO({
-    title: "Workplace: Guest & Mailroom Management | Fortified Technologies",
+    title: "Guest & Visitor Management Calgary | Fortified Technologies",
     description: "Intelligent workplace experiences, designed for security and efficiency.",
+    canonical: "https://fortified-tech.com/services/guest-management-workplace-solutions",
     ogImage: HERO,
   });
 

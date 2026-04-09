@@ -2,13 +2,16 @@ import { ReactNode } from "react";
 import { Layout } from "@/components/Layout";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FadeIn } from "@/components/AnimatedSection";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { Calendar, User, Tag, ArrowRight } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
+import { useJsonLd } from "@/hooks/useJsonLd";
 
 const NAVY = "rgb(0,31,62)";
 const VOLT = "#E0F479";
 const STEEL = "rgb(244,245,241)";
+
+const BASE_URL = "https://fortified-tech.com";
 
 interface BlogPostLayoutProps {
   title: string;
@@ -22,9 +25,44 @@ interface BlogPostLayoutProps {
 }
 
 export function BlogPostLayout({ title, category, date, author, imageUrl, imageText, metaDescription, children }: BlogPostLayoutProps) {
+  const { pathname } = useLocation();
+  const canonical = `${BASE_URL}${pathname}`;
+
   useSEO({
     title: `${title} | Fortified Technologies`,
     description: metaDescription,
+    canonical,
+  });
+
+  useJsonLd({
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": title,
+    "description": metaDescription,
+    "url": canonical,
+    "datePublished": date,
+    "author": {
+      "@type": "Organization",
+      "name": author,
+      "url": BASE_URL,
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Fortified Technologies",
+      "url": BASE_URL,
+      "logo": {
+        "@type": "ImageObject",
+        "url": `${BASE_URL}/images/logo-navy.png`,
+      },
+    },
+    ...(imageUrl ? { "image": `${BASE_URL}${imageUrl}` } : {}),
+    "articleSection": category,
+    "inLanguage": "en-CA",
+    "isPartOf": {
+      "@type": "Blog",
+      "name": "Fortified Technologies Blog",
+      "url": `${BASE_URL}/blog`,
+    },
   });
 
   return (

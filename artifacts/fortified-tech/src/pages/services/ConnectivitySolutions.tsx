@@ -52,8 +52,9 @@ const SOLUTIONS = [
 
 export default function ConnectivitySolutions() {
   useSEO({
-    title: "Connectivity Solutions | Fortified Technologies",
+    title: "Connectivity Solutions Calgary | Fortified Technologies",
     description: "Stay connected with LTE and Wireless network solutions.",
+    canonical: "https://fortified-tech.com/services/connectivity-solutions",
     ogImage: HERO,
   });
 

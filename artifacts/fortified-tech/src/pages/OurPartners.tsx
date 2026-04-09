@@ -76,6 +76,7 @@ export default function OurPartners() {
   useSEO({
     title: "Our Partners | Fortified Technologies",
     description: "Fortified Technologies partners with industry-leading technology vendors to deliver best-in-class security and connectivity solutions.",
+    canonical: "https://fortified-tech.com/our-partners",
   });
 
   return (
