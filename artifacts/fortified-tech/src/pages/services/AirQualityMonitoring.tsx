@@ -295,18 +295,20 @@ export default function AirQualityMonitoring() {
                       </li>
                     ))}
                   </ul>
-                  <div className="mt-8 pt-6" style={{ borderTop: "1px solid rgba(0,0,0,0.08)" }}>
-                    <p className="font-sans text-sm mb-4" style={{ color: "rgba(0,0,0,0.65)", lineHeight: 1.75 }}>
-                      At Fortified Technologies, we work with businesses to design, install, and optimize air quality monitoring systems — ensuring healthier indoor environments and proactive hazard detection.
-                    </p>
-                    <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-2.5 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}>
-                      Build A Quote <ArrowRight className="w-4 h-4" />
-                    </Link>
-                  </div>
                 </div>
               </div>
             </FadeIn>
           </div>
+          <FadeIn className="mt-10">
+            <div className="p-8 rounded-lg" style={{ background: "#ffffff", border: "1px solid rgba(0,0,0,0.07)" }}>
+              <p className="font-sans mb-6" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
+                At Fortified Technologies, we work with businesses to design, install, and optimize air quality monitoring systems — ensuring healthier indoor environments and proactive hazard detection.
+              </p>
+              <Link to="/contact-us" className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80" style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}>
+                Build A Quote <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+          </FadeIn>
         </div>
       </section>
 
