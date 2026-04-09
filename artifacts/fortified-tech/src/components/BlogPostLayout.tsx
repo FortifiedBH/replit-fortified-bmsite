@@ -140,7 +140,7 @@ export function BlogPostLayout({ title, category, date, author, imageUrl, imageT
             </blockquote>
 
             {/* Body */}
-            <div className="prose prose-lg prose-headings:font-display prose-headings:uppercase prose-headings:tracking-wide max-w-none font-sans" style={{ color: "rgba(0,0,0,0.70)" }}>
+            <div className="blog-content">
               {children}
             </div>
           </FadeIn>
