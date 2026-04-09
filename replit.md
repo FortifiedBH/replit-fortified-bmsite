@@ -100,7 +100,7 @@ React + Vite corporate marketing website for Fortified Technologies. Dark navy (
 - **Routing**: react-router-dom with `import.meta.env.BASE_URL` as basename
 - **Key routes**: `/`, `/contact-us`, `/thank-you`, `/blog`, `/services/*`, `/resources/*`, `/category/*`
 - **Blog post routes**: `/the-future-of-cloud-based-security-systems`, `/network-integration-strategies-for-distributed-organizations`, `/smart-technology-solutions-for-modern-businesses`
-- **Shared components**: Layout (sticky header with mega-menu + footer), NewsletterBar, Breadcrumbs, AnimatedSection
+- **Shared components**: Layout (sticky header with mega-menu + footer), NewsletterBar, Breadcrumbs, AnimatedSection, KeyTakeaways (navy section with 5 icon-cards, placed after PageHeader on all 9 service pages)
 - **Forms**: Contact form POSTs to `/api/contact`, Newsletter subscribes to `/api/newsletter`
 - **Dependencies**: @tanstack/react-query, react-router-dom, framer-motion, react-hook-form, @hookform/resolvers, tailwind-merge, clsx, lucide-react, @radix-ui/* components
 

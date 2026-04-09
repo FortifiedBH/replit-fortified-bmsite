@@ -2,6 +2,7 @@ import { Layout } from "@/components/Layout";
 import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { SolutionsSection } from "@/components/SolutionsSection";
+import { KeyTakeaways } from "@/components/KeyTakeaways";
 import { Link } from "react-router-dom";
 import { Check, ArrowRight, Layers, MonitorSmartphone, Zap, Building2, Wrench } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
@@ -103,59 +104,11 @@ export default function ProactiveSecurity() {
         breadcrumbs={[{ label: "Services", href: "/services" }, { label: "Proactive Security" }]}
       />
 
-      {/* Key Takeaways */}
-      <section className="py-20" style={{ background: NAVY }}>
-        <div className="max-w-[1300px] mx-auto px-4">
-          <FadeIn>
-            <div className="flex flex-col lg:flex-row lg:items-end gap-4 mb-12">
-              <div className="flex-1">
-                <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(224,244,121,0.70)" }}>
-                  Key Takeaways
-                </p>
-                <h2 className="font-display uppercase" style={{ color: "#ffffff", fontSize: "clamp(1.8rem,3vw,44px)", lineHeight: 1.05 }}>
-                  5 Things to Know<br />About SaaP
-                </h2>
-              </div>
-              <p className="font-sans lg:max-w-sm" style={{ color: "rgba(255,255,255,0.60)", fontSize: "15px", lineHeight: 1.75 }}>
-                Security as a Platform is the most efficient way to protect, manage, and scale your physical security — here's what sets it apart.
-              </p>
-            </div>
-          </FadeIn>
-
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {KEY_TAKEAWAYS.map((item, i) => {
-              const Icon = item.icon;
-              return (
-                <FadeIn key={i} delay={i * 0.07}>
-                  <div
-                    className="p-7 h-full flex flex-col gap-4"
-                    style={{
-                      background: "rgba(255,255,255,0.06)",
-                      borderRadius: "8px",
-                      border: "1px solid rgba(255,255,255,0.10)",
-                    }}
-                  >
-                    <div
-                      className="w-10 h-10 flex items-center justify-center flex-shrink-0"
-                      style={{ background: VOLT, borderRadius: "6px" }}
-                    >
-                      <Icon className="w-5 h-5" style={{ color: NAVY }} aria-hidden="true" />
-                    </div>
-                    <div>
-                      <p className="font-sans font-semibold mb-2" style={{ color: "#ffffff", fontSize: "15px" }}>
-                        {item.title}
-                      </p>
-                      <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.60)", lineHeight: 1.75 }}>
-                        {item.text}
-                      </p>
-                    </div>
-                  </div>
-                </FadeIn>
-              );
-            })}
-          </div>
-        </div>
-      </section>
+      <KeyTakeaways
+        heading={<>5 Things to Know<br />About SaaP</>}
+        intro="Security as a Platform is the most efficient way to protect, manage, and scale your physical security — here's what sets it apart."
+        items={KEY_TAKEAWAYS}
+      />
 
       {/* What We Do */}
       <section className="py-20" style={{ background: "#ffffff" }}>

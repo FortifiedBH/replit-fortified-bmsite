@@ -3,8 +3,37 @@ import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { SolutionsSection } from "@/components/SolutionsSection";
 import { Link } from "react-router-dom";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check, ShieldCheck, Cpu, Layers, MonitorSmartphone, RefreshCw } from "lucide-react";
+import { KeyTakeaways } from "@/components/KeyTakeaways";
 import { useSEO } from "@/hooks/useSEO";
+
+const KEY_TAKEAWAYS = [
+  {
+    icon: ShieldCheck,
+    title: "Professional 24/7 Monitoring",
+    text: "Trained agents verify alarms through live video in real time, coordinate emergency responses, and contact authorities when necessary.",
+  },
+  {
+    icon: Cpu,
+    title: "AI Cuts False Alarms",
+    text: "Intelligent video triggers confirm threats with visual evidence before dispatch, dramatically reducing costly false alarm incidents.",
+  },
+  {
+    icon: Layers,
+    title: "One Unified Security Ecosystem",
+    text: "Alarms work hand-in-hand with cameras and access control, so every system responds together as one coordinated platform.",
+  },
+  {
+    icon: MonitorSmartphone,
+    title: "Manage From Anywhere",
+    text: "Arm, disarm, and review alarm events remotely — with custom SMS, email, and mobile app notifications — from any device.",
+  },
+  {
+    icon: RefreshCw,
+    title: "Automatic Updates, Always Protected",
+    text: "Continuous software enhancements are pushed automatically, keeping your alarm system current without any manual intervention.",
+  },
+];
 
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
@@ -45,6 +74,12 @@ export default function LiveVideoAlarm() {
         title="Live Video Alarm"
         subtitle="Pair AI triggers such as line crossing and loitering with an immediate live agent response and loud speaker talk down to stop threats before and incident can occur."
         breadcrumbs={[{ label: "Services", href: "/services" }, { label: "Live Video Alarm" }]}
+      />
+
+      <KeyTakeaways
+        heading={<>5 Things to Know<br />About Live Video Alarm</>}
+        intro="Live video alarm monitoring combines AI intelligence with human expertise — here's what makes it far more effective than traditional systems."
+        items={KEY_TAKEAWAYS}
       />
 
       {/* ── What We Do ───────────────────────────────────────────── */}

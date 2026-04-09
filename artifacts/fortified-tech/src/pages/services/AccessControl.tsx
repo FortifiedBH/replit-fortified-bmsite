@@ -3,8 +3,37 @@ import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { SolutionsSection } from "@/components/SolutionsSection";
 import { Link } from "react-router-dom";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check, KeyRound, Camera, Eye, Building2, Wrench } from "lucide-react";
+import { KeyTakeaways } from "@/components/KeyTakeaways";
 import { useSEO } from "@/hooks/useSEO";
+
+const KEY_TAKEAWAYS = [
+  {
+    icon: KeyRound,
+    title: "Granular Control Over Every Door",
+    text: "Define exactly who can access what, when, and from where — with role-based permissions, time schedules, and instant credential management.",
+  },
+  {
+    icon: Camera,
+    title: "Linked to Your Video System",
+    text: "Access events connect directly to camera footage, giving you a clear visual record of every entry and exit across your facility.",
+  },
+  {
+    icon: Eye,
+    title: "AI-Powered Security Insights",
+    text: "Automatically detect tailgating, unauthorized access attempts, and occupancy trends using built-in computer vision analytics.",
+  },
+  {
+    icon: Building2,
+    title: "Scales Across All Your Sites",
+    text: "Manage thousands of doors and credentials across one or hundreds of locations from a single, unified cloud dashboard.",
+  },
+  {
+    icon: Wrench,
+    title: "Expert Setup by Fortified",
+    text: "We design, configure, and support your access control system end-to-end — from initial consultation to ongoing optimization.",
+  },
+];
 
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
@@ -113,6 +142,12 @@ export default function AccessControl() {
         title="Access Control"
         subtitle="Secure and granularly manage door, gate, and muster point access. Flexible user management from anywhere within seconds."
         breadcrumbs={[{ label: "Services" }, { label: "Access Control" }]}
+      />
+
+      <KeyTakeaways
+        heading={<>5 Things to Know<br />About Access Control</>}
+        intro="Access control has become the backbone of modern physical security — here's what makes it so effective when done right."
+        items={KEY_TAKEAWAYS}
       />
 
       <section className="py-0" style={{ background: "#ffffff" }}>

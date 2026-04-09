@@ -4,8 +4,37 @@ import { ServiceIntroSection } from "@/components/ServiceIntroSection";
 import { SolutionsSection } from "@/components/SolutionsSection";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ClipboardList, ShieldCheck, MapPin, Users, FileText } from "lucide-react";
+import { KeyTakeaways } from "@/components/KeyTakeaways";
 import { useSEO } from "@/hooks/useSEO";
+
+const KEY_TAKEAWAYS = [
+  {
+    icon: ClipboardList,
+    title: "Assess Before You Invest",
+    text: "Identify physical vulnerabilities in your environment before committing budget to any specific security technology or solution.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "CPTED-Certified Methodology",
+    text: "Our assessments apply Crime Prevention Through Environmental Design — the internationally recognized standard for proactive security.",
+  },
+  {
+    icon: MapPin,
+    title: "Every Inch of Your Site Covered",
+    text: "From lighting and landscaping to entry points, sightlines, and camera placement — every physical element is thoroughly evaluated.",
+  },
+  {
+    icon: Users,
+    title: "Built for Collaboration",
+    text: "We work directly with architects, property managers, and business owners to integrate recommendations seamlessly into your design plans.",
+  },
+  {
+    icon: FileText,
+    title: "Clear, Actionable Reports",
+    text: "Every assessment delivers a written report with prioritized, specific recommendations your team can act on immediately.",
+  },
+];
 
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
@@ -53,6 +82,12 @@ export default function SecurityAssessment() {
         subtitle="Proactive security audits identifying design strategies to prevent crime and enhance safety."
         breadcrumbs={[{ label: "Services", href: "/services" }, { label: "Security Assessment (CPTED)" }]}
         heroImage={HERO}
+      />
+
+      <KeyTakeaways
+        heading={<>5 Things to Know<br />About Security Assessment</>}
+        intro="The most effective security strategy begins before any technology is installed — here's how a CPTED assessment sets the right foundation."
+        items={KEY_TAKEAWAYS}
       />
 
       <ServiceIntroSection

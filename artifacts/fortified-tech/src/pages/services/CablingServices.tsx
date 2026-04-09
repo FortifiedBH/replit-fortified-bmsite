@@ -4,8 +4,37 @@ import { ServiceIntroSection } from "@/components/ServiceIntroSection";
 import { SolutionsSection } from "@/components/SolutionsSection";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Network, ShieldCheck, TrendingUp, CheckCircle, Wrench } from "lucide-react";
+import { KeyTakeaways } from "@/components/KeyTakeaways";
 import { useSEO } from "@/hooks/useSEO";
+
+const KEY_TAKEAWAYS = [
+  {
+    icon: Network,
+    title: "The Foundation of Every System",
+    text: "Every camera, access point, sensor, and reader depends on reliable structured cabling beneath it to perform at its best.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Built to Last",
+    text: "Premium-grade materials and expert installation minimize downtime, connection failures, and the expense of future re-runs.",
+  },
+  {
+    icon: TrendingUp,
+    title: "Future-Proof by Design",
+    text: "Cabling infrastructure is planned from day one with future bandwidth demands and technology upgrades firmly in mind.",
+  },
+  {
+    icon: CheckCircle,
+    title: "Clean, Code-Compliant Work",
+    text: "Every installation meets industry standards — with tidy cable management, professional labelling, and documentation you can rely on.",
+  },
+  {
+    icon: Wrench,
+    title: "Full-Scope Project Management",
+    text: "From planning and trenching to termination and certification testing, Fortified handles the entire cabling project.",
+  },
+];
 
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
@@ -54,6 +83,12 @@ export default function CablingServices() {
         subtitle="Professional structured low-voltage and fiber cabling."
         breadcrumbs={[{ label: "Services", href: "/services" }, { label: "Cabling Services" }]}
         heroImage={HERO}
+      />
+
+      <KeyTakeaways
+        heading={<>5 Things to Know<br />About Cabling Services</>}
+        intro="Structured cabling is the invisible backbone every modern system relies on — here's what separates a job done right from one done over."
+        items={KEY_TAKEAWAYS}
       />
 
       <ServiceIntroSection

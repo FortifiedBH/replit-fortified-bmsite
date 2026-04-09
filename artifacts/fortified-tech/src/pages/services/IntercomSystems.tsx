@@ -4,8 +4,37 @@ import { ServiceIntroSection } from "@/components/ServiceIntroSection";
 import { SolutionsSection } from "@/components/SolutionsSection";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check, PhoneCall, Video, Volume2, KeyRound, Building2 } from "lucide-react";
+import { KeyTakeaways } from "@/components/KeyTakeaways";
 import { useSEO } from "@/hooks/useSEO";
+
+const KEY_TAKEAWAYS = [
+  {
+    icon: PhoneCall,
+    title: "Answer From Any Device",
+    text: "Respond to entry calls from a desk station, mobile app, web browser, or existing phone system — wherever your team is located.",
+  },
+  {
+    icon: Video,
+    title: "See Every Visitor in HD",
+    text: "High-definition video and crystal-clear two-way audio ensure you can make secure, informed entry decisions every time.",
+  },
+  {
+    icon: Volume2,
+    title: "Speak Without Being Prompted",
+    text: "Use the talkdown feature to address visitors or deter unwanted behaviour proactively — no button press from them required.",
+  },
+  {
+    icon: KeyRound,
+    title: "Access Control Built Right In",
+    text: "Grant or revoke credentials instantly from the same system — no separate access control platform needed.",
+  },
+  {
+    icon: Building2,
+    title: "Manage All Locations in One Place",
+    text: "Deploy and administer intercom systems across a single building or an entire portfolio from one centralized cloud dashboard.",
+  },
+];
 
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
@@ -44,6 +73,12 @@ export default function IntercomSystems() {
         subtitle="State of the art communication and remote door control for doors, gates, and garage doors."
         breadcrumbs={[{ label: "Services", href: "/services" }, { label: "Intercom Systems" }]}
         heroImage={HERO}
+      />
+
+      <KeyTakeaways
+        heading={<>5 Things to Know<br />About Intercom Systems</>}
+        intro="Modern intercom goes well beyond a doorbell — here's what makes cloud-managed entry communication the smarter choice."
+        items={KEY_TAKEAWAYS}
       />
 
       <ServiceIntroSection

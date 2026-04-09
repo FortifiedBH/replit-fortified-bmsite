@@ -3,8 +3,37 @@ import { PageHeader } from "@/components/PageHeader";
 import { ServiceIntroSection } from "@/components/ServiceIntroSection";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check, UserCheck, SlidersHorizontal, Bell, Camera, MonitorSmartphone } from "lucide-react";
+import { KeyTakeaways } from "@/components/KeyTakeaways";
 import { useSEO } from "@/hooks/useSEO";
+
+const KEY_TAKEAWAYS = [
+  {
+    icon: UserCheck,
+    title: "Touchless, Digital Check-In",
+    text: "Guests check in via QR code or mobile device, eliminating front-desk congestion and the errors of manual sign-in sheets.",
+  },
+  {
+    icon: SlidersHorizontal,
+    title: "Fully Customizable Visitor Flows",
+    text: "Tailor the experience with photo capture, badge printing, NDA signing, and security screening steps that match your policy.",
+  },
+  {
+    icon: Bell,
+    title: "Instant Host Notifications",
+    text: "Employees are automatically alerted the moment their visitor arrives, ensuring a seamless and professional welcome every time.",
+  },
+  {
+    icon: Camera,
+    title: "Integrated with Access & Video",
+    text: "Visitor data connects to surveillance cameras and access control for complete visibility into who is on-site and when.",
+  },
+  {
+    icon: MonitorSmartphone,
+    title: "Cloud-Managed From Anywhere",
+    text: "Oversee visitor logs, delivery tracking, and permissions from any device — across all your locations — in one dashboard.",
+  },
+];
 
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
@@ -34,6 +63,12 @@ export default function GuestManagement() {
         subtitle="State of the art communication and remote door control for doors, gates, and garage doors."
         breadcrumbs={[{ label: "Services", href: "/services" }, { label: "Guest Management & Workplace Solutions" }]}
         heroImage={HERO}
+      />
+
+      <KeyTakeaways
+        heading={<>5 Things to Know<br />About Guest Management</>}
+        intro="A modern visitor experience should be smooth, secure, and effortless — here's how intelligent guest management makes that happen."
+        items={KEY_TAKEAWAYS}
       />
 
       <ServiceIntroSection

@@ -3,8 +3,37 @@ import { PageHeader } from "@/components/PageHeader";
 import { ServiceIntroSection } from "@/components/ServiceIntroSection";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check, Wind, AlertTriangle, Camera, MonitorSmartphone, RefreshCw } from "lucide-react";
+import { KeyTakeaways } from "@/components/KeyTakeaways";
 import { useSEO } from "@/hooks/useSEO";
+
+const KEY_TAKEAWAYS = [
+  {
+    icon: Wind,
+    title: "Real-Time Environmental Data",
+    text: "Continuously monitor CO2, temperature, humidity, and airborne pollutants across every area of your facility — as they change.",
+  },
+  {
+    icon: AlertTriangle,
+    title: "AI-Powered Hazard Detection",
+    text: "Automatically detect vape, smoke, chemical exposure, and poor ventilation, with instant alerts before conditions become a problem.",
+  },
+  {
+    icon: Camera,
+    title: "Paired with Video Surveillance",
+    text: "Add visual context to air quality events by linking sensors directly with your existing camera system for a complete picture.",
+  },
+  {
+    icon: MonitorSmartphone,
+    title: "Cloud-Managed From Anywhere",
+    text: "Access all environmental data, manage alerts, and review reports from any device — across all your locations — in one dashboard.",
+  },
+  {
+    icon: RefreshCw,
+    title: "Zero Maintenance, Always Current",
+    text: "Sensors receive automatic software updates, keeping your monitoring accurate and current without any manual intervention.",
+  },
+];
 
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
@@ -41,6 +70,12 @@ export default function AirQualityMonitoring() {
         subtitle="State of the art communication and remote door control for doors, gates, and garage doors."
         breadcrumbs={[{ label: "Services", href: "/services" }, { label: "Air Quality Monitoring" }]}
         heroImage={HERO}
+      />
+
+      <KeyTakeaways
+        heading={<>5 Things to Know<br />About Air Quality Monitoring</>}
+        intro="Indoor air quality directly affects productivity, health, and compliance — here's how intelligent monitoring keeps your environment in check."
+        items={KEY_TAKEAWAYS}
       />
 
       <ServiceIntroSection

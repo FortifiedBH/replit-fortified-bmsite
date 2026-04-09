@@ -4,8 +4,37 @@ import { ServiceIntroSection } from "@/components/ServiceIntroSection";
 import { SolutionsSection } from "@/components/SolutionsSection";
 import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Wifi, BarChart2, Lock, RefreshCw, Layers } from "lucide-react";
+import { KeyTakeaways } from "@/components/KeyTakeaways";
 import { useSEO } from "@/hooks/useSEO";
+
+const KEY_TAKEAWAYS = [
+  {
+    icon: Wifi,
+    title: "Always-On With LTE Backup",
+    text: "Automatic failover during outages means critical operations — POS, access control, alarms — stay running without interruption.",
+  },
+  {
+    icon: BarChart2,
+    title: "Full Network Visibility",
+    text: "Monitor performance, manage devices, and troubleshoot issues in real time from one centralized remote management console.",
+  },
+  {
+    icon: Lock,
+    title: "Security Built Into Every Design",
+    text: "Robust cybersecurity measures, including secure remote access and network segmentation, are baked into every connectivity solution.",
+  },
+  {
+    icon: RefreshCw,
+    title: "Scales as You Grow",
+    text: "Whether adding a location or expanding an existing network, connectivity architecture scales cleanly without disrupting operations.",
+  },
+  {
+    icon: Layers,
+    title: "Integrated With Your Security Platform",
+    text: "Our connectivity solutions work hand-in-hand with your Command Platform for a truly unified and manageable operation.",
+  },
+];
 
 const NAVY = "#001F3E";
 const VOLT = "#E0F479";
@@ -65,6 +94,12 @@ export default function ConnectivitySolutions() {
         subtitle="Stay connected with LTE and Wireless network solutions."
         breadcrumbs={[{ label: "Services", href: "/services" }, { label: "Connectivity Solutions" }]}
         heroImage={HERO}
+      />
+
+      <KeyTakeaways
+        heading={<>5 Things to Know<br />About Connectivity Solutions</>}
+        intro="A reliable, secure network is the foundation everything else runs on — here's how Fortified keeps your business connected."
+        items={KEY_TAKEAWAYS}
       />
 
       <ServiceIntroSection
