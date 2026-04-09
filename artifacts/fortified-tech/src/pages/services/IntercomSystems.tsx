@@ -116,8 +116,8 @@ export default function IntercomSystems() {
       <ServiceIntroSection
         heading="Cloud-Managed Entry Communication, Built for Modern Operations"
         body="At Fortified Technologies we specialize in integrating advanced intercom solutions, delivering a seamless experience from consultation to implementation. We provide businesses with secure, scalable, and intelligent communication systems, ensuring effortless entry management, enhanced security, and streamlined operations."
-        image="/images/intercom.webp"
-        imageAlt="Fortified Technologies intercom system device"
+        image="/images/intercom-td33-insitu.webp"
+        imageAlt="Fortified Technologies TD33 intercom installed in-situ"
         ctaText="Connect Us Now"
       />
 
@@ -126,6 +126,7 @@ export default function IntercomSystems() {
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-16 items-start">
             <FadeIn>
+              <img src="/images/intercom-guest-main.webp" alt="Intercom guest lobby entry management" className="w-full h-auto object-cover rounded-lg mb-8" loading="lazy" />
               <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
                 What We Do
               </span>
@@ -181,6 +182,7 @@ export default function IntercomSystems() {
           </FadeIn>
           <div className="grid lg:grid-cols-3 gap-10">
             <FadeIn>
+              <img src="/images/intercom-command-call.webp" alt="Intercom command call unlock interface" className="w-full h-48 object-cover rounded-lg mb-6" loading="lazy" />
               <h3 className="font-display uppercase font-bold text-sm mb-4" style={{ color: NAVY }}>Operational Efficiency & Workplace Intelligence</h3>
               <ul className="flex flex-col gap-3">
                 {[
@@ -201,6 +203,7 @@ export default function IntercomSystems() {
               </ul>
             </FadeIn>
             <FadeIn delay={0.1}>
+              <img src="/images/intercom-guest-main-2.webp" alt="Intercom guest lobby management" className="w-full h-48 object-cover rounded-lg mb-6" loading="lazy" />
               <h3 className="font-display uppercase font-bold text-sm mb-4" style={{ color: NAVY }}>Workplace Safety & Compliance</h3>
               <ul className="flex flex-col gap-3">
                 {[
@@ -220,6 +223,7 @@ export default function IntercomSystems() {
               </ul>
             </FadeIn>
             <FadeIn delay={0.2}>
+              <img src="/images/intercom-desk-station.webp" alt="Intercom receiver desk station and iPad UI" className="w-full h-48 object-cover rounded-lg mb-6" loading="lazy" />
               <h3 className="font-display uppercase font-bold text-sm mb-4" style={{ color: NAVY }}>Smart Access & Remote Management</h3>
               <ul className="flex flex-col gap-3">
                 {[
