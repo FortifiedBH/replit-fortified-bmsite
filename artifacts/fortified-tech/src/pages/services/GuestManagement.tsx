@@ -22,7 +22,7 @@ const FEATURES = [
 export default function GuestManagement() {
   useSEO({
     title: "Guest & Visitor Management Calgary | Fortified Technologies",
-    description: "Intelligent workplace experiences, designed for security and efficiency.",
+    description: "Streamline guest check-in, mailroom operations, and visitor management for Calgary workplaces. Secure, cloud-managed, and integrated with your access control.",
     canonical: "https://fortified-tech.com/services/guest-management-workplace-solutions",
     ogImage: HERO,
   });

@@ -62,7 +62,7 @@ const PROCESS_STEPS = [
 export default function ProactiveSecurity() {
   useSEO({
     title: "Security as a Platform (SaaP) Calgary | Fortified Technologies",
-    description: "The future of security integrates your alarm, cameras and access control. All in one efficient and proactive response to deter threats and seamlessly take action.",
+    description: "Unify alarm, cameras, and access control into one proactive security platform. Deter threats and respond faster with Security as a Platform (SaaP) in Calgary.",
     canonical: "https://fortified-tech.com/services/proactive-security",
     ogImage: "/images/proactive-security.webp",
   });

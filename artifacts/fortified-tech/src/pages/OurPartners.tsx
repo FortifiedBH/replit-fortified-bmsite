@@ -75,7 +75,7 @@ const FEATURED_PARTNERS = [
 export default function OurPartners() {
   useSEO({
     title: "Our Partners | Fortified Technologies",
-    description: "Fortified Technologies partners with industry-leading technology vendors to deliver best-in-class security and connectivity solutions.",
+    description: "Fortified Technologies works with leading security technology vendors — Verkada, Cisco, and more — to deliver best-in-class access control, video, and networking.",
     canonical: "https://fortified-tech.com/our-partners",
   });
 

@@ -53,7 +53,7 @@ const SOLUTIONS = [
 export default function ConnectivitySolutions() {
   useSEO({
     title: "Connectivity Solutions Calgary | Fortified Technologies",
-    description: "Stay connected with LTE and Wireless network solutions.",
+    description: "Enterprise LTE backup, wireless networking, and managed connectivity solutions for Calgary businesses. Centralized visibility via the Fortified Command Platform.",
     canonical: "https://fortified-tech.com/services/connectivity-solutions",
     ogImage: HERO,
   });

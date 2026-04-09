@@ -98,8 +98,8 @@ const testimonials = [
 
 export default function Home() {
   useSEO({
-    title: "Fortified Technologies | Integrated Security & Connectivity Solutions",
-    description: "Bridging advanced technology with your real-world needs. Security as a Platform, access control, intercom, live video alarm, connectivity and more — across Canada.",
+    title: "Fortified Technologies | Security & Connectivity Calgary",
+    description: "Calgary's trusted security technology integrator. Access control, video surveillance, intercom, live video alarm, and connectivity solutions across Canada.",
     canonical: "https://fortified-tech.com/",
     ogImage: IMG.hero,
     ogImageWidth: 1024,
@@ -337,7 +337,7 @@ export default function Home() {
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8 lg:gap-10 items-center">
               {IMG.clientLogos.slice(0, 10).map((logo, i) => (
                 <div key={i} className="flex items-center justify-center">
-                  <Img src={logo} alt="" className="max-h-[180px] w-auto max-w-full object-contain" />
+                  <Img src={logo} alt={`Fortified Technologies client logo ${i + 1}`} className="max-h-[180px] w-auto max-w-full object-contain" />
                 </div>
               ))}
             </div>
@@ -729,7 +729,7 @@ export default function Home() {
                 <div className="grid grid-cols-3 gap-px flex-1" style={{ background: "rgba(0,0,0,0.08)" }}>
                   {IMG.gallery.slice(0, 9).map((img, i) => (
                     <div key={i} className="overflow-hidden" style={{ aspectRatio: "1" }}>
-                      <Img src={img} alt="" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                      <Img src={img} alt={`Fortified Technologies security installation project ${i + 1}`} className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                     </div>
                   ))}
                 </div>

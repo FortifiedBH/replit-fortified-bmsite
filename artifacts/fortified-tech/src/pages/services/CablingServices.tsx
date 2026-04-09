@@ -42,7 +42,7 @@ const SOLUTIONS = [
 export default function CablingServices() {
   useSEO({
     title: "Structured Cabling Services Calgary | Fortified Technologies",
-    description: "Professional structured low-voltage and fiber cabling.",
+    description: "Expert low-voltage structured cabling, fiber optics, and cable management for Calgary offices, industrial spaces, and retail environments. Tested and certified.",
     canonical: "https://fortified-tech.com/services/cabling-services",
     ogImage: HERO,
   });

@@ -25,6 +25,7 @@ export default function PrivacyPolicy() {
   useSEO({
     title: "Privacy Policy | Fortified Technologies",
     description: "Learn how Fortified Technologies collects, uses, and protects your personal information.",
+    canonical: "https://fortified-tech.com/privacy-policy",
     noindex: false,
   });
 

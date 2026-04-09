@@ -25,6 +25,7 @@ export default function TermsConditions() {
   useSEO({
     title: "Terms & Conditions | Fortified Technologies",
     description: "Terms and conditions governing the use of Fortified Technologies services and website.",
+    canonical: "https://fortified-tech.com/terms-and-conditions",
     noindex: false,
   });
 

@@ -68,7 +68,7 @@ const services = [
 export default function Services() {
   useSEO({
     title: "Services | Fortified Technologies",
-    description: "Explore Fortified Technologies' full range of security and connectivity services — from proactive security and access control to cabling and air quality monitoring.",
+    description: "Security and connectivity services for Calgary businesses: access control, video alarms, intercom, cabling, air quality monitoring, and smart workplace solutions.",
     canonical: "https://fortified-tech.com/services",
   });
 

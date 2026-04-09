@@ -29,7 +29,7 @@ const SENSOR_TIERS = [
 export default function AirQualityMonitoring() {
   useSEO({
     title: "Air Quality Monitoring Calgary | Fortified Technologies",
-    description: "State of the art environmental monitoring for healthier, safer indoor spaces.",
+    description: "Monitor air quality, CO2, vape detection, and environmental conditions in Calgary buildings. Automated alerts and HVAC integration for healthier, safer workplaces.",
     canonical: "https://fortified-tech.com/services/air-quality-monitoring",
     ogImage: HERO,
   });

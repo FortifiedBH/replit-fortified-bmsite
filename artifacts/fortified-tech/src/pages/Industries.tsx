@@ -50,7 +50,7 @@ const industries = [
 export default function Industries() {
   useSEO({
     title: "Industries We Serve | Fortified Technologies",
-    description: "Fortified Technologies delivers expert security and connectivity solutions across corporate offices, healthcare, education, retail, and nonprofits.",
+    description: "Security and connectivity solutions for Calgary's oil & gas, education, warehousing, construction, manufacturing, and automotive sectors.",
     canonical: "https://fortified-tech.com/industries",
   });
 

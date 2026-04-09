@@ -34,7 +34,7 @@ const SOLUTIONS = [
 export default function LiveVideoAlarm() {
   useSEO({
     title: "Live Video Alarm Monitoring Calgary | Fortified Technologies",
-    description: "Pair AI triggers such as line crossing and loitering with an immediate live agent response and loud speaker talk down to stop threats before an incident can occur.",
+    description: "AI-triggered live video alarms with real-time agent response and loudspeaker talkdown. Stop threats before incidents occur across Calgary and Canada.",
     canonical: "https://fortified-tech.com/services/live-video-alarm",
     ogImage: HERO,
   });

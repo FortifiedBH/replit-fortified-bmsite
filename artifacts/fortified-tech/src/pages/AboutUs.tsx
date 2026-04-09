@@ -15,7 +15,7 @@ const IMG_OFFICE = "/images/office-lifestyle.webp";
 export default function AboutUs() {
   useSEO({
     title: "About Us | Fortified Technologies",
-    description: "Fortified Technologies is a leading provider of smart security, connectivity, and building technology solutions. Learn about our mission, values, and expert team.",
+    description: "Calgary-based security technology integration specialists. Discover Fortified Technologies' mission, core values, and expert team dedicated to smart security.",
     canonical: "https://fortified-tech.com/resources/about-us",
   });
 

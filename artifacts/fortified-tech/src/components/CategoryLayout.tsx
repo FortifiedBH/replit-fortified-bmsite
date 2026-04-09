@@ -73,7 +73,13 @@ export function CategoryLayout({ activeCategory }: { activeCategory: string }) {
     title: activeCategory === "All"
       ? "Articles & Insights | Fortified Technologies"
       : `${activeCategory} Insights | Fortified Technologies`,
-    description: "Expert tips, industry news, and practical advice on enhancing security and connectivity for your business.",
+    description: activeCategory === "All"
+      ? "Security insights, industry news, and practical advice on access control, video surveillance, networking, and smart building technology from Fortified Technologies."
+      : activeCategory === "Security"
+      ? "Expert security insights covering access control, video surveillance, live video alarms, and proactive security strategies for Calgary businesses."
+      : activeCategory === "Connectivity"
+      ? "Networking and connectivity articles covering LTE backup, enterprise Wi-Fi, structured cabling, and managed network solutions for Calgary businesses."
+      : "Infrastructure technology insights covering structured cabling, cloud platforms, and smart building integration for modern Calgary organizations.",
     canonical: canonicalPath,
   });
 

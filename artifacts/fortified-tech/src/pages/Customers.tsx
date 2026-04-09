@@ -71,7 +71,7 @@ export default function Customers() {
 
   useSEO({
     title: "Our Customers | Fortified Technologies",
-    description: "Discover how Fortified Technologies has helped businesses across multiple industries with smart security, connectivity, and building technology solutions.",
+    description: "See how Fortified Technologies has helped Calgary businesses and organizations with access control, video surveillance, and smart connectivity solutions.",
     canonical: "https://fortified-tech.com/customers",
   });
 
