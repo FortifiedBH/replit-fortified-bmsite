@@ -374,7 +374,7 @@ export default function ProactiveSecurity() {
                 Not sure where to start? Here are the answers to the questions we hear most often about Security as a Platform.
               </p>
               <Link
-                to="/faq-glossary"
+                to="/resources/faq-glossary"
                 className="inline-flex items-center gap-2 font-sans font-medium text-sm transition-colors"
                 style={{ color: NAVY }}
               >

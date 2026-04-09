@@ -203,7 +203,7 @@ export default function LiveVideoAlarm() {
               <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.60)", fontSize: "15px", lineHeight: 1.75 }}>
                 Here are the questions we hear most often from businesses exploring live video alarm monitoring for the first time.
               </p>
-              <Link to="/faq-glossary" className="inline-flex items-center gap-2 font-sans font-medium text-sm transition-colors" style={{ color: NAVY }}>
+              <Link to="/resources/faq-glossary" className="inline-flex items-center gap-2 font-sans font-medium text-sm transition-colors" style={{ color: NAVY }}>
                 View full FAQ & Glossary <ArrowRight className="w-4 h-4" />
               </Link>
             </FadeIn>

@@ -376,7 +376,7 @@ export default function AccessControl() {
               <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.60)", fontSize: "15px", lineHeight: 1.75 }}>
                 Not sure what to expect? Here are the questions we hear most often from businesses considering access control.
               </p>
-              <Link to="/faq-glossary" className="inline-flex items-center gap-2 font-sans font-medium text-sm transition-colors" style={{ color: NAVY }}>
+              <Link to="/resources/faq-glossary" className="inline-flex items-center gap-2 font-sans font-medium text-sm transition-colors" style={{ color: NAVY }}>
                 View full FAQ & Glossary <ArrowRight className="w-4 h-4" />
               </Link>
             </FadeIn>
