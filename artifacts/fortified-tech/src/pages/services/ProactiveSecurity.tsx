@@ -3,7 +3,7 @@ import { PageHeader } from "@/components/PageHeader";
 import { FadeIn } from "@/components/AnimatedSection";
 import { SolutionsSection } from "@/components/SolutionsSection";
 import { Link } from "react-router-dom";
-import { Check, ArrowRight } from "lucide-react";
+import { Check, ArrowRight, Layers, MonitorSmartphone, Zap, Building2, Wrench } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 
 const NAVY = "#001F3E";
@@ -40,6 +40,34 @@ const WHY_CHOOSE = [
   {
     title: "Flexibility",
     text: "Easily scale your security solution across an entire organization regardless of size or location.",
+  },
+];
+
+const KEY_TAKEAWAYS = [
+  {
+    icon: Layers,
+    title: "One Platform for Everything",
+    text: "Cameras, access control, alarms, intercoms, air quality, and guest management — all managed from a single cloud dashboard.",
+  },
+  {
+    icon: MonitorSmartphone,
+    title: "Access From Anywhere",
+    text: "Monitor and control your security in real time from any device, any location — no VPN or on-site server required.",
+  },
+  {
+    icon: Zap,
+    title: "Proactive, Not Reactive",
+    text: "Rule-based automation and intelligent alerts let you detect and respond to threats before they escalate.",
+  },
+  {
+    icon: Building2,
+    title: "Built to Scale",
+    text: "Whether you have one site or fifty, the platform adapts to your organization's size and complexity without disruption.",
+  },
+  {
+    icon: Wrench,
+    title: "Expert Implementation by Fortified",
+    text: "We don't just supply the technology — we configure, optimize, train your team, and support it end-to-end for your specific environment.",
   },
 ];
 
@@ -291,6 +319,60 @@ export default function ProactiveSecurity() {
           },
         ]}
       />
+
+      {/* Key Takeaways */}
+      <section className="py-20" style={{ background: NAVY }}>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <FadeIn>
+            <div className="flex flex-col lg:flex-row lg:items-end gap-4 mb-12">
+              <div className="flex-1">
+                <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(224,244,121,0.70)" }}>
+                  Key Takeaways
+                </p>
+                <h2 className="font-display uppercase" style={{ color: "#ffffff", fontSize: "clamp(1.8rem,3vw,44px)", lineHeight: 1.05 }}>
+                  5 Things to Know<br />About SaaP
+                </h2>
+              </div>
+              <p className="font-sans lg:max-w-sm" style={{ color: "rgba(255,255,255,0.60)", fontSize: "15px", lineHeight: 1.75 }}>
+                Security as a Platform is the most efficient way to protect, manage, and scale your physical security — here's what sets it apart.
+              </p>
+            </div>
+          </FadeIn>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {KEY_TAKEAWAYS.map((item, i) => {
+              const Icon = item.icon;
+              return (
+                <FadeIn key={i} delay={i * 0.07}>
+                  <div
+                    className="p-7 h-full flex flex-col gap-4"
+                    style={{
+                      background: "rgba(255,255,255,0.06)",
+                      borderRadius: "8px",
+                      border: "1px solid rgba(255,255,255,0.10)",
+                    }}
+                  >
+                    <div
+                      className="w-10 h-10 flex items-center justify-center flex-shrink-0"
+                      style={{ background: VOLT, borderRadius: "6px" }}
+                    >
+                      <Icon className="w-5 h-5" style={{ color: NAVY }} aria-hidden="true" />
+                    </div>
+                    <div>
+                      <p className="font-sans font-semibold mb-2" style={{ color: "#ffffff", fontSize: "15px" }}>
+                        {item.title}
+                      </p>
+                      <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.60)", lineHeight: 1.75 }}>
+                        {item.text}
+                      </p>
+                    </div>
+                  </div>
+                </FadeIn>
+              );
+            })}
+          </div>
+        </div>
+      </section>
 
       {/* CTA */}
       <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/cta-bg.webp)", backgroundSize: "cover", backgroundPosition: "center" }}>
