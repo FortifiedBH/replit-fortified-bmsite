@@ -124,9 +124,8 @@ export default function IntercomSystems() {
       {/* Why Intercom? */}
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-16 items-start">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
             <FadeIn>
-              <img src="/images/intercom-guest-main.webp" alt="Intercom guest lobby entry management" className="w-full h-auto object-cover rounded-lg mb-8" loading="lazy" />
               <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
                 What We Do
               </span>
@@ -134,14 +133,9 @@ export default function IntercomSystems() {
                 Why Intercom?
               </h2>
               <p className="font-sans mb-4" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
-                Cloud-managed video intercom systems combine high-definition video, clear audio, and smart access control, creating a secure and efficient entry experience. Intercom solutions are the future of building management giving you complete control of your building entryways from anywhere.
+                Cloud-managed video intercom systems combine high-definition video, clear audio, and smart access control, creating a secure and efficient entry experience. Intercom solutions are the future of building management giving you complete control of your building entryways from anywhere. Each intercom includes a premium AI camera, door access controller, and two-way communication all in one device. Our partners trust intercom solutions for:
               </p>
-              <p className="font-sans" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
-                Each intercom includes a premium AI camera, door access controller, and two-way communication all in one device. Our partners trust intercom solutions for:
-              </p>
-            </FadeIn>
-            <FadeIn delay={0.12}>
-              <ul className="flex flex-col gap-4">
+              <ul className="flex flex-col gap-3">
                 {FEATURES.map((f, i) => (
                   <li key={i} className="flex gap-3 items-start">
                     <span className="mt-1 flex-shrink-0 w-4 h-4 flex items-center justify-center rounded-sm" style={{ background: VOLT }}>
@@ -153,6 +147,9 @@ export default function IntercomSystems() {
                   </li>
                 ))}
               </ul>
+            </FadeIn>
+            <FadeIn delay={0.12}>
+              <img src="/images/intercom-guest-main.webp" alt="Intercom guest lobby entry management" className="w-full h-auto object-cover rounded-lg" loading="lazy" />
             </FadeIn>
           </div>
         </div>
