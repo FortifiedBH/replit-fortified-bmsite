@@ -119,50 +119,40 @@ export default function AirQualityMonitoring() {
       />
 
       {/* What is Air Quality Monitoring? */}
-      <section style={{ background: "#ffffff" }}>
-        {/* Split: navy left + hero image right */}
-        <div className="grid lg:grid-cols-2" style={{ minHeight: "400px" }}>
-          <div className="flex flex-col justify-center px-10 py-16 lg:px-16" style={{ background: NAVY }}>
+      <section className="py-20" style={{ background: "#ffffff" }}>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
             <FadeIn>
-              <span className="inline-block font-sans text-xs mb-5 px-3 py-1" style={{ background: VOLT, color: NAVY, borderRadius: "2px", fontWeight: 500 }}>
+              <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
                 What We Do
               </span>
-              <h2 className="font-display uppercase mb-5" style={{ color: "#ffffff", fontSize: "clamp(1.6rem,2.6vw,38px)", lineHeight: 1.1 }}>
+              <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
                 What is Air Quality Monitoring?
               </h2>
-              <p className="font-sans" style={{ color: "rgba(255,255,255,0.72)", fontSize: "15px", lineHeight: 1.8 }}>
+              <p className="font-sans mb-5" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
                 Cloud-connected air quality sensors provide continuous environmental insights, helping organizations ensure clean air, proper ventilation, and compliance with safety standards. Designed for seamless integration with existing security systems, sensors make air quality monitoring effortless and insightful.
               </p>
+              <ul className="flex flex-col gap-3">
+                {FEATURES.map((f, i) => (
+                  <li key={i} className="flex gap-3 items-start">
+                    <span className="mt-1 flex-shrink-0 w-4 h-4 flex items-center justify-center rounded-sm" style={{ background: VOLT }}>
+                      <Check className="w-2.5 h-2.5" style={{ color: NAVY }} />
+                    </span>
+                    <p className="font-sans text-sm" style={{ color: "rgba(0,0,0,0.70)", lineHeight: 1.65 }}>
+                      <strong style={{ color: NAVY }}>{f.bold}</strong> – {f.text}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </FadeIn>
-          </div>
-          <div
-            style={{
-              backgroundImage: `url(${HERO})`,
-              backgroundSize: "cover",
-              backgroundPosition: "center",
-              minHeight: "360px",
-            }}
-          />
-        </div>
-
-        {/* Feature cards */}
-        <div className="max-w-[1300px] mx-auto px-4 py-16">
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {FEATURES.map((f, i) => (
-              <FadeIn key={i} delay={i * 0.06}>
-                <div
-                  className="p-6 h-full flex flex-col gap-2"
-                  style={{
-                    background: STEEL,
-                    borderRadius: "6px",
-                    borderLeft: `4px solid ${VOLT}`,
-                  }}
-                >
-                  <p className="font-sans font-bold text-sm" style={{ color: NAVY }}>{f.bold}</p>
-                  <p className="font-sans text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.65)" }}>{f.text}</p>
-                </div>
-              </FadeIn>
-            ))}
+            <FadeIn delay={0.12}>
+              <img
+                src="/images/air-quality.webp"
+                alt="Ceiling-mounted air quality monitoring sensor"
+                className="w-full h-auto object-cover rounded-lg"
+                loading="lazy"
+              />
+            </FadeIn>
           </div>
         </div>
       </section>
@@ -171,15 +161,26 @@ export default function AirQualityMonitoring() {
       <section className="py-20" style={{ background: "#ffffff" }}>
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
-            {/* Left: image */}
+            {/* Left: image with volt overlay */}
             <FadeIn>
-              <img
-                src="/images/office-lifestyle.webp"
-                alt="Air quality sensor solutions in action"
-                className="w-full object-cover"
-                style={{ borderRadius: "6px", maxHeight: "520px" }}
-                loading="lazy"
-              />
+              <div className="relative">
+                <img
+                  src="/images/corporate-offices-scaled.webp"
+                  alt="Commercial building air quality monitoring"
+                  className="w-full object-cover"
+                  style={{ borderRadius: "6px", maxHeight: "520px" }}
+                  loading="lazy"
+                />
+                <div className="absolute bottom-6 left-6 p-5" style={{ background: VOLT, borderRadius: "6px", minWidth: "180px" }}>
+                  <p className="font-sans font-bold text-sm mb-3" style={{ color: NAVY }}>Our Core Values</p>
+                  {["Integrity", "Innovation & Quality", "Customer Focus"].map((v) => (
+                    <div key={v} className="flex items-center gap-2 mb-1.5">
+                      <Check className="w-3.5 h-3.5 flex-shrink-0" style={{ color: NAVY }} />
+                      <span className="font-sans text-sm" style={{ color: NAVY }}>{v}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
             </FadeIn>
 
             {/* Right: content */}
@@ -211,7 +212,7 @@ export default function AirQualityMonitoring() {
                 className="inline-flex items-center gap-2 px-5 py-3 font-sans font-medium text-sm transition-opacity hover:opacity-80"
                 style={{ background: VOLT, color: NAVY, borderRadius: "6px" }}
               >
-                Contact Us <ArrowRight className="w-4 h-4" />
+                Learn More <ArrowRight className="w-4 h-4" />
               </Link>
             </FadeIn>
           </div>
