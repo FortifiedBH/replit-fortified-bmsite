@@ -102,7 +102,7 @@ function Header() {
         className="fixed top-0 w-full z-50"
       >
         <div className="max-w-[1300px] mx-auto px-4 h-full flex items-center justify-between">
-          <Link to="/" className="flex items-center">
+          <Link to="/" className="flex items-center" aria-label="Fortified Technologies – Home">
             <img
               src={LOGO_NAVY}
               alt="Fortified Technologies"
@@ -237,7 +237,7 @@ function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 mb-12">
 
           <div className="lg:col-span-1">
-            <Link to="/" className="inline-block mb-5">
+            <Link to="/" className="inline-block mb-5" aria-label="Fortified Technologies – Home">
               <img src={LOGO_STEEL} alt="Fortified Technologies" width={208} height={32} className="h-8 w-auto" />
             </Link>
             <p className="font-sans text-sm leading-relaxed mb-6" style={{ color: "rgba(255,255,255,0.85)" }}>
