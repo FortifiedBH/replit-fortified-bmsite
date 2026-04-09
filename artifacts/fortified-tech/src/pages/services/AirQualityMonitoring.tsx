@@ -147,8 +147,8 @@ export default function AirQualityMonitoring() {
             </FadeIn>
             <FadeIn delay={0.12}>
               <img
-                src="/images/air-quality.webp"
-                alt="Ceiling-mounted air quality monitoring sensor"
+                src="/images/bathroom-vape-sensor.webp"
+                alt="Verkada vape and air quality sensor installed in a commercial bathroom"
                 className="w-full h-auto object-cover rounded-lg"
                 loading="lazy"
               />
