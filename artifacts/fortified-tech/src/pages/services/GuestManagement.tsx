@@ -5,7 +5,39 @@ import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check, UserCheck, SlidersHorizontal, Bell, Camera, MonitorSmartphone } from "lucide-react";
 import { KeyTakeaways } from "@/components/KeyTakeaways";
+import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
 import { useSEO } from "@/hooks/useSEO";
+
+const FAQS = [
+  {
+    q: "Does the system require a front-desk attendant?",
+    a: "No. The check-in process is fully self-guided. Hosts are notified automatically when their visitor arrives, and the system manages the visitor flow without requiring someone stationed at reception.",
+  },
+  {
+    q: "What information is collected from visitors during check-in?",
+    a: "You control the fields — common captures include name, company, host name, photo, and a signed NDA or safety acknowledgement. Every step is configurable to match your organization's policy.",
+  },
+  {
+    q: "Can the system print visitor badges?",
+    a: "Yes. Badge printing is supported for organizations that require visible identification for visitors on-site. Badges can be customized with your branding, visitor name, and host information.",
+  },
+  {
+    q: "How does guest management integrate with access control?",
+    a: "Visitor check-in can automatically trigger temporary access credentials, allowing pre-approved guests to enter specific areas without manual intervention — all traceable in the access log.",
+  },
+  {
+    q: "Is visitor data stored securely?",
+    a: "Yes. All visitor records are stored in a compliant, cloud-based system with configurable data retention policies, helping you meet privacy regulations and internal security requirements.",
+  },
+  {
+    q: "Can it handle mailroom and package management as well?",
+    a: "Yes. The platform includes mailroom and delivery tracking features to manage incoming packages efficiently — notifying recipients and maintaining a searchable delivery log.",
+  },
+  {
+    q: "Can we use this across multiple office locations?",
+    a: "Yes. The cloud-based platform supports multi-site deployments, with centralized reporting and a consistent visitor experience across all your locations — managed from a single dashboard.",
+  },
+];
 
 const KEY_TAKEAWAYS = [
   {
@@ -234,6 +266,40 @@ export default function GuestManagement() {
               </div>
             </div>
           </FadeIn>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-20" style={{ background: "#ffffff" }}>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <div className="grid lg:grid-cols-[1fr_1.6fr] gap-16 items-start">
+            <FadeIn>
+              <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.40)" }}>Frequently Asked Questions</p>
+              <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.8rem,3vw,44px)", lineHeight: 1.05 }}>
+                Common Questions<br />About Guest Management
+              </h2>
+              <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.60)", fontSize: "15px", lineHeight: 1.75 }}>
+                Here are the questions we most often hear from businesses looking to modernize their visitor experience.
+              </p>
+              <Link to="/faq-glossary" className="inline-flex items-center gap-2 font-sans font-medium text-sm transition-colors" style={{ color: NAVY }}>
+                View full FAQ & Glossary <ArrowRight className="w-4 h-4" />
+              </Link>
+            </FadeIn>
+            <FadeIn delay={0.1}>
+              <Accordion type="single" collapsible className="w-full">
+                {FAQS.map((faq, i) => (
+                  <AccordionItem key={i} value={`item-${i}`} style={{ borderColor: "rgba(0,31,62,0.12)" }}>
+                    <AccordionTrigger className="text-left text-base normal-case tracking-normal font-semibold font-sans py-5 hover:no-underline" style={{ color: NAVY }}>
+                      {faq.q}
+                    </AccordionTrigger>
+                    <AccordionContent className="text-sm pb-5" style={{ color: "rgba(0,0,0,0.65)" }}>
+                      {faq.a}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </FadeIn>
+          </div>
         </div>
       </section>
 

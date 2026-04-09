@@ -6,7 +6,39 @@ import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, ClipboardList, ShieldCheck, MapPin, Users, FileText } from "lucide-react";
 import { KeyTakeaways } from "@/components/KeyTakeaways";
+import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
 import { useSEO } from "@/hooks/useSEO";
+
+const FAQS = [
+  {
+    q: "What is CPTED?",
+    a: "CPTED stands for Crime Prevention Through Environmental Design. It's a methodology that uses the physical design and layout of a space — lighting, landscaping, sightlines, and access design — to naturally reduce the opportunity for crime, rather than relying solely on technology.",
+  },
+  {
+    q: "Who should get a security assessment?",
+    a: "Any organization planning a new facility, undergoing a renovation, experiencing security incidents, or simply wanting to strengthen their existing posture should consider a professional assessment. It's also highly valuable before investing in new security technology.",
+  },
+  {
+    q: "What does the assessment process involve?",
+    a: "Our team conducts a thorough on-site evaluation covering lighting, landscaping, entry points, natural surveillance opportunities, and existing security technology. This is followed by a detailed written report with prioritized, specific recommendations.",
+  },
+  {
+    q: "How long does an assessment take?",
+    a: "Most assessments are completed in a single site visit, with the written report delivered within a few business days. Larger or more complex properties may require additional evaluation time, which we'll discuss upfront.",
+  },
+  {
+    q: "Can Fortified implement the recommendations after the assessment?",
+    a: "Yes. We offer end-to-end service — from assessment through to technology specification, procurement, installation, and ongoing support. You won't need to find a separate vendor to action the report's findings.",
+  },
+  {
+    q: "Does a security assessment help with insurance or compliance?",
+    a: "In many cases, yes. A documented assessment and the resulting improvements can support insurance applications, reduce premiums, and demonstrate due diligence for regulatory or compliance requirements.",
+  },
+  {
+    q: "What types of properties benefit most?",
+    a: "Commercial offices, retail environments, educational institutions, healthcare facilities, multi-family residential developments, and any public-facing property can all benefit significantly from a CPTED-based assessment.",
+  },
+];
 
 const KEY_TAKEAWAYS = [
   {
@@ -167,6 +199,40 @@ export default function SecurityAssessment() {
         primaryCta={{ label: "Contact Us", href: "/contact-us" }}
         secondaryCta={{ label: "Connect Us Now", href: "/contact-us" }}
       />
+
+      {/* FAQ */}
+      <section className="py-20" style={{ background: "#ffffff" }}>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <div className="grid lg:grid-cols-[1fr_1.6fr] gap-16 items-start">
+            <FadeIn>
+              <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.40)" }}>Frequently Asked Questions</p>
+              <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.8rem,3vw,44px)", lineHeight: 1.05 }}>
+                Common Questions<br />About Security Assessment
+              </h2>
+              <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.60)", fontSize: "15px", lineHeight: 1.75 }}>
+                Here are the questions we most commonly hear from businesses considering a professional security assessment.
+              </p>
+              <Link to="/faq-glossary" className="inline-flex items-center gap-2 font-sans font-medium text-sm transition-colors" style={{ color: NAVY }}>
+                View full FAQ & Glossary <ArrowRight className="w-4 h-4" />
+              </Link>
+            </FadeIn>
+            <FadeIn delay={0.1}>
+              <Accordion type="single" collapsible className="w-full">
+                {FAQS.map((faq, i) => (
+                  <AccordionItem key={i} value={`item-${i}`} style={{ borderColor: "rgba(0,31,62,0.12)" }}>
+                    <AccordionTrigger className="text-left text-base normal-case tracking-normal font-semibold font-sans py-5 hover:no-underline" style={{ color: NAVY }}>
+                      {faq.q}
+                    </AccordionTrigger>
+                    <AccordionContent className="text-sm pb-5" style={{ color: "rgba(0,0,0,0.65)" }}>
+                      {faq.a}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </FadeIn>
+          </div>
+        </div>
+      </section>
 
       {/* Navy CTA */}
       <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.88), rgba(0,31,62,0.88)), url(/images/engineers-working-cpted.webp)", backgroundSize: "cover", backgroundPosition: "center" }}>

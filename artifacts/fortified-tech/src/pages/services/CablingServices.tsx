@@ -6,7 +6,39 @@ import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, Network, ShieldCheck, TrendingUp, CheckCircle, Wrench } from "lucide-react";
 import { KeyTakeaways } from "@/components/KeyTakeaways";
+import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
 import { useSEO } from "@/hooks/useSEO";
+
+const FAQS = [
+  {
+    q: "What types of cabling does Fortified install?",
+    a: "We install Cat5e, Cat6, Cat6A, fiber optic, and coaxial cabling for data, voice, video, security systems, and AV infrastructure — designed to handle your current and future needs.",
+  },
+  {
+    q: "Do you work on new construction and retrofit projects?",
+    a: "Yes, both. We work with architects and contractors on new builds, and retrofit existing spaces with minimal disruption to your ongoing operations. Our team plans around your schedule.",
+  },
+  {
+    q: "How do you ensure the cabling is future-proof?",
+    a: "We design infrastructure to support higher bandwidth standards than currently required, so you won't need to re-run cable when your technology evolves. Good cabling should last decades.",
+  },
+  {
+    q: "Is the work tested and certified?",
+    a: "Yes. Every cabling installation is tested and certified to industry standards using professional testing equipment. You receive full documentation and test results as part of the project handoff.",
+  },
+  {
+    q: "How disruptive is a cabling installation to our operations?",
+    a: "We plan all work to minimize disruption — scheduling in off-hours for critical areas, maintaining clean work sites, and communicating clearly throughout the project. Most clients experience minimal interruption.",
+  },
+  {
+    q: "Does Fortified handle the full project, or just the installation?",
+    a: "Fortified manages the entire scope: site survey, infrastructure design, hardware procurement, installation, testing, certification, and full documentation. You have one point of contact from start to finish.",
+  },
+  {
+    q: "What warranty do you provide on cabling work?",
+    a: "We stand behind all workmanship with a warranty, and the materials used carry manufacturer warranties. Specific terms are outlined clearly in your project agreement before work begins.",
+  },
+];
 
 const KEY_TAKEAWAYS = [
   {
@@ -132,6 +164,40 @@ export default function CablingServices() {
         primaryCta={{ label: "Build A Quote", href: "/contact-us" }}
         secondaryCta={{ label: "Connect Us Now", href: "/contact-us" }}
       />
+
+      {/* FAQ */}
+      <section className="py-20" style={{ background: "#ffffff" }}>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <div className="grid lg:grid-cols-[1fr_1.6fr] gap-16 items-start">
+            <FadeIn>
+              <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.40)" }}>Frequently Asked Questions</p>
+              <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.8rem,3vw,44px)", lineHeight: 1.05 }}>
+                Common Questions<br />About Cabling Services
+              </h2>
+              <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.60)", fontSize: "15px", lineHeight: 1.75 }}>
+                Here are the questions we hear most often from businesses planning a cabling project for the first time.
+              </p>
+              <Link to="/faq-glossary" className="inline-flex items-center gap-2 font-sans font-medium text-sm transition-colors" style={{ color: NAVY }}>
+                View full FAQ & Glossary <ArrowRight className="w-4 h-4" />
+              </Link>
+            </FadeIn>
+            <FadeIn delay={0.1}>
+              <Accordion type="single" collapsible className="w-full">
+                {FAQS.map((faq, i) => (
+                  <AccordionItem key={i} value={`item-${i}`} style={{ borderColor: "rgba(0,31,62,0.12)" }}>
+                    <AccordionTrigger className="text-left text-base normal-case tracking-normal font-semibold font-sans py-5 hover:no-underline" style={{ color: NAVY }}>
+                      {faq.q}
+                    </AccordionTrigger>
+                    <AccordionContent className="text-sm pb-5" style={{ color: "rgba(0,0,0,0.65)" }}>
+                      {faq.a}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </FadeIn>
+          </div>
+        </div>
+      </section>
 
       {/* Navy CTA */}
       <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/warehouse.webp)", backgroundSize: "cover", backgroundPosition: "center" }}>

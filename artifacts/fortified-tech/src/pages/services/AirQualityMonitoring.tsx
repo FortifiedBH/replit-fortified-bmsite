@@ -5,7 +5,39 @@ import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check, Wind, AlertTriangle, Camera, MonitorSmartphone, RefreshCw } from "lucide-react";
 import { KeyTakeaways } from "@/components/KeyTakeaways";
+import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
 import { useSEO } from "@/hooks/useSEO";
+
+const FAQS = [
+  {
+    q: "What does the sensor actually measure?",
+    a: "Depending on the tier, sensors monitor CO2, temperature, humidity, noise levels, PM2.5 particles, smoke, vape, volatile organic compounds (VOCs), and more. Fortified will recommend the right sensor tier for your specific environment.",
+  },
+  {
+    q: "How do alerts work?",
+    a: "When a threshold is crossed, the system sends instant alerts via SMS, email, or mobile app so your team can respond quickly — before a situation escalates or compliance is at risk.",
+  },
+  {
+    q: "Can the sensors detect vaping in washrooms or enclosed spaces?",
+    a: "Yes. Fortified's air quality sensors can detect the chemical signatures associated with vaping — even in enclosed spaces that cannot have cameras — and trigger instant alerts to the appropriate staff.",
+  },
+  {
+    q: "How do I access the environmental data?",
+    a: "Through a cloud-based dashboard accessible from any device. You can view real-time readings across all sensors, set custom thresholds, receive alerts, and pull historical reports for any time period.",
+  },
+  {
+    q: "Do the sensors require ongoing maintenance?",
+    a: "No. Sensors are maintenance-free and receive automatic software updates continuously. No manual calibration or upkeep is required after installation.",
+  },
+  {
+    q: "Does professional installation come included?",
+    a: "Yes. Fortified handles sensor placement planning, installation, and configuration to ensure each unit is positioned optimally for your space and coverage requirements.",
+  },
+  {
+    q: "Can air quality monitoring integrate with our existing security system?",
+    a: "Yes. Sensors pair with your video surveillance to add visual context to air quality events, and integrate with the Command Platform for unified management across your entire security environment.",
+  },
+];
 
 const KEY_TAKEAWAYS = [
   {
@@ -273,6 +305,40 @@ export default function AirQualityMonitoring() {
                   </div>
                 </div>
               </div>
+            </FadeIn>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-20" style={{ background: "#ffffff" }}>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <div className="grid lg:grid-cols-[1fr_1.6fr] gap-16 items-start">
+            <FadeIn>
+              <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.40)" }}>Frequently Asked Questions</p>
+              <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.8rem,3vw,44px)", lineHeight: 1.05 }}>
+                Common Questions<br />About Air Quality Monitoring
+              </h2>
+              <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.60)", fontSize: "15px", lineHeight: 1.75 }}>
+                Here are the questions we hear most from organizations exploring air quality monitoring for the first time.
+              </p>
+              <Link to="/faq-glossary" className="inline-flex items-center gap-2 font-sans font-medium text-sm transition-colors" style={{ color: NAVY }}>
+                View full FAQ & Glossary <ArrowRight className="w-4 h-4" />
+              </Link>
+            </FadeIn>
+            <FadeIn delay={0.1}>
+              <Accordion type="single" collapsible className="w-full">
+                {FAQS.map((faq, i) => (
+                  <AccordionItem key={i} value={`item-${i}`} style={{ borderColor: "rgba(0,31,62,0.12)" }}>
+                    <AccordionTrigger className="text-left text-base normal-case tracking-normal font-semibold font-sans py-5 hover:no-underline" style={{ color: NAVY }}>
+                      {faq.q}
+                    </AccordionTrigger>
+                    <AccordionContent className="text-sm pb-5" style={{ color: "rgba(0,0,0,0.65)" }}>
+                      {faq.a}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
             </FadeIn>
           </div>
         </div>

@@ -6,7 +6,39 @@ import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, Wifi, BarChart2, Lock, RefreshCw, Layers } from "lucide-react";
 import { KeyTakeaways } from "@/components/KeyTakeaways";
+import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
 import { useSEO } from "@/hooks/useSEO";
+
+const FAQS = [
+  {
+    q: "What is LTE backup and why does my business need it?",
+    a: "LTE backup provides a cellular internet connection that activates automatically if your primary internet fails — keeping POS systems, security cameras, alarms, and communications running without interruption. For most businesses, even a few minutes of downtime is costly.",
+  },
+  {
+    q: "What types of businesses benefit most from connectivity solutions?",
+    a: "Retail, hospitality, healthcare, financial services, and any business that depends on constant connectivity for point-of-sale, customer communications, or security systems benefit most — especially those with multiple locations.",
+  },
+  {
+    q: "Can Fortified manage our network remotely?",
+    a: "Yes. Our solutions include centralized remote management so our team (or yours) can monitor performance, troubleshoot issues, and configure devices without requiring an on-site visit.",
+  },
+  {
+    q: "What cybersecurity protections are included?",
+    a: "Network designs include firewall configuration, VLAN segmentation, secure remote access, and network monitoring as standard. Every connectivity solution is built with your data security in mind from day one.",
+  },
+  {
+    q: "How does connectivity integrate with our security platform?",
+    a: "Our network solutions are designed to support the Command Platform, ensuring cameras, access control, alarms, and intercoms have reliable, optimized connectivity — and that everything can be managed from one place.",
+  },
+  {
+    q: "Can this scale as we open new locations?",
+    a: "Yes. We design network architecture with growth in mind, making it straightforward to bring new sites online with consistent configurations, without needing to redesign your entire infrastructure.",
+  },
+  {
+    q: "What does the implementation process look like?",
+    a: "Fortified handles the full scope: network design, hardware procurement, on-site installation, configuration, testing, and staff handoff. Most implementations are completed with minimal disruption to your day-to-day operations.",
+  },
+];
 
 const KEY_TAKEAWAYS = [
   {
@@ -190,6 +222,40 @@ export default function ConnectivitySolutions() {
         primaryCta={{ label: "Build A Quote", href: "/contact-us" }}
         secondaryCta={{ label: "Connect Us Now", href: "/contact-us" }}
       />
+
+      {/* FAQ */}
+      <section className="py-20" style={{ background: "#ffffff" }}>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <div className="grid lg:grid-cols-[1fr_1.6fr] gap-16 items-start">
+            <FadeIn>
+              <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.40)" }}>Frequently Asked Questions</p>
+              <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.8rem,3vw,44px)", lineHeight: 1.05 }}>
+                Common Questions<br />About Connectivity
+              </h2>
+              <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.60)", fontSize: "15px", lineHeight: 1.75 }}>
+                Here are the questions we most commonly hear from businesses exploring managed connectivity solutions.
+              </p>
+              <Link to="/faq-glossary" className="inline-flex items-center gap-2 font-sans font-medium text-sm transition-colors" style={{ color: NAVY }}>
+                View full FAQ & Glossary <ArrowRight className="w-4 h-4" />
+              </Link>
+            </FadeIn>
+            <FadeIn delay={0.1}>
+              <Accordion type="single" collapsible className="w-full">
+                {FAQS.map((faq, i) => (
+                  <AccordionItem key={i} value={`item-${i}`} style={{ borderColor: "rgba(0,31,62,0.12)" }}>
+                    <AccordionTrigger className="text-left text-base normal-case tracking-normal font-semibold font-sans py-5 hover:no-underline" style={{ color: NAVY }}>
+                      {faq.q}
+                    </AccordionTrigger>
+                    <AccordionContent className="text-sm pb-5" style={{ color: "rgba(0,0,0,0.65)" }}>
+                      {faq.a}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </FadeIn>
+          </div>
+        </div>
+      </section>
 
       {/* Navy CTA */}
       <section className="py-24" style={{ backgroundImage: "linear-gradient(rgba(0,31,62,0.78), rgba(0,31,62,0.78)), url(/images/connectivity-hero.webp)", backgroundSize: "cover", backgroundPosition: "center" }}>

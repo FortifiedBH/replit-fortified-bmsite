@@ -5,7 +5,39 @@ import { SolutionsSection } from "@/components/SolutionsSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check, KeyRound, Camera, Eye, Building2, Wrench } from "lucide-react";
 import { KeyTakeaways } from "@/components/KeyTakeaways";
+import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
 import { useSEO } from "@/hooks/useSEO";
+
+const FAQS = [
+  {
+    q: "What types of doors and access points can be controlled?",
+    a: "Physical doors, gates, turnstiles, elevators, garage doors, and server rooms — any access point with compatible hardware. Fortified will specify the right hardware for your environment during the initial consultation.",
+  },
+  {
+    q: "Can I manage access control remotely?",
+    a: "Yes. The cloud-based platform lets you add or remove credentials, lock or unlock doors, and review access events from any device, anywhere — no VPN or on-site hardware required.",
+  },
+  {
+    q: "Does access control integrate with video surveillance?",
+    a: "Yes. Access events automatically link to camera footage so you can see exactly who entered, when, and what they did — providing a clear visual record for every entry and exit.",
+  },
+  {
+    q: "What happens if the internet goes down?",
+    a: "Most hardware operates locally during an outage, maintaining door functionality without interruption. Access logs sync automatically once connectivity is restored.",
+  },
+  {
+    q: "What credentials are supported?",
+    a: "Mobile credentials (phone-based), keycards, PIN codes, biometrics, and multi-factor combinations are all supported depending on the hardware. Fortified will recommend the right mix for your security requirements.",
+  },
+  {
+    q: "Can I manage multiple sites from one dashboard?",
+    a: "Yes. The platform includes site and subsite management so you can oversee thousands of doors and credentials across any number of locations — all from a single interface.",
+  },
+  {
+    q: "How does Fortified handle the installation?",
+    a: "We manage the full project: consultation, hardware specification, installation, configuration, testing, staff training, and ongoing support. You don't have to coordinate multiple vendors — Fortified handles everything.",
+  },
+];
 
 const KEY_TAKEAWAYS = [
   {
@@ -328,6 +360,40 @@ export default function AccessControl() {
                 </div>
               </FadeIn>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-20" style={{ background: "#ffffff" }}>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <div className="grid lg:grid-cols-[1fr_1.6fr] gap-16 items-start">
+            <FadeIn>
+              <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.40)" }}>Frequently Asked Questions</p>
+              <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.8rem,3vw,44px)", lineHeight: 1.05 }}>
+                Common Questions<br />About Access Control
+              </h2>
+              <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.60)", fontSize: "15px", lineHeight: 1.75 }}>
+                Not sure what to expect? Here are the questions we hear most often from businesses considering access control.
+              </p>
+              <Link to="/faq-glossary" className="inline-flex items-center gap-2 font-sans font-medium text-sm transition-colors" style={{ color: NAVY }}>
+                View full FAQ & Glossary <ArrowRight className="w-4 h-4" />
+              </Link>
+            </FadeIn>
+            <FadeIn delay={0.1}>
+              <Accordion type="single" collapsible className="w-full">
+                {FAQS.map((faq, i) => (
+                  <AccordionItem key={i} value={`item-${i}`} style={{ borderColor: "rgba(0,31,62,0.12)" }}>
+                    <AccordionTrigger className="text-left text-base normal-case tracking-normal font-semibold font-sans py-5 hover:no-underline" style={{ color: NAVY }}>
+                      {faq.q}
+                    </AccordionTrigger>
+                    <AccordionContent className="text-sm pb-5" style={{ color: "rgba(0,0,0,0.65)" }}>
+                      {faq.a}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </FadeIn>
           </div>
         </div>
       </section>

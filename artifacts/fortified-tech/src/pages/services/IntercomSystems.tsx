@@ -6,7 +6,39 @@ import { FadeIn } from "@/components/AnimatedSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check, PhoneCall, Video, Volume2, KeyRound, Building2 } from "lucide-react";
 import { KeyTakeaways } from "@/components/KeyTakeaways";
+import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
 import { useSEO } from "@/hooks/useSEO";
+
+const FAQS = [
+  {
+    q: "What devices can I use to answer intercom calls?",
+    a: "You can answer from a physical desk station, mobile app, web browser, or an existing phone or SIP system — whichever works best for your team. Calls can be routed to multiple devices simultaneously.",
+  },
+  {
+    q: "Can I see who's at the door before answering?",
+    a: "Yes. All intercom units include high-definition video, so you can view the visitor clearly before deciding whether to answer, speak, or grant access.",
+  },
+  {
+    q: "What is the talkdown feature?",
+    a: "Talkdown allows you to speak to someone at the entry point without them needing to press the intercom button. It's commonly used to address visitors proactively, deter loitering, or issue instructions to delivery personnel.",
+  },
+  {
+    q: "Does the intercom integrate with my existing access control?",
+    a: "Yes. Intercom integrates directly with the access control platform, so you can grant or deny entry from the same interface — no need to manage two separate systems.",
+  },
+  {
+    q: "Can calls be routed to different people or departments?",
+    a: "Yes. Cloud-based call routing lets you direct calls to specific staff, teams, or external call centers — with customizable routing based on time of day, location, or visitor type.",
+  },
+  {
+    q: "What happens if the internet connection is lost?",
+    a: "Most systems support local functionality during connectivity interruptions, maintaining basic entry management. All events and call logs sync automatically once connectivity is restored.",
+  },
+  {
+    q: "How long does a typical intercom installation take?",
+    a: "Most installations are completed in a single day, depending on the number of units and site complexity. Fortified manages the full project from design through commissioning and staff training.",
+  },
+];
 
 const KEY_TAKEAWAYS = [
   {
@@ -213,6 +245,40 @@ export default function IntercomSystems() {
             </Link>
             </div>
           </FadeIn>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-20" style={{ background: "#ffffff" }}>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <div className="grid lg:grid-cols-[1fr_1.6fr] gap-16 items-start">
+            <FadeIn>
+              <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.40)" }}>Frequently Asked Questions</p>
+              <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.8rem,3vw,44px)", lineHeight: 1.05 }}>
+                Common Questions<br />About Intercom Systems
+              </h2>
+              <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.60)", fontSize: "15px", lineHeight: 1.75 }}>
+                Here are the questions we most commonly hear from businesses exploring cloud-managed intercom systems.
+              </p>
+              <Link to="/faq-glossary" className="inline-flex items-center gap-2 font-sans font-medium text-sm transition-colors" style={{ color: NAVY }}>
+                View full FAQ & Glossary <ArrowRight className="w-4 h-4" />
+              </Link>
+            </FadeIn>
+            <FadeIn delay={0.1}>
+              <Accordion type="single" collapsible className="w-full">
+                {FAQS.map((faq, i) => (
+                  <AccordionItem key={i} value={`item-${i}`} style={{ borderColor: "rgba(0,31,62,0.12)" }}>
+                    <AccordionTrigger className="text-left text-base normal-case tracking-normal font-semibold font-sans py-5 hover:no-underline" style={{ color: NAVY }}>
+                      {faq.q}
+                    </AccordionTrigger>
+                    <AccordionContent className="text-sm pb-5" style={{ color: "rgba(0,0,0,0.65)" }}>
+                      {faq.a}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </FadeIn>
+          </div>
         </div>
       </section>
 

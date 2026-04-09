@@ -5,7 +5,39 @@ import { SolutionsSection } from "@/components/SolutionsSection";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check, ShieldCheck, Cpu, Layers, MonitorSmartphone, RefreshCw } from "lucide-react";
 import { KeyTakeaways } from "@/components/KeyTakeaways";
+import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
 import { useSEO } from "@/hooks/useSEO";
+
+const FAQS = [
+  {
+    q: "What makes live video alarm different from a traditional alarm system?",
+    a: "Traditional alarms trigger a siren and notify a call centre that then contacts you. Live video alarm uses AI triggers and trained monitoring agents who visually verify the event in real time — dramatically reducing false alarms and ensuring a faster, more accurate response when it counts.",
+  },
+  {
+    q: "What happens when an alarm is triggered?",
+    a: "AI detects the trigger event (such as line crossing or loitering), a live agent immediately reviews the video feed, verifies the threat, and coordinates an emergency response — including contacting authorities if the situation warrants it.",
+  },
+  {
+    q: "What is a talkdown horn?",
+    a: "A talkdown horn is a weatherproof outdoor speaker that allows monitoring agents to speak directly to intruders or trespassers in real time. Agents can also broadcast pre-recorded deterrent messages — often preventing a crime before it occurs.",
+  },
+  {
+    q: "How does Fortified reduce false alarms?",
+    a: "AI-powered video verification means only confirmed events reach a monitoring agent, filtering out motion from weather, animals, or routine activity that would cause traditional systems to trigger unnecessarily.",
+  },
+  {
+    q: "Can I access and review alarm events myself?",
+    a: "Yes. You receive real-time notifications and have access to a full incident report for every event — including video footage, agent transcript, timeline, and a record of all actions taken.",
+  },
+  {
+    q: "Does live video alarm integrate with access control and cameras?",
+    a: "Yes. Alarms connect directly to the camera and access control platform, enabling automated responses — such as locking doors or isolating an area — the moment a verified alarm is triggered.",
+  },
+  {
+    q: "What alarm hardware is compatible?",
+    a: "The platform supports alarm panels, wireless sensors (motion, door, leak, auxiliary), sirens, strobe lights, and talkdown horns. Fortified will specify the right hardware mix for your environment during the initial consultation.",
+  },
+];
 
 const KEY_TAKEAWAYS = [
   {
@@ -158,6 +190,40 @@ export default function LiveVideoAlarm() {
         secondaryCta={{ label: "Connect Now", href: "/contact-us" }}
         cardLayout="stack"
       />
+
+      {/* FAQ */}
+      <section className="py-20" style={{ background: "#ffffff" }}>
+        <div className="max-w-[1300px] mx-auto px-4">
+          <div className="grid lg:grid-cols-[1fr_1.6fr] gap-16 items-start">
+            <FadeIn>
+              <p className="font-sans uppercase tracking-widest text-xs mb-3" style={{ color: "rgba(0,0,0,0.40)" }}>Frequently Asked Questions</p>
+              <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.8rem,3vw,44px)", lineHeight: 1.05 }}>
+                Common Questions<br />About Live Video Alarm
+              </h2>
+              <p className="font-sans mb-8" style={{ color: "rgba(0,0,0,0.60)", fontSize: "15px", lineHeight: 1.75 }}>
+                Here are the questions we hear most often from businesses exploring live video alarm monitoring for the first time.
+              </p>
+              <Link to="/faq-glossary" className="inline-flex items-center gap-2 font-sans font-medium text-sm transition-colors" style={{ color: NAVY }}>
+                View full FAQ & Glossary <ArrowRight className="w-4 h-4" />
+              </Link>
+            </FadeIn>
+            <FadeIn delay={0.1}>
+              <Accordion type="single" collapsible className="w-full">
+                {FAQS.map((faq, i) => (
+                  <AccordionItem key={i} value={`item-${i}`} style={{ borderColor: "rgba(0,31,62,0.12)" }}>
+                    <AccordionTrigger className="text-left text-base normal-case tracking-normal font-semibold font-sans py-5 hover:no-underline" style={{ color: NAVY }}>
+                      {faq.q}
+                    </AccordionTrigger>
+                    <AccordionContent className="text-sm pb-5" style={{ color: "rgba(0,0,0,0.65)" }}>
+                      {faq.a}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </FadeIn>
+          </div>
+        </div>
+      </section>
 
       {/* ── Beyond Security ──────────────────────────────────────── */}
       <section className="py-20" style={{ background: "#ffffff" }}>
