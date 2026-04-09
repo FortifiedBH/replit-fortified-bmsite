@@ -286,9 +286,8 @@ export default function ProactiveSecurity() {
               className="w-full overflow-hidden mb-8"
               style={{ borderRadius: "10px", aspectRatio: "16/9" }}
             >
-              {/* Replace the video ID below with the correct Fortified/Verkada demo video ID */}
               <iframe
-                src="https://www.youtube.com/embed/ZuXVPTnstoE?rel=0&modestbranding=1"
+                src="https://www.youtube.com/embed/QwSngXrWUoc?rel=0&modestbranding=1&start=1"
                 title="Fortified Technologies – Security as a Platform Demo"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
