@@ -116,8 +116,8 @@ export default function IntercomSystems() {
       <ServiceIntroSection
         heading="Cloud-Managed Entry Communication, Built for Modern Operations"
         body="At Fortified Technologies we specialize in integrating advanced intercom solutions, delivering a seamless experience from consultation to implementation. We provide businesses with secure, scalable, and intelligent communication systems, ensuring effortless entry management, enhanced security, and streamlined operations."
-        image={HERO}
-        imageAlt="Intercom system"
+        image="/images/intercom.webp"
+        imageAlt="Fortified Technologies intercom system device"
         ctaText="Connect Us Now"
       />
 
@@ -126,15 +126,17 @@ export default function IntercomSystems() {
         <div className="max-w-[1300px] mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-16 items-start">
             <FadeIn>
-              <img src="/images/intercom.webp" alt="Intercom system installation" className="w-full h-auto object-cover rounded-lg mb-8" loading="lazy" />
               <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
                 What We Do
               </span>
-              <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.4rem,2.2vw,30px)", lineHeight: 1.15 }}>
+              <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
                 Why Intercom?
               </h2>
+              <p className="font-sans mb-4" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
+                Cloud-managed video intercom systems combine high-definition video, clear audio, and smart access control, creating a secure and efficient entry experience. Intercom solutions are the future of building management giving you complete control of your building entryways from anywhere.
+              </p>
               <p className="font-sans" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75 }}>
-                Cloud-managed video intercom systems combine high-definition video, clear audio, and smart access control, creating a secure and efficient entry experience. Each intercom includes a premium AI camera, door access controller, and two-way communication all in one device.
+                Each intercom includes a premium AI camera, door access controller, and two-way communication all in one device. Our partners trust intercom solutions for:
               </p>
             </FadeIn>
             <FadeIn delay={0.12}>
@@ -170,9 +172,12 @@ export default function IntercomSystems() {
             <span className="inline-block font-sans text-xs mb-4 px-3 py-1 border" style={{ color: "rgba(0,31,62,0.55)", borderColor: "rgba(0,31,62,0.18)", borderRadius: "2px" }}>
               Beyond Security
             </span>
-            <h2 className="font-display uppercase" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
+            <h2 className="font-display uppercase mb-5" style={{ color: NAVY, fontSize: "clamp(1.6rem,2.8vw,38px)", lineHeight: 1.1 }}>
               How Intercom Enhances Business Operations
             </h2>
+            <p className="font-sans" style={{ color: "rgba(0,0,0,0.68)", fontSize: "15px", lineHeight: 1.75, maxWidth: "720px" }}>
+              Intelligent intercom solutions do more than just manage entry points — they help businesses optimize operations, improve visitor experiences, and enhance workplace security.
+            </p>
           </FadeIn>
           <div className="grid lg:grid-cols-3 gap-10">
             <FadeIn>
