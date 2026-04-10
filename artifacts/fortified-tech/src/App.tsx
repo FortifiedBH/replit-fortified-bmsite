@@ -40,6 +40,17 @@ const IntercomSystemsCalgary = lazy(() => import("@/pages/posts/IntercomSystemsC
 const SecurityAssessmentCalgary = lazy(() => import("@/pages/posts/SecurityAssessmentCalgary"));
 const ManagedNetworkCalgary  = lazy(() => import("@/pages/posts/ManagedNetworkCalgary"));
 const SmartBuildingCalgary   = lazy(() => import("@/pages/posts/SmartBuildingCalgary"));
+const IPCamerasVsAnalogCalgary = lazy(() => import("@/pages/posts/IPCamerasVsAnalogCalgary"));
+const CloudAccessControlCalgary = lazy(() => import("@/pages/posts/CloudAccessControlCalgary"));
+const RetailLossPreventionCalgary = lazy(() => import("@/pages/posts/RetailLossPreventionCalgary"));
+const ParkingLotSecurityCalgary = lazy(() => import("@/pages/posts/ParkingLotSecurityCalgary"));
+const WiFiSolutionsCalgary   = lazy(() => import("@/pages/posts/WiFiSolutionsCalgary"));
+const RemoteVideoMonitoringCalgary = lazy(() => import("@/pages/posts/RemoteVideoMonitoringCalgary"));
+const VisitorManagementCalgary = lazy(() => import("@/pages/posts/VisitorManagementCalgary"));
+const NetworkSwitchesCalgary = lazy(() => import("@/pages/posts/NetworkSwitchesCalgary"));
+const EmergencyCommsCalgary  = lazy(() => import("@/pages/posts/EmergencyCommsCalgary"));
+const CameraStorageCalgary   = lazy(() => import("@/pages/posts/CameraStorageCalgary"));
+const SecurityROICalgary     = lazy(() => import("@/pages/posts/SecurityROICalgary"));
 const SecurityCat            = lazy(() => import("@/pages/categories/Security"));
 const ConnectivityCat        = lazy(() => import("@/pages/categories/Connectivity"));
 const InfrastructureCat      = lazy(() => import("@/pages/categories/Infrastructure"));
@@ -130,6 +141,17 @@ function AppRoutes() {
       <Route path="/commercial-security-assessment-calgary" element={<LazyRoute component={SecurityAssessmentCalgary} />} />
       <Route path="/managed-network-solutions-calgary" element={<LazyRoute component={ManagedNetworkCalgary} />} />
       <Route path="/smart-building-technology-calgary" element={<LazyRoute component={SmartBuildingCalgary} />} />
+      <Route path="/ip-cameras-vs-analog-calgary" element={<LazyRoute component={IPCamerasVsAnalogCalgary} />} />
+      <Route path="/cloud-access-control-calgary" element={<LazyRoute component={CloudAccessControlCalgary} />} />
+      <Route path="/retail-loss-prevention-calgary" element={<LazyRoute component={RetailLossPreventionCalgary} />} />
+      <Route path="/parking-lot-security-calgary" element={<LazyRoute component={ParkingLotSecurityCalgary} />} />
+      <Route path="/wifi-solutions-calgary-business" element={<LazyRoute component={WiFiSolutionsCalgary} />} />
+      <Route path="/remote-video-monitoring-calgary" element={<LazyRoute component={RemoteVideoMonitoringCalgary} />} />
+      <Route path="/visitor-management-systems-calgary" element={<LazyRoute component={VisitorManagementCalgary} />} />
+      <Route path="/network-switches-calgary" element={<LazyRoute component={NetworkSwitchesCalgary} />} />
+      <Route path="/emergency-communication-systems-calgary" element={<LazyRoute component={EmergencyCommsCalgary} />} />
+      <Route path="/security-camera-storage-calgary" element={<LazyRoute component={CameraStorageCalgary} />} />
+      <Route path="/security-system-roi-calgary" element={<LazyRoute component={SecurityROICalgary} />} />
 
       <Route path="/category/security" element={<LazyRoute component={SecurityCat} />} />
       <Route path="/category/connectivity" element={<LazyRoute component={ConnectivityCat} />} />
