@@ -12,7 +12,7 @@ export default function WarehouseSecurityCalgary() {
       category="Security"
       date="February 13, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/warehouse.webp"
+      imageUrl="/images/gallery-7.webp"
       imageText="Security camera and access control system at a Calgary warehouse and distribution facility"
       metaDescription="Calgary warehouses face theft, safety, and liability risks across large, complex spaces. Learn how cameras, access control, and remote monitoring protect warehouse operations."
     >
