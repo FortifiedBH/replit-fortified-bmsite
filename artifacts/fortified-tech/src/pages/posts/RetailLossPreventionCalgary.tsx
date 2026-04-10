@@ -12,7 +12,7 @@ export default function RetailLossPreventionCalgary() {
       category="Security"
       date="April 10, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/retail.webp"
+      imageUrl="/images/logistics-connectivity.webp"
       imageText="Security cameras and AI analytics helping a Calgary retailer reduce shrink"
       metaDescription="Retail shrink costs Canadian retailers billions annually. Here's how Calgary retailers are using IP cameras, AI analytics, and access control to cut losses."
     >

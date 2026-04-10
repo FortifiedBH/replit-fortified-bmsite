@@ -12,7 +12,7 @@ export default function PropertyManagementSecurityCalgary() {
       category="Security"
       date="February 18, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/corporate-offices-scaled.webp"
+      imageUrl="/images/corporate-offices.webp"
       imageText="Property management security systems managed across multiple Calgary buildings"
       metaDescription="Calgary property managers overseeing multiple buildings need security systems they can manage centrally. Learn how cloud platforms, intercom systems, and remote monitoring simplify multi-site operations."
     >

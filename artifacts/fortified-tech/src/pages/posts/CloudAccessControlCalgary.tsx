@@ -12,7 +12,7 @@ export default function CloudAccessControlCalgary() {
       category="Infrastructure"
       date="April 10, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/access-control-lock.webp"
+      imageUrl="/images/access-control.webp"
       imageText="Cloud-managed access control reader at a Calgary commercial building"
       metaDescription="Cloud-based access control gives Calgary businesses remote management, instant credential changes, and scalability. Here's what to expect before you upgrade."
     >

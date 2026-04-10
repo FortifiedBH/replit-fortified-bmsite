@@ -12,7 +12,7 @@ export default function SchoolSecurityCalgary() {
       category="Security"
       date="January 22, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/bathroom-vape-sensor.webp"
+      imageUrl="/images/education.webp"
       imageText="Security and vape detection systems installed in a Calgary school"
       metaDescription="Calgary schools need security that protects students without creating a fortress environment. Learn how access control, cameras, vape detection, and visitor management work together."
     >

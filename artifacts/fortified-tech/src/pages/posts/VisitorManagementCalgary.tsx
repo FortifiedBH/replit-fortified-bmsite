@@ -12,7 +12,7 @@ export default function VisitorManagementCalgary() {
       category="Infrastructure"
       date="April 10, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/intercom-guest-main.webp"
+      imageUrl="/images/intercom-desk-station.webp"
       imageText="Digital visitor management kiosk at a Calgary corporate office"
       metaDescription="Paper sign-in sheets don't tell you who's actually in your building. Modern visitor management systems give Calgary offices a complete, searchable record of every visitor."
     >

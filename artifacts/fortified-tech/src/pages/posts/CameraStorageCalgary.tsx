@@ -12,7 +12,7 @@ export default function CameraStorageCalgary() {
       category="Infrastructure"
       date="April 10, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/corporate-offices-scaled.webp"
+      imageUrl="/images/air-quality-hero.webp"
       imageText="Network video recorder and storage infrastructure for a Calgary security camera system"
       metaDescription="How you store security footage matters as much as how you capture it. Compare on-site NVR, cloud, and hybrid storage for Calgary commercial camera systems."
     >

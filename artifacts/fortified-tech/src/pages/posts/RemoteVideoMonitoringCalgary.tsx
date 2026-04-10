@@ -12,7 +12,7 @@ export default function RemoteVideoMonitoringCalgary() {
       category="Security"
       date="April 10, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/lte-install.webp"
+      imageUrl="/images/office-lifestyle-connectivity.webp"
       imageText="Remote video monitoring infrastructure for a Calgary commercial property"
       metaDescription="Remote video monitoring goes beyond traditional alarms — trained operators watch your Calgary property live and intervene before damage occurs. Here's how it works."
     >

@@ -12,7 +12,7 @@ export default function ConstructionSecurityCalgary() {
       category="Security"
       date="January 27, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/security-assessment-hero.webp"
+      imageUrl="/images/engineers-working-cpted.webp"
       imageText="Security camera and remote monitoring system at a Calgary construction site"
       metaDescription="Construction equipment theft and material theft cost Calgary contractors millions annually. Learn how temporary camera systems, perimeter detection, and remote monitoring protect active job sites."
     >

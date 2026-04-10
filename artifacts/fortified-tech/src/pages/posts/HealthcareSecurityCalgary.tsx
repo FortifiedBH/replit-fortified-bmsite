@@ -12,7 +12,7 @@ export default function HealthcareSecurityCalgary() {
       category="Security"
       date="January 17, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/corporate-offices-scaled.webp"
+      imageUrl="/images/mental-health-01.webp"
       imageText="Security and access control system installed at a Calgary healthcare facility"
       metaDescription="Healthcare facilities in Calgary face unique security requirements — patient safety, medication security, workplace violence prevention, and PIPA compliance. Here's what an effective system covers."
     >

@@ -12,7 +12,7 @@ export default function HotelSecurityCalgary() {
       category="Security"
       date="January 31, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/intercom-guest-main.webp"
+      imageUrl="/images/guest-management.webp"
       imageText="Video intercom and access control system at a Calgary hotel property"
       metaDescription="Calgary hotels balance guest privacy with property protection. Learn how IP cameras, access control, video intercoms, and parking security work together in hospitality environments."
     >

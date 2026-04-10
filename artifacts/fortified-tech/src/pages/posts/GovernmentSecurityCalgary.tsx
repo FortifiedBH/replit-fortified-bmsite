@@ -12,7 +12,7 @@ export default function GovernmentSecurityCalgary() {
       category="Security"
       date="March 25, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/security-assessment-hero.webp"
+      imageUrl="/images/proactive-security.webp"
       imageText="Security access control and camera system at a Calgary government facility"
       metaDescription="Calgary government and municipal facilities must balance open public access with protection of sensitive areas, staff safety, and regulatory compliance. Here's what a purpose-built system looks like."
     >

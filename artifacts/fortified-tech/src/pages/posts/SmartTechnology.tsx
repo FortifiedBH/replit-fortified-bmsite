@@ -7,7 +7,7 @@ export default function SmartTechnology() {
       category="Infrastructure"
       date="November 25, 2025"
       author="Fortified Technologies"
-      imageUrl="/images/retail.webp"
+      imageUrl="/images/hero-home.webp"
       imageText="Smart technology in a modern retail environment"
       metaDescription="Innovative approaches to technology integration across multiple industries and business types."
     >

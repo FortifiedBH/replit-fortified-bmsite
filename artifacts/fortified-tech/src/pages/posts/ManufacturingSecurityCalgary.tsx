@@ -12,7 +12,7 @@ export default function ManufacturingSecurityCalgary() {
       category="Security"
       date="March 4, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/cabling.webp"
+      imageUrl="/images/air-quality.webp"
       imageText="Security and access control systems installed at a Calgary manufacturing facility"
       metaDescription="Calgary manufacturing facilities need security that protects inventory, enforces safety zones, and creates audit trails for compliance. Here's what a purpose-built manufacturing security system includes."
     >

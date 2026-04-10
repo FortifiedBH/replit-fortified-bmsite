@@ -12,7 +12,7 @@ export default function RestaurantSecurityCalgary() {
       category="Security"
       date="February 27, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/retail.webp"
+      imageUrl="/images/retail-commercial.webp"
       imageText="Security cameras and access control system at a Calgary restaurant and bar"
       metaDescription="Calgary restaurants and bars deal with cash handling, liquor theft, slip-and-fall claims, and after-hours break-ins. Here's how the right security system addresses all of these risks."
     >

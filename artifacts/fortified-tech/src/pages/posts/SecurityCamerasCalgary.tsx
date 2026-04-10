@@ -12,7 +12,7 @@ export default function SecurityCamerasCalgary() {
       category="Security"
       date="April 9, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/cpted.webp"
+      imageUrl="/images/intercom-guest-main-2.webp"
       imageText="Commercial security cameras installed at a Calgary business property"
       metaDescription="Everything Calgary business owners need to know about commercial security camera systems — camera types, placement strategy, cloud storage, and what to look for in an installation partner."
     >

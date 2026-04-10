@@ -12,7 +12,7 @@ export default function CondoSecurityCalgary() {
       category="Security"
       date="February 4, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/access-control-lock.webp"
+      imageUrl="/images/sydney-office.webp"
       imageText="Access control and intercom system at a Calgary condominium building"
       metaDescription="Calgary condo boards are responsible for building security that protects all residents. Learn how access control, video intercoms, and camera systems work in multi-unit residential buildings."
     >

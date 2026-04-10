@@ -12,7 +12,7 @@ export default function ParkingLotSecurityCalgary() {
       category="Security"
       date="April 10, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/security-assessment-hero.webp"
+      imageUrl="/images/live-video-alarm.webp"
       imageText="Security camera coverage in a Calgary commercial parking lot"
       metaDescription="Parking lots are high-risk zones for theft, vandalism, and assault. Learn how Calgary businesses are securing their lots with cameras, lighting, and remote monitoring."
     >

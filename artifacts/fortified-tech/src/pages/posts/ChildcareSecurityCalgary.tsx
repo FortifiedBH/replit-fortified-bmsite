@@ -12,7 +12,7 @@ export default function ChildcareSecurityCalgary() {
       category="Security"
       date="March 18, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/bathroom-vape-sensor.webp"
+      imageUrl="/images/mental-health-02.webp"
       imageText="Secure entry and access control system at a Calgary childcare and daycare facility"
       metaDescription="Calgary childcare centres face strict licensing security requirements. Learn how controlled entry, camera systems, and access control protect children and satisfy provincial regulations."
     >

@@ -12,7 +12,7 @@ export default function WiFiSolutionsCalgary() {
       category="Connectivity"
       date="April 10, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/connectivity.webp"
+      imageUrl="/images/connectivity-hero.webp"
       imageText="Enterprise Wi-Fi access point installed in a Calgary commercial building"
       metaDescription="Consumer routers fail in commercial environments. Learn what enterprise Wi-Fi means for Calgary businesses — coverage, capacity, security, and management."
     >

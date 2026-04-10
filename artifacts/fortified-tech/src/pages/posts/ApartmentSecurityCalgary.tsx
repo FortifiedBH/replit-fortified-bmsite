@@ -12,7 +12,7 @@ export default function ApartmentSecurityCalgary() {
       category="Security"
       date="March 9, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/access-control-lock.webp"
+      imageUrl="/images/intercom-guest-main.webp"
       imageText="Access control and intercom system at a Calgary apartment building"
       metaDescription="Calgary apartment landlords and property managers face growing security expectations from residents. Learn how access control, intercom, and cameras protect multi-residential buildings."
     >

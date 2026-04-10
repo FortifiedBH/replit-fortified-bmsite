@@ -12,7 +12,7 @@ export default function IntercomSystemsCalgary() {
       category="Infrastructure"
       date="April 9, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/intercom-guest-main.webp"
+      imageUrl="/images/intercom-hero.webp"
       imageText="Cloud-managed intercom system installed at a Calgary commercial property entrance"
       metaDescription="From basic audio intercoms to cloud-managed video entry systems, Calgary businesses have more options than ever. Here's how to choose the right intercom system for your building and access control goals."
     >
