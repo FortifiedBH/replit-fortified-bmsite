@@ -9,7 +9,7 @@ export default function VisitorManagementCalgary() {
   return (
     <BlogPostLayout
       title="Visitor Management Systems for Calgary Offices: Replacing the Paper Sign-In Sheet"
-      category="Security"
+      category="Infrastructure"
       date="April 10, 2026"
       author="Fortified Technologies"
       imageUrl="/images/intercom-guest-main.webp"

@@ -4,7 +4,7 @@ export default function SmartTechnology() {
   return (
     <BlogPostLayout
       title="Smart Technology Solutions for Modern Businesses"
-      category="Security"
+      category="Infrastructure"
       date="November 25, 2025"
       author="Fortified Technologies"
       imageUrl="/images/retail.webp"

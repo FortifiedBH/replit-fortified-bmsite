@@ -9,7 +9,7 @@ export default function ManufacturingSecurityCalgary() {
   return (
     <BlogPostLayout
       title="Manufacturing Facility Security in Calgary: Safety, Access Control, and Inventory Protection"
-      category="Infrastructure"
+      category="Security"
       date="March 4, 2026"
       author="Fortified Technologies"
       imageUrl="/images/cabling.webp"

@@ -9,7 +9,7 @@ export default function CloudAccessControlCalgary() {
   return (
     <BlogPostLayout
       title="Cloud-Based Access Control in Calgary: Benefits, Costs, and What to Expect"
-      category="Security"
+      category="Infrastructure"
       date="April 10, 2026"
       author="Fortified Technologies"
       imageUrl="/images/access-control-lock.webp"

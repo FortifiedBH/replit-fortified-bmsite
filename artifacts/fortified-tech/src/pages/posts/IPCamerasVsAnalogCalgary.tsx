@@ -9,7 +9,7 @@ export default function IPCamerasVsAnalogCalgary() {
   return (
     <BlogPostLayout
       title="IP Cameras vs. Analog: Which Security Camera System Is Right for Your Calgary Business?"
-      category="Security"
+      category="Infrastructure"
       date="April 10, 2026"
       author="Fortified Technologies"
       imageUrl="/images/cpted.webp"

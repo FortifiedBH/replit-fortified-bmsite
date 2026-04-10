@@ -9,7 +9,7 @@ export default function IntercomSystemsCalgary() {
   return (
     <BlogPostLayout
       title="Choosing an Intercom System for Your Calgary Commercial Property"
-      category="Security"
+      category="Infrastructure"
       date="April 9, 2026"
       author="Fortified Technologies"
       imageUrl="/images/intercom-guest-main.webp"
