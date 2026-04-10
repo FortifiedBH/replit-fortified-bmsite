@@ -12,7 +12,7 @@ export default function StructuredCablingCalgary() {
       category="Infrastructure"
       date="April 9, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/intercom-td33-insitu.webp"
+      imageUrl="/images/gallery-5.webp"
       imageText="Structured cabling installation in a Calgary commercial building"
       metaDescription="Structured cabling is the backbone of every modern Calgary business. Learn what Cat6A, fibre, and proper cable management mean for your network reliability, speed, and future scalability."
     >

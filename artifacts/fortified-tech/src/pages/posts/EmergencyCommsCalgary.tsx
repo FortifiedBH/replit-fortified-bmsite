@@ -12,7 +12,7 @@ export default function EmergencyCommsCalgary() {
       category="Infrastructure"
       date="April 10, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/intercom-command-call.webp"
+      imageUrl="/images/gallery-1.webp"
       imageText="Emergency paging and mass notification system installed in a Calgary commercial building"
       metaDescription="When a critical incident occurs, your building needs to communicate clearly and instantly. Here's what Calgary businesses need to know about mass notification and paging systems."
     >

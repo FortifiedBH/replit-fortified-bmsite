@@ -12,7 +12,7 @@ export default function SmartBuildingCalgary() {
       category="Infrastructure"
       date="April 9, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/intercom.webp"
+      imageUrl="/images/gallery-3.webp"
       imageText="Engineers deploying smart building technology systems in a Calgary commercial facility"
       metaDescription="Smart buildings integrate access control, cameras, environmental sensors, and networking into a unified platform. For Calgary businesses, this integration delivers security, efficiency, and compliance benefits that siloed systems can't match."
     >

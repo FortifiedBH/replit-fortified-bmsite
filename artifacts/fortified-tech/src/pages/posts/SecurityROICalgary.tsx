@@ -12,7 +12,7 @@ export default function SecurityROICalgary() {
       category="Security"
       date="April 10, 2026"
       author="Fortified Technologies"
-      imageUrl="/images/office-lifestyle-2.webp"
+      imageUrl="/images/mental-health-03.webp"
       imageText="Calgary business owner reviewing security system ROI analysis"
       metaDescription="Security systems aren't just a cost — they're an investment with measurable returns. Here's how Calgary businesses can calculate the real ROI of commercial security technology."
     >
