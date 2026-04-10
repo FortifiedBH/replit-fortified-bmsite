@@ -50,7 +50,22 @@ const VisitorManagementCalgary = lazy(() => import("@/pages/posts/VisitorManagem
 const NetworkSwitchesCalgary = lazy(() => import("@/pages/posts/NetworkSwitchesCalgary"));
 const EmergencyCommsCalgary  = lazy(() => import("@/pages/posts/EmergencyCommsCalgary"));
 const CameraStorageCalgary   = lazy(() => import("@/pages/posts/CameraStorageCalgary"));
-const SecurityROICalgary     = lazy(() => import("@/pages/posts/SecurityROICalgary"));
+const SecurityROICalgary          = lazy(() => import("@/pages/posts/SecurityROICalgary"));
+const HealthcareSecurityCalgary   = lazy(() => import("@/pages/posts/HealthcareSecurityCalgary"));
+const SchoolSecurityCalgary       = lazy(() => import("@/pages/posts/SchoolSecurityCalgary"));
+const ConstructionSecurityCalgary = lazy(() => import("@/pages/posts/ConstructionSecurityCalgary"));
+const HotelSecurityCalgary        = lazy(() => import("@/pages/posts/HotelSecurityCalgary"));
+const CondoSecurityCalgary        = lazy(() => import("@/pages/posts/CondoSecurityCalgary"));
+const CannabisSecurityCalgary     = lazy(() => import("@/pages/posts/CannabisSecurityCalgary"));
+const WarehouseSecurityCalgary    = lazy(() => import("@/pages/posts/WarehouseSecurityCalgary"));
+const PropertyMgmtSecurityCalgary = lazy(() => import("@/pages/posts/PropertyManagementSecurityCalgary"));
+const OilGasSecurityCalgary       = lazy(() => import("@/pages/posts/OilGasSecurityCalgary"));
+const RestaurantSecurityCalgary   = lazy(() => import("@/pages/posts/RestaurantSecurityCalgary"));
+const ManufacturingSecurityCalgary = lazy(() => import("@/pages/posts/ManufacturingSecurityCalgary"));
+const ApartmentSecurityCalgary    = lazy(() => import("@/pages/posts/ApartmentSecurityCalgary"));
+const FinancialSecurityCalgary    = lazy(() => import("@/pages/posts/FinancialSecurityCalgary"));
+const ChildcareSecurityCalgary    = lazy(() => import("@/pages/posts/ChildcareSecurityCalgary"));
+const GovernmentSecurityCalgary   = lazy(() => import("@/pages/posts/GovernmentSecurityCalgary"));
 const SecurityCat            = lazy(() => import("@/pages/categories/Security"));
 const ConnectivityCat        = lazy(() => import("@/pages/categories/Connectivity"));
 const InfrastructureCat      = lazy(() => import("@/pages/categories/Infrastructure"));
@@ -152,6 +167,21 @@ function AppRoutes() {
       <Route path="/emergency-communication-systems-calgary" element={<LazyRoute component={EmergencyCommsCalgary} />} />
       <Route path="/security-camera-storage-calgary" element={<LazyRoute component={CameraStorageCalgary} />} />
       <Route path="/security-system-roi-calgary" element={<LazyRoute component={SecurityROICalgary} />} />
+      <Route path="/healthcare-security-systems-calgary" element={<LazyRoute component={HealthcareSecurityCalgary} />} />
+      <Route path="/school-security-systems-calgary" element={<LazyRoute component={SchoolSecurityCalgary} />} />
+      <Route path="/construction-site-security-calgary" element={<LazyRoute component={ConstructionSecurityCalgary} />} />
+      <Route path="/hotel-security-systems-calgary" element={<LazyRoute component={HotelSecurityCalgary} />} />
+      <Route path="/condo-security-systems-calgary" element={<LazyRoute component={CondoSecurityCalgary} />} />
+      <Route path="/cannabis-retail-security-calgary" element={<LazyRoute component={CannabisSecurityCalgary} />} />
+      <Route path="/warehouse-security-calgary" element={<LazyRoute component={WarehouseSecurityCalgary} />} />
+      <Route path="/property-management-security-calgary" element={<LazyRoute component={PropertyMgmtSecurityCalgary} />} />
+      <Route path="/oil-gas-facility-security-calgary" element={<LazyRoute component={OilGasSecurityCalgary} />} />
+      <Route path="/restaurant-bar-security-calgary" element={<LazyRoute component={RestaurantSecurityCalgary} />} />
+      <Route path="/manufacturing-facility-security-calgary" element={<LazyRoute component={ManufacturingSecurityCalgary} />} />
+      <Route path="/apartment-building-security-calgary" element={<LazyRoute component={ApartmentSecurityCalgary} />} />
+      <Route path="/financial-institution-security-calgary" element={<LazyRoute component={FinancialSecurityCalgary} />} />
+      <Route path="/childcare-security-systems-calgary" element={<LazyRoute component={ChildcareSecurityCalgary} />} />
+      <Route path="/government-facility-security-calgary" element={<LazyRoute component={GovernmentSecurityCalgary} />} />
 
       <Route path="/category/security" element={<LazyRoute component={SecurityCat} />} />
       <Route path="/category/connectivity" element={<LazyRoute component={ConnectivityCat} />} />

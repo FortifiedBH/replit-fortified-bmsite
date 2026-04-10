@@ -192,7 +192,7 @@
   color: rgba(0, 0, 0, 0.68);
 }
 
-.blog-content ul li::before {
+.blog-content ul li:not(.flex)::before {
   content: '';
   position: absolute;
   left: 0;

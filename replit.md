@@ -94,15 +94,16 @@ Generated React Query hooks and fetch client from the OpenAPI spec (e.g. `useHea
 
 ### `artifacts/fortified-tech` (`@workspace/fortified-tech`)
 
-React + Vite corporate marketing website for Fortified Technologies. Dark navy (#0a1628) + lime green (#c8e635) branding with Outfit (body) and Bakbak One (headings) fonts.
+React + Vite corporate marketing website for Fortified Technologies (Calgary security technology integrator). Branding: Navy `#001F3E`, Volt `#E0F479`, Steel `#F4F5F1`. Fonts: Bakbak One (display/headings), sans-serif body. All fonts self-hosted WOFF2.
 
-- **27 pages**: Home, Contact, Thank You, Customers, Blog, Gallery, FAQ & Glossary, About Us, Our Partners, Use Cases, Industries, Resources, 9 service pages, 3 blog posts, 3 category archives
-- **Routing**: react-router-dom with `import.meta.env.BASE_URL` as basename
-- **Key routes**: `/`, `/contact-us`, `/thank-you`, `/blog`, `/services/*`, `/resources/*`, `/category/*`
-- **Blog post routes**: `/the-future-of-cloud-based-security-systems`, `/network-integration-strategies-for-distributed-organizations`, `/smart-technology-solutions-for-modern-businesses`
-- **Shared components**: Layout (sticky header with mega-menu + footer), NewsletterBar, Breadcrumbs, AnimatedSection, KeyTakeaways (navy section with 5 icon-cards, placed after PageHeader on all 9 service pages)
+- **39 blog posts** in `src/pages/posts/` — all registered in App.tsx + CategoryLayout.tsx. Posts cover: access control, cameras, surveillance law, intercom, vape detection, cabling, LTE, networking, and 15 industry verticals (healthcare, schools, construction, hotels, condos, cannabis, warehouses, property management, oil & gas, restaurants, manufacturing, apartments, financial institutions, childcare, government).
+- **Central blog data**: `src/data/blogData.ts` — all posts' FAQ arrays, related post arrays, and staggered publish dates (Jan 5 to Apr 5, 2026) stored here. `BlogPostLayout` looks up the current pathname to render FAQ + Related Articles sections.
+- **BlogPostLayout**: Renders FAQ accordion (first item open by default) and 3-card Related Articles grid between article body and navy CTA. FAQPage JSON-LD injected inline. No framer-motion — uses CSS FadeIn.
+- **Key Takeaways CSS**: `.blog-content ul li:not(.flex)::before` — prevents duplicate CSS bullet on Key Takeaways `<li className="flex ...">` elements that already have an inline `<span>` volt dot.
+- **Routing**: react-router-dom with `import.meta.env.BASE_URL` as basename. 39 blog post routes + 3 category archives.
 - **Forms**: Contact form POSTs to `/api/contact`, Newsletter subscribes to `/api/newsletter`
-- **Dependencies**: @tanstack/react-query, react-router-dom, framer-motion, react-hook-form, @hookform/resolvers, tailwind-merge, clsx, lucide-react, @radix-ui/* components
+- **Dependencies**: @tanstack/react-query, react-router-dom, react-hook-form, @hookform/resolvers, tailwind-merge, clsx, lucide-react, @radix-ui/* components (framer-motion removed)
+- **Production server**: `server.mjs` serves pre-compressed .br/.gz files from `dist/public/`
 
 ### `scripts` (`@workspace/scripts`)
 
