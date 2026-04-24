@@ -1,0 +1,58 @@
+/* Fortified Technologies - HubSpot form override CSS injected into iframe */
+
+.hs-form .hs_submit {
+  margin-top: 1.5rem !important;
+}
+
+.hs-form .hs_submit .actions,
+.hs-form .actions {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.hs-form .hs-button,
+.hs-form input[type="submit"].hs-button,
+.hs-form button[type="submit"].hs-button {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  height: 3.5rem !important;
+  line-height: 1 !important;
+  padding: 0 1.5rem !important;
+  margin: 0 !important;
+  background: #001F3E !important;
+  background-color: #001F3E !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 0.5rem !important;
+  box-shadow: none !important;
+  font-family: 'Outfit', system-ui, -apple-system, sans-serif !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  letter-spacing: normal !important;
+  text-shadow: none !important;
+  text-align: center !important;
+  cursor: pointer !important;
+  transition: background-color 0.2s, color 0.2s, transform 0.1s !important;
+  -webkit-appearance: none !important;
+  appearance: none !important;
+}
+
+.hs-form .hs-button:hover,
+.hs-form input[type="submit"].hs-button:hover,
+.hs-form button[type="submit"].hs-button:hover {
+  background: #E0F479 !important;
+  background-color: #E0F479 !important;
+  color: #001F3E !important;
+}
+
+.hs-form .hs-button:active {
+  transform: scale(0.99) !important;
+}
+
+.hs-form .hs-button:disabled {
+  opacity: 0.6 !important;
+  cursor: not-allowed !important;
+}

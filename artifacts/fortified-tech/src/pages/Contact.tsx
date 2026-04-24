@@ -14,6 +14,8 @@ declare global {
           formId: string;
           region: string;
           target: string;
+          css?: string;
+          onFormReady?: ($form: unknown) => void;
         }) => void;
       };
     };
@@ -22,6 +24,63 @@ declare global {
 
 const HUBSPOT_SCRIPT_SRC = "https://js.hsforms.net/forms/embed/v2.js";
 const HUBSPOT_TARGET_ID = "hubspot-contact-form";
+
+const BUTTON_OVERRIDE_CSS = `
+  .hs-form .hs_submit { margin-top: 1.5rem !important; }
+  .hs-form .hs_submit .actions, .hs-form .actions { padding: 0 !important; margin: 0 !important; }
+  .hs-form .hs-button, .hs-form input[type="submit"].hs-button {
+    display: block !important;
+    width: 100% !important;
+    height: 3.5rem !important;
+    padding: 0 1.5rem !important;
+    background-color: #001F3E !important;
+    background-image: none !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 0.5rem !important;
+    font-family: 'Outfit', system-ui, sans-serif !important;
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+    cursor: pointer !important;
+    transition: background-color 0.2s, color 0.2s !important;
+    -webkit-appearance: none !important;
+    appearance: none !important;
+  }
+  .hs-form .hs-button:hover, .hs-form input[type="submit"].hs-button:hover {
+    background-color: #E0F479 !important;
+    color: #001F3E !important;
+  }
+`;
+
+function tryInjectIframeCss(targetId: string) {
+  const wrapper = document.getElementById(targetId);
+  if (!wrapper) return false;
+  const iframe = wrapper.querySelector<HTMLIFrameElement>("iframe");
+  if (!iframe) {
+    // Form rendered inline; inject a <style> tag scoped to wrapper
+    if (!wrapper.querySelector("style[data-fortified-hs]")) {
+      const style = document.createElement("style");
+      style.setAttribute("data-fortified-hs", "true");
+      style.textContent = BUTTON_OVERRIDE_CSS;
+      wrapper.prepend(style);
+    }
+    return true;
+  }
+  try {
+    const doc = iframe.contentDocument;
+    if (!doc) return false;
+    if (doc.querySelector("style[data-fortified-hs]")) return true;
+    const style = doc.createElement("style");
+    style.setAttribute("data-fortified-hs", "true");
+    style.textContent = BUTTON_OVERRIDE_CSS;
+    doc.head.appendChild(style);
+    return true;
+  } catch {
+    return false;
+  }
+}
 
 export default function Contact() {
   useSEO({
@@ -40,7 +99,16 @@ export default function Contact() {
         formId: "4e8b45a0-63da-4507-a85c-622e1c0d28cb",
         region: "na1",
         target: `#${HUBSPOT_TARGET_ID}`,
+        css: `${window.location.origin}/hubspot-form.css`,
+        onFormReady: () => tryInjectIframeCss(HUBSPOT_TARGET_ID),
       });
+      // Fallback polling in case onFormReady isn't called or iframe loads later
+      const start = Date.now();
+      const poll = setInterval(() => {
+        if (tryInjectIframeCss(HUBSPOT_TARGET_ID) || Date.now() - start > 8000) {
+          clearInterval(poll);
+        }
+      }, 300);
     };
 
     if (window.hbspt) {
